@@ -1,0 +1,620 @@
+{
+  "issueDate": "2026-12-20",
+  "issueNumber": 11,
+  "publishedAt": "2026-12-20T07:30:00+09:00",
+  "period": "12/19 07:30〜12/20 07:30 JST ごろ（UTC 12/18 22:30〜）",
+  "summary": "今日は、「GitHub Code Security」を Frontend Trends で取り上げます。AI Coding Trends では、「Addy Osmani」「Claude Code」を紹介します。",
+  "status": "published",
+  "articles": [
+    {
+      "id": "2026-12-20-github-code-security-ai-scan-8718b0f7",
+      "pillar": "frontend",
+      "subcategoryId": "dev-tools-libraries",
+      "title": "GitHub Code Security：弱い暗号や従来型の暗号の使用箇所を検出し、理由も説明する機能がパブリックプレビューに（AI Scan）",
+      "summary": "GitHub 公式によると、ポスト量子暗号への移行は「コードのどこで、変更が必要な暗号を使っているか」という問いから始まる。GitHub Code Security が、弱い暗号や従来型の暗号の一部の使用箇所を指摘し、その理由も説明するようになった。AI Scan による機能で、パブリックプレビュー。",
+      "tips": [
+        "Code Security を使えるリポジトリで、暗号の使用箇所に関するアラートが出ていないか確認する",
+        "ポスト量子移行の対象を洗い出す最初の棚卸しとして使う（パブリックプレビューのため結果は人が確認する）"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/github/status/2134059890607861944",
+          "author": "@github",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+          "author": "GitHub Changelog",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-next-js-16-blocking-route-use-cache-load-62e5427e",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Next.js 16 の動的ページで「Blocking Route」エラー：`\"use cache\"` で黙らせず、`loading.tsx` を置く",
+      "summary": "@TyrTrades は、Next.js 16 の動的ページで Blocking Route エラーが出たとき、`\"use cache\"` を足して黙らせると SSR のページがキャッシュ済みのページに固定されてしまうと注意。代わりに `loading.tsx` を置くと、ページを囲む Suspense 境界が自動で入るという。",
+      "tips": [
+        "Blocking Route エラーを消すために `\"use cache\"` を安易に追加しない",
+        "動的ページと同じ階層に `loading.tsx` を置き、Suspense 境界として働かせる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/TyrTrades/status/2134276311338336681",
+          "author": "@TyrTrades",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-next-js-output-standalone-public-next-st-b6335947",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Next.js を `output: \"standalone\"` でセルフホストするとき：`public` と `.next/static` は自動ではコピーされない",
+      "summary": "@mahafuz770 は、standalone 出力でセルフホストする場合、`public` と `.next/static` の2つのフォルダは自動ではコピーされないと説明。`.next/static` のコピーを忘れると、CSS が当たらない状態でサイトが表示されるという。",
+      "tips": [
+        "`cp -r public .next/standalone/`",
+        "`cp -r .next/static .next/standalone/.next/`",
+        "Dockerfile やデプロイスクリプトにこの2つのコピーを入れておく",
+        "```sh cp -r public .next/standalone/ cp -r .next/static .next/standalone/.next/ ```"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/mahafuz770/status/2134371830563807561",
+          "author": "@mahafuz770",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-next-js-turbopack-next-js-17-webpack-5-n-fdebbb4c",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Next.js の Turbopack 移行：Next.js 17 で webpack が外される前に確認したい5つのチェック（NuxtIT のブログ）",
+      "summary": "@nuxtit が、Next.js 17 で webpack が削除される前に行う Turbopack 移行について、「5 proven checks」をまとめたブログ記事を紹介。",
+      "tips": [
+        "webpack 前提の設定（カスタム loader やプラグイン）があるプロジェクトは、記事のチェック項目で Turbopack での動作を早めに確かめる",
+        "第三者のブログ記事のため、詳細は Next.js 公式の案内とあわせて確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/nuxtit/status/2134366707259248868",
+          "author": "@nuxtit",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://nuxtit.com/blog/next-js-turbopack-migration-guide/",
+          "author": "NuxtIT ブログ",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-openapi-typescript-typescript-7-1aed928b",
+      "pillar": "frontend",
+      "subcategoryId": "typescript",
+      "title": "openapi-typescript が TypeScript 7 で動かない：更新は終了しており、移行の選択肢と手順を整理",
+      "summary": "@yuji_naramoto は、openapi-typescript が TypeScript 7 で落ちる一方、更新は終了していて対応版は出ないと説明。生成処理だけを隔離する、別ツールに替える、生成をやめる、という選択肢について、選ぶ条件と API を変えずに移した手順をまとめたという。",
+      "tips": [
+        "TypeScript 7 へ上げる前に、openapi-typescript など更新が止まった生成ツールが動くか確認する",
+        "記事の3つの選択肢（生成だけ隔離・別ツールへ移行・生成をやめる）から、自分の API の状況に合うものを選ぶ"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/yuji_naramoto/status/2134053871613825424",
+          "author": "@yuji_naramoto",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://www.playpark.co.jp/blog/openapi-typescript-typescript-7-shared-schema",
+          "author": "ブログ記事",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-typescript-7-1-content-mapper-vue-astro--c09612fd",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "TypeScript 7.1 の content mapper で、.vue も .astro も tsc だけで型チェック（国内の実践記事）",
+      "summary": "@ashunar0 が、TypeScript 7.1 の content mapper を使うと .vue も .astro も tsc だけで型チェックできると紹介し、試した記事を公開。",
+      "tips": [
+        "Vue や Astro を使っていて TypeScript 7.1 に上げるなら、content mapper で tsc に型チェックを寄せられるか記事の手順で試す"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ashunar0/status/2134090004117041270",
+          "author": "@ashunar0",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://ashunar0.dev/posts/typescript-content-mapper",
+          "author": "ashunar0.dev の記事",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-nuxt-nest-react-router-astro-31594f56",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "高トラフィックなアプリを全面的に書き直して無停止で移行：Nuxt・Nest・複数リポジトリから、React Router と Astro のモノレポへ",
+      "summary": "@VicVijayakumar は、高トラフィックなアプリを全面的に書き直し、顧客トラフィックを無停止で移行、報告された顧客影響は1件だけだったと報告。Nuxt・Nest・Astro など複数リポジトリと MongoDB の構成から、React Router の app/api と Astro の www をまとめたモノレポと MySQL に移し、フロントは Cloudflare、それ以外は ECS on EC2 spot で動かしている。レンダラーは Node から Go にして約600msから19msになったという（本人の報告）。",
+      "tips": [
+        "複数リポジトリをまたぐ変更が多いなら、モノレポ化で変更を1回のコミットにまとめる",
+        "移行の確認には、スプレッドシートに並べた一覧に沿った E2E のブラウザ自動テストを使う"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/VicVijayakumar/status/2134405202040021056",
+          "author": "@VicVijayakumar",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-ryan-florence-ai-b9d795f0",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Ryan Florence：AI を使うなら、スタックの中間にある層を捨て、タスクに必要なものを一から組み直させる",
+      "summary": "React Router の Ryan Florence は、AI を使う大きな利点として、スタックにある中間層を捨て、エージェントにタスクの wish list を作らせて第一原理から組み直させることを挙げた。中間にあるソフトウェアの多くは、もはやあまり役に立たず、しばしば邪魔になるという。",
+      "tips": [
+        "新機能を作るとき、既存の中間層を前提にせず、必要な要件のリストをエージェントに出させてから設計を検討する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ryanflorence/status/2134074085399478430",
+          "author": "@ryanflorence",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-addy-osmani-e2e-verify-skill-claude-code-0f2a600f",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Addy Osmani：E2E テストの手順を「verify」skill にまとめ、コミット前に Claude Code 自身にユーザー操作を通しで確認させる",
+      "summary": "Addy Osmani は、E2E テストがエージェントと一緒にユーザーの一連の操作を最初から最後まで確かめるのに向いていると紹介。Claude Code はアプリを起動してユーザーのように操作をたどれるので、その手順を verify skill に入れておけば、コミット前に Claude 自身に守らせられるという。",
+      "tips": [
+        "`/run` でアプリを起動・操作し、`/verify` で検証ループを回す",
+        "`/run-skill-generator` で、アプリのビルドと起動のやり方を Claude に覚えさせる",
+        "主要なユーザー操作の流れを verify skill に書き、コミット前の確認に組み込む"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/addyosmani/status/2134195032739754184",
+          "author": "@addyosmani",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": true,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-t3-code-0-1-17-500-fork-ctrl-tab-e3febb5c",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "T3 Code 0.1.17：500件超のパフォーマンス改善、音声メモ、`/fork`、Ctrl+Tab でのスレッド切り替えなど",
+      "summary": "Theo（@theo）が T3 Code 0.1.17 を公開。6日間で240人のコントリビューターによる2,500件超の変更が入り、500件超のパフォーマンス改善を行ったという。音声を文字起こしせずモデルに直接送る「Voice notes」、リポジトリごとに GitHub アカウントを固定する機能、`/fork` コマンド、デスクトップで Ctrl+Tab による最近のスレッド切り替え、コンポーザーでの Escape による実行中ターンの停止などが加わった。",
+      "tips": [
+        "デスクトップでは Ctrl+Tab で最近のスレッドを切り替える",
+        "実行中のターンはコンポーザーで Escape を押して止める",
+        "「Claude in Chrome」がデフォルトで有効になったと本人が書いているので、不要なら設定を確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/theo/status/2134132514877030684",
+          "author": "@theo",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-grok-build-gemini-helium-1-50-m-7-50-m-36b38a36",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Grok Build で Gemini Helium が利用可能に：入力 $1.50/M、出力 $7.50/M トークン",
+      "summary": "Grok Build 公式（@build）は、Gemini Helium が Grok Build で使えるようになったと発表。価格は入力 $1.50/M、出力 $7.50/M トークン。",
+      "tips": [
+        "Grok Build でモデルを選ぶとき、Gemini Helium の料金を他のモデルと比べて、大量に回す作業に向くか判断する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/build/status/2134069587792781466",
+          "author": "@build",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-grok-build-agents-window-remote-ssh-pc-216280cb",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Grok Build：新しい agents window と、Remote SSH でノート PC を閉じてもエージェントが動き続ける変更",
+      "summary": "@aadisriram は、新しい agents window を試すなら最新の Grok Build に更新するよう案内。Remote SSH を使う場合、エージェントのライフサイクルがノート PC の電源に縛られなくなり、クラウドエージェントと同じように離席中も動き続けるという。",
+      "tips": [
+        "Remote SSH で作業している場合、最新版に更新して agents window を試し、離席中も処理が続くか確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/aadisriram/status/2134282703050858587",
+          "author": "@aadisriram",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-github-copilot-cli-12-12-12-19-agent-plu-3d331a19",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "GitHub Copilot CLI 週間まとめ（12/12〜12/19）：Agent Plugins 1.1 対応、`.copilot/skills/` からのプロジェクト skill 読み込みなど",
+      "summary": "@GHCopilotLog による Copilot CLI の週間まとめ。2リリースで62件の改善があり、Agent Plugins 1.1 対応（持ち運べる hooks、skills、MCP プロファイル、拡張）、GPT-6.3 Astra で WAV などの音声をプロンプトに添付、プロジェクトの skill を `.copilot/skills/` から、MCP サーバーを `.copilot/mcp-config.json` から読み込む、`/add-dir --save` でフォルダアクセスを保存、などが挙がっている。",
+      "tips": [
+        "プロジェクト共通の skill は `.copilot/skills/`、MCP 設定は `.copilot/mcp-config.json` に置けるか確認する",
+        "保存済みフォルダは `/list-dirs` と `/remove-dir` で確認・削除できる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/GHCopilotLog/status/2134348085023150333",
+          "author": "@GHCopilotLog",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://github.com/github/copilot-cli/releases",
+          "author": "Copilot CLI releases",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-github-copilot-day-copilot-fusion-ai-3e4e647a",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "GitHub Copilot Day の質問に回答：Copilot Fusion のモデル選択、コードレビューの調整、自動化、AI コストの予測",
+      "summary": "GitHub 公式が、Copilot Day で寄せられた質問への回答をまとめたブログを紹介。Copilot Fusion がどうモデルを選ぶか、コードレビューの調整と自動化の作り方、AI コストを予測可能に保つ方法を扱っている。",
+      "tips": [
+        "Copilot の利用コストを管理したいチームは、ブログのコストに関する回答を確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/github/status/2134348540155514954",
+          "author": "@github",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "author": "GitHub Blog",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-ben-holmes-software-factory-1-c19c2922",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "Ben Holmes「software factory」の意味：各自のローカルなエージェント設定を1つの共有設定に移し、チームで定義・評価・改善する",
+      "summary": "Astro の Ben Holmes（@BHolmesDev）は、「software factory」とは、各自のローカルなエージェント設定を1つの共有設定に移し、全員でエージェントを定義・評価・改善できるようにすることだと説明。エージェントにとっての CI/CD や Terraform のようなものだという。続く投稿で、共有設定のためにオープンソースの仕様を定めたと案内している。",
+      "tips": [
+        "チームでエージェントの設定がばらばらなら、共有設定にまとめて評価できるようにする",
+        "評価は、まず少数のタスクで採点の方向性とばらつきを確かめ、その後20件以上のタスクと2〜3回の繰り返しに広げる（同氏の返信より）"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/BHolmesDev/status/2134333098964004961",
+          "author": "@BHolmesDev",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/BHolmesDev/status/2134333110758379717",
+          "author": "@BHolmesDev",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-claude-code-go-skill-194e2ee3",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code：実装前に手順書を作らせ、サブエージェントにレビューさせ、直した手順を見せて GO が出てから作業させる skill で出力が安定",
+      "summary": "@kadal_jp は、Claude Code に「実装前に手順書を作り、サブエージェントにレビューさせ、修正した手順をユーザーに見せて GO が出てから作業する」という内容の skill を作り、毎回かませるようにしたところ、出力がとても安定したと報告。",
+      "tips": [
+        "実装に入る前に手順書を作らせる段階を skill として固定する",
+        "手順書はサブエージェントにレビューさせ、修正版を人が見て GO を出してから実装させる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/kadal_jp/status/2134141734452130205",
+          "author": "@kadal_jp",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": true,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-claude-code-skills-over-mcp-skill-mcp-sk-70db5244",
+      "pillar": "ai-coding",
+      "subcategoryId": "mcp-harness",
+      "title": "Claude Code の「Skills over MCP」正式版：チームへの skill 配布は楽になるが、MCP 経由の skill では hooks やシェル実行が動かない",
+      "summary": "@hyu001225 は、チームで skill を Git で配り直す手間を、Claude Code 2.1.353 で正式版になった「Skills over MCP」で減らせると紹介。一方で、MCP 経由の skill では hooks もシェル実行も動かないため、サーバー配信とローカル配置の切り分け基準を公式仕様から整理した。記事によると、MCP 経由では `allowed-tools`、`hooks`、`model` などの frontmatter が無視され、skill は `/<server>:<skill>` の名前で並ぶ。",
+      "tips": [
+        "hooks やシェル実行、ツール許可に頼る skill はローカル配置のまま残す",
+        "手順書やレビュー観点のような読み物中心の skill は MCP 配信を検討する",
+        "サーバー名は `/` の候補に出るので、短い英数字にそろえる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/hyu001225/status/2134124963305300382",
+          "author": "@hyu001225",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-skill-6-24-18-skill-relai-f1ad0aa2",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "人気のコーディング用 skill 6種を測ると、24通り中18通りで「そのままマージできる修正」が skill なしより減少（RELAI の測定を紹介）",
+      "summary": "@sumika45379 が、RELAI の Soheil Feizi らによる測定を紹介。人気の skill 6つを4つの環境で試したところ、24通りのうち18通りで、そのままマージできる修正が skill なしより減ったという。15問×3回と少なく、RELAI 自身の測定で第三者の再現はまだない、と投稿自身が注記している。",
+      "tips": [
+        "「人気だから入れる」ではなく、自分のリポジトリで効いた skill だけ残す",
+        "公開された測定ツール agent-eval-loop で、自分のマージ済み PR を使って同じように測る"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/sumika45379/status/2134059894018023700",
+          "author": "@sumika45379",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-claude-code-skill-doctor-skill-skill-77400ee5",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code `/skill-doctor`：skill の使用回数と、一度も呼ばれていない skill を確認する",
+      "summary": "@peaks2314 は、Claude Code の `/skill-doctor` で skill の使用回数と一度も呼ばれていない skill が見えると紹介。チーム全体では起動イベントを集める設定もできるという。ただし起動回数は仕事の質そのものではない、とも注意している。",
+      "tips": [
+        "`/skill-doctor` で、一定期間に0回しか呼ばれていない skill を洗い出す",
+        "回数だけで判断せず、呼ばれない理由（名前や説明が分かりにくい等）も見る"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/peaks2314/status/2134395311028425102",
+          "author": "@peaks2314",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-claude-code-2-1-353-3-claude-settings-js-741dd1f7",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "外部リポジトリで Claude Code を開くとき：2.1.353 から、ユーザー設定の3つのキーがリポジトリ側の `.claude/settings.json` より優先される",
+      "summary": "@aiinfo_x は、clone した外部リポジトリの `.claude/settings.json` に自分の安全設定を上書きされたくない場合、12/18公開の 2.1.353 から `~/.claude/settings.json` に書いた3つのキーが優先されるようになったと説明。対象は `disableAllHooks`、`disableSkillShellExecution`、`skipWebFetchPreflight`。",
+      "tips": [
+        "`claude --version` で 2.1.353 以降か確認する",
+        "`~/.claude/settings.json` に `disableAllHooks` などを設定し、`/status` で読み込まれた設定ファイルを確認する",
+        "信頼できるリポジトリだけ有効にしたい場合は `.claude/settings.local.json` で上書きする",
+        "```json {\"disableAllHooks\":true,\"disableSkillShellExecution\":true,\"skipWebFetchPreflight\":false} ```"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/aiinfo_x/status/2134221049088864505",
+          "author": "@aiinfo_x",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-claude-code-skill-allowed-tools-3141b952",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code の skill に `allowed-tools` を書いても、次のメッセージでまた確認される理由",
+      "summary": "@tommyitenginner は、skill に `allowed-tools` を書いたのに次のメッセージからまた確認を聞かれる場合について、公式では確認なしで使えるのはその skill を呼んだ回だけで、次のメッセージを送ると許可が消えると説明。ずっと許可したいなら設定の allow に書くよう勧めている。",
+      "tips": [
+        "skill の `allowed-tools` は、その skill を実行した回だけ有効だと理解しておく",
+        "継続して許可したい操作は、設定の allow に登録する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/tommyitenginner/status/2134257453856592233",
+          "author": "@tommyitenginner",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-claude-code-goal-ba914172",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code の `/goal`：「ここまでできたら終わり」を先に渡すと、条件を満たすまで作業を続ける",
+      "summary": "@crowd_town は、Claude Code の `/goal` コマンドで終了条件を先に渡すと、毎回「続けて」と打たなくても条件を満たすまで作業を続けると紹介。1回分の作業が終わるたびに、別の小さなモデルが条件を満たしたかを確かめる仕組みだという。",
+      "tips": [
+        "繰り返し「続けて」と指示している作業では、`/goal` で完了条件（テストが通る等）を先に渡す"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/crowd_town/status/2134061146411839614",
+          "author": "@crowd_town",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-grok-build-vm-linux-mac-windows-vm-claud-e217df2d",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Grok Build のクラウド VM を実測：Linux・Mac・Windows の VM で自分の Claude Code や Codex も動いたが、SSH の入口は作れない",
+      "summary": "@ishizakahiroshi は、Grok Build のクラウド VM を試し、Linux・Mac・Windows の VM が案件ごとに用意され、自分の Claude Code と Codex も中で動いたと報告。ただし SSH の入口は作れないという。月5,280円という金額は投稿者の記述。",
+      "tips": [
+        "手元の Claude Code や Codex をクラウド VM で動かしたい場合、SSH で直接入れない点を前提に使い方を決める"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ishizakahiroshi/status/2134291851633164617",
+          "author": "@ishizakahiroshi",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://ishizakahiroshi.com/articles/2026/2026-12-19_grok-build-cloud-agents-first-look/",
+          "author": "実測記事",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-claude-code-skill-8ddb14dd",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code でコードを監査する手順：見つける役と確かめる役を分け、注意書きより道具で塞ぐ（skill 全文公開）",
+      "summary": "@tskaichi が、Claude Code でコードを監査する手順を紹介。見つける役と確かめる役を分け、注意書きより道具で塞ぐ方針で、skill の全文を公開している。「AIに監査させるとその監査でバグを作る」という課題への対処として書かれている。",
+      "tips": [
+        "監査では、問題を見つける役と、それが本当に問題か確かめる役を分ける",
+        "再発防止は注意書きだけに頼らず、道具（Lint や hooks など）で防ぐ"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/tskaichi/status/2134227317866352825",
+          "author": "@tskaichi",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://note.com/vast_mint8547/n/n10b82225d9fd",
+          "author": "note 記事",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-20-project-codeguard-2-0-0-ai-skill-agent-s-40b4125f",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Project-CodeGuard 2.0.0：暗号・認証・入力検証などの安全指針を AI のコード生成とレビューに渡す無料 skill が Agent Skills 形式に統一",
+      "summary": "@MalwareBibleJP は、安全指針を AI のコード生成とレビューに渡す無料 skill「Project-CodeGuard」の 2.0.0 を紹介。指示文書を Agent Skills 形式に統一し、Codex や Claude Code にフォルダー単位で導入する構成で、security-review などの手順も提供するという。投稿が引く評価では、安全指示を1文添えた場合のほうが skill 導入より検出数が少ない結果もあり、既存のテストや静的解析、人手レビューとの併用が前提とされている。",
+      "tips": [
+        "セキュリティの観点をエージェントに渡したい場合、フォルダー単位で導入して試す",
+        "skill だけで安全になるとは考えず、静的解析や人手レビューと併用する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/MalwareBibleJP/status/2134152002565529919",
+          "author": "@MalwareBibleJP",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://github.com/cosai-oasis/project-codeguard/releases/tag/v2.0.0",
+          "author": "Project-CodeGuard 2.0.0",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    }
+  ]
+}

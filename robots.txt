@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hiroogino.github.io/dev-pulse/sitemap.xml

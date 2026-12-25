@@ -1,0 +1,487 @@
+{
+  "issueDate": "2026-12-13",
+  "issueNumber": 4,
+  "publishedAt": "2026-12-13T07:30:00+09:00",
+  "period": "12/12 07:30〜12/13 07:30 JST ごろ（UTC 12/11 22:30〜）",
+  "summary": "今日は、「Convex の認証ライブラリ @convex-dev/auth にアカウント乗っ取りの脆弱性（GHSA-hmvv-g278-4x95）、修正版は 0.0.98」を Frontend Trends で取り上げます。AI Coding Trends では、「GitHub Copilot で GPT-6.3 Astra が一般提供に」「Claude Code 2.1.346」を紹介します。",
+  "status": "published",
+  "articles": [
+    {
+      "id": "2026-12-13-convex-convex-dev-auth-ghsa-hmvv-g278-4x-5813565a",
+      "pillar": "frontend",
+      "subcategoryId": "dev-tools-libraries",
+      "title": "【注意喚起】Convex の認証ライブラリ @convex-dev/auth にアカウント乗っ取りの脆弱性（GHSA-hmvv-g278-4x95）、修正版は 0.0.98",
+      "summary": "Convex の認証ライブラリ @convex-dev/auth の 0.0.25〜0.0.96 で、メール・電話の検証コードを使う場合に、未認証の攻撃者が検証コードを総当たりして他人のアカウントとしてサインインできてしまう問題。CVSS v4.0 で 9.3 の Critical。",
+      "tips": [
+        "0.0.98 以降へ更新して再デプロイする（0.0.97 は入れない）。",
+        "影響するのは検証コードを使うフローのみ。OAuth・OIDC・匿名認証だけなら対象外。",
+        "失敗したサインインや関数呼び出しの急増がないかログを確認する。※日本語の解説投稿（二次情報）。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/superdoccimo/status/2131701766391472428",
+          "author": "@superdoccimo",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": true,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-next-js-next-start-go-experimental-new-s-63690492",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Next.js の next start を Go で動かす実験的オプション：--experimental-new-server",
+      "summary": "Next.js の Tim Neutkens 氏が、「Node.js のイベントがボトルネックでは」という趣旨の問いへの返信で、next start --experimental-new-server はエンドツーエンドで Go だと説明。公式ブログの該当箇所へのリンクを示している。",
+      "tips": [
+        "セルフホストの next start を試す場合は、--experimental-new-server が実験的オプションである点に注意し、リンク先の公式ブログで対象範囲を確認する。返信のため文脈は限られる。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/timneutkens/status/2131719817908351279",
+          "author": "@timneutkens",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://nextjs.org/blog/native-languages-in-nextjs#rewriting-next-start-in-go",
+          "author": "Next.js ブログ：Rewriting next start in Go",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-barecn-react-ui-html-tailwind-v4-13kb-sh-aab20b83",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "barecn：React を使わない UI プリミティブ。純粋な HTML と Tailwind v4、13KB で shadcn レジストリに対応",
+      "summary": "thekitze 氏が、React に依存しない UI プリミティブ集 barecn を紹介。純粋な HTML と Tailwind v4 で構成され、13KB、shadcn のレジストリに完全対応するとしている。自分のブログを移行して高速になったという。",
+      "tips": [
+        "React を必要としない静的サイトやブログで、shadcn 風の UI を使いたい場合の選択肢になる。サイズや対応範囲は作者の説明。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/thekitze/status/2131689517774197199",
+          "author": "@thekitze",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://barecn.kitze.io",
+          "author": "barecn",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-x-web-react-native-web-tailwind-v4-css-1-2d73c3f4",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "X の Web アプリが React Native Web から Tailwind v4 へ移行：公開 CSS から読み取った12のテクニック",
+      "summary": "X の Web アプリが Tailwind v4 に移行したことを受け、公開されている CSS を読んで12のテクニックを短い動画付きで紹介するスレッド。1つ目は、DM ドックが 52px のボタンから height: auto へ開くアニメーションに interpolate-size: allow-keywords を使っている点。",
+      "tips": [
+        "height: auto へのアニメーションは従来難しかったが、interpolate-size: allow-keywords で実現できる例として参考になる。投稿者による CSS の読み解きで、X 公式の説明ではない。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/leoeelias/status/2131817905436119165",
+          "author": "@leoeelias",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-amaro-v2-node-js-typescript-2-5-77-e2b6dee7",
+      "pillar": "frontend",
+      "subcategoryId": "typescript",
+      "title": "Amaro v2：Node.js の TypeScript 型除去が高速化。型除去が2.5倍速く、インストールサイズは77%減",
+      "summary": "Node.js が TypeScript の型除去に使う Amaro の v2 が、SWC Next を採用して登場。型除去が2.5倍速く、インストールサイズは77%減、読み込み時間は27%減としている。",
+      "tips": [
+        "Node.js で .ts を直接実行している場合、型除去は型チェックをしない点に注意する（型チェックは tsc などで別に行う）。数値は投稿者の説明。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/jiahan_c/status/2131556879814025312",
+          "author": "@jiahan_c",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/satanacchio/status/2131401493941219532",
+          "author": "@satanacchio",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-sveltekit-aria-invalid-d52adc39",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "SvelteKit のリモートフォームは、既定で aria-invalid を設定する",
+      "summary": "SvelteKit のリモートフォームが、既定で aria-invalid の状態を設定するという短い投稿。",
+      "tips": [
+        "フォームのエラー表示をスタイルや読み上げに反映するとき、リモートフォームでは aria-invalid が既定で付く前提で設計できる。投稿はリンク付きの短い説明のみ。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/hyunbinseo97/status/2131615313716469981",
+          "author": "@hyunbinseo97",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-github-copilot-gpt-6-3-astra-copilot-cli-b9b59468",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "GitHub Copilot で GPT-6.3 Astra が一般提供に：Copilotアプリ・CLI・VS Codeで利用可能",
+      "summary": "GitHub 公式が、GPT-6.3 Astra を GitHub Copilot で一般提供すると発表。初期テストでは、ターミナルタスクを GPT-6.2 Astra と同等以上にこなし、トークンとステップ数は大幅に少なかったとしている。",
+      "tips": [
+        "Copilot アプリ、CLI、VS Code で利用できる。性能の数値は GitHub の初期テストによるもの。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/github/status/2131552150849536035",
+          "author": "@github",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/build/status/2131560737151811803",
+          "author": "@build",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-grok-build-gpt-6-3-astra-8-40-100-f4924650",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Grok Build でも GPT-6.3 Astra が利用可能に：入力 $8／出力 $40（100万トークンあたり）",
+      "summary": "Grok Build 公式が、GPT-6.3 Astra を Grok Build で使えるようにしたと発表。価格は入力100万トークンあたり $8、出力100万トークンあたり $40。",
+      "tips": [
+        "Grok Build のモデル選択で、タスクごとに GPT-6.3 Astra を選べる。料金は公式発表の値。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/build/status/2131560737151811803",
+          "author": "@build",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-claude-code-2-1-346-macos-worktree-04edfd15",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code 2.1.346：macOSサンドボックスの新設定、バックグラウンドセッション削除時のworktree保護など",
+      "summary": "Claude Code 2.1.346 が公開。CLIの変更83件。macOS のサンドボックス内でプロジェクト内の Git リポジトリをクローン・作成できるようにする設定、バックグラウンドセッション削除時に他セッションの worktree を残す修正など。",
+      "tips": [
+        "複数のバックグラウンドセッションを使う場合、削除時に別セッションの worktree が消える問題が修正された。",
+        "失敗したターンが OpenTelemetry で error として記録されるようになったとの指摘があり、エラー数を数えるダッシュボードは数値が変わる可能性がある。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2131563675374743689",
+          "author": "@ClaudeCodeLog",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/ishikawa_one/status/2131624815589204205",
+          "author": "@ishikawa_one",
+          "label": "関連",
+          "lang": ""
+        },
+        {
+          "url": "https://x.com/anhnt256/status/2131573250249597027",
+          "author": "@anhnt256",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-grok-build-v1-0-111-remote-control-624c2aa6",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Grok Build v1.0.111：Remote Control の安定性向上、応答しないバックグラウンドサービスの早期エラー化など",
+      "summary": "Grok Build の信頼性向上をまとめた投稿。Remote Control が再起動したチャットをより確実に扱い、リモートから開始したゴールはデスクトップではなくスマホ側の応答を待つようになった。応答しないバックグラウンドサービスはハングせず早めにエラーになり、Linux ではサンドボックス起動が速くなったという。",
+      "tips": [
+        "読めない Claude 設定ファイルがある場合、権限ルールを読み込めなかった警告が出るようになった。Claude Code の設定を引き継いでいる場合は起動時の警告を確認する。※リリースノートを転載した非公式アカウントの投稿。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/XFreeze/status/2131620290484695336",
+          "author": "@XFreeze",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-claude-code-grok-build-claude-md-mcp-cla-fbc32b6b",
+      "pillar": "ai-coding",
+      "subcategoryId": "mcp-harness",
+      "title": "Claude Code の設定は Grok Build でもそのまま読める：CLAUDE.md・スキル・MCP・フック。ただし .claude/rules に注意",
+      "summary": "Grok Build はリポジトリの CLAUDE.md、スキル、MCP サーバー、.claude/settings.json のフックをそのまま読み、スキルはスラッシュコマンドとしても表示されるという。",
+      "tips": [
+        ".claude/rules/ からは、そのフォルダ直下にある通常の .md だけを読み、frontmatter は取り除くという。paths: で適用範囲を絞ったルールは毎回読み込まれ、サブフォルダのルールは読み込まれない。",
+        "何が読み込まれたかは grok inspect で確認できる。※個人の検証投稿。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/kulichRS/status/2131801671516999940",
+          "author": "@kulichRS",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-claude-code-unix-git-diff-claude-p-0eafed1c",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code を Unix ツールとして使う：git diff をパイプして claude -p に渡す",
+      "summary": "git diff main | claude -p \"write release notes for this\" のように、差分を Claude Code に渡してリリースノートを書かせる例。-p は1つのプロンプトを実行して答えを出力する。",
+      "tips": [
+        "--output-format json を付けるとスクリプトで扱いやすくなり、CI で実行したり他のコマンドへパイプしたりできる。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/cafonsomota/status/2131750934212395477",
+          "author": "@cafonsomota",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-14e5aa8b",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "依存パッケージを更新させる前の指示例：ロックファイルと呼び出し箇所を確認し、承認まで編集させない",
+      "summary": "Claude Code や Codex に依存関係の更新を頼む前に、ロックファイルとすべての呼び出し箇所の確認、飛ばしたメジャーバージョンのリリースノートの確認、影響する破壊的変更の列挙、最小の更新と的を絞ったテスト計画の提案を求め、承認までファイルを編集しないよう指示する例。",
+      "tips": [
+        "「更新すること」より「何を更新するのか理解すること」が作業の本体、という考え方。更新前の調査だけを先にさせると差分を確認しやすい。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/StalwartCoder/status/2131820961242452060",
+          "author": "@StalwartCoder",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-agents-md-85c6c226",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "AGENTS.md には今日の機能ではなく、ビルドコマンドと守るべき不変条件を書く",
+      "summary": "AGENTS.md にビルドコマンドと厳守すべき不変条件を置き、Claude Code、Cursor、Codex で同じガードレールを共有する。機能の仕様はタスクごとの Markdown の計画に分け、出荷したら削除する、という提案。",
+      "tips": [
+        "AGENTS.md が機能説明で膨らんでいる場合は、恒久的なルールだけを残し、一時的な仕様を別ファイルへ切り出す。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/bridgedevio/status/2131780742203998272",
+          "author": "@bridgedevio",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-11-langchain-ripgrep-tree-sitter-markdow-339d954e",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "11のコーディングエージェントのソースコード調査：LangChain もベクトル検索も使わず、ripgrep・tree-sitter・Markdown のコンテキストファイル",
+      "summary": "Wavestone AI Lab が Claude Code、Codex CLI、Gemini CLI、Aider など11のコーディングエージェント（計約400万行）を読み、どのエージェントにも同じ7つの構成要素があると報告した内容の紹介。汎用エージェントフレームワークは使わず、自前の非同期ループ、ripgrep、tree-sitter、glob、Markdown のコンテキストファイルを使うという。",
+      "tips": [
+        "スキルファイルの採用は MCP より多く、11のうち9対8。構成の説明であり、ベンチマークやランキングではない。Mini-SWE-Agent の結果は自己申告。※紹介投稿（二次情報）。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/webtkdev/status/2131866180633715137",
+          "author": "@webtkdev",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/ymgbuilds/status/2131875954519589258",
+          "author": "@ymgbuilds",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-claude-code-v2-1-346-otel-log-system-pro-c9daa0c5",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code v2.1.346 の主要アップデート解説：OTEL_LOG_SYSTEM_PROMPTS を実機検証",
+      "summary": "クラスメソッドの石川氏が、Claude Code v2.1.346 の主要アップデートを解説。システムプロンプトを OpenTelemetry のスパンに記録できる OTEL_LOG_SYSTEM_PROMPTS を実機で検証し、macOS サンドボックスの新設定や claude -p の終了ステータスなど、更新前に確認したい変更をまとめている。",
+      "tips": [
+        "OpenTelemetry で Claude Code を監視している場合や claude -p をスクリプトで使う場合は、更新前に終了ステータスなどの変更点を確認する。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ishikawa_one/status/2131624815589204205",
+          "author": "@ishikawa_one",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://dev.classmethod.jp/articles/20261212-cc-updates-v2-1-346/",
+          "author": "クラスメソッド DevelopersIO",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-mac-mini-claude-code-slack-codex-grok-1e335682",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Mac mini の Claude Code を Slack から使う環境を再現するスキルを公開：実装は Codex、調査は Grok などに振り分け",
+      "summary": "Mac mini で Claude Code を動かし、スマホの Slack から仕事を頼む環境を再現できるスキルを公開。Claude Code が窓口になり、実装は Codex、調べものは Antigravity や Grok、外に出したくない文章はローカルの Ollama に振り分ける。中継は cc-connect。",
+      "tips": [
+        "Slack チャンネルを部署に見立て、スレッド1本を1件の案件として扱う。",
+        "依頼を受けたら、まず「こう理解した、誰に回す」と返させる。",
+        "「始めます」と書いたまま止まることがあったため監視して続けさせ、上限で止まったスレッドは解除後に再開させる。",
+        "投稿と公開は毎回、本人の OK を待つ運用にしている。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/Frac_tart/status/2131533430873825365",
+          "author": "@Frac_tart",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-claude-code-settings-json-fef8aef9",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code の settings.json に // コメントを書いたら、設定がすべて読み込まれなくなった",
+      "summary": "settings.json の行の後ろにメモのつもりで // のコメントを1つ足したところ、「These settings did not load」と表示され、.env を読ませない設定やフックもすべて外れたという記録。",
+      "tips": [
+        "JSON にはコメントを書けない。settings.json にメモを残したい場合はコメントを書かず、変更後に設定が読み込まれているか確認する。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/micro_workerai/status/2131715689148830000",
+          "author": "@micro_workerai",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-astro-git-cms-sveltia-cms-d0296a5d",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Astro の静的サイトに、Git をデータベースにしたヘッドレス CMS（Sveltia CMS）を追加した構成",
+      "summary": "Astro で作った静的サイトに、Git をデータベースとして使うヘッドレス CMS を追加した事例。管理画面は Sveltia CMS、テスト環境は Cloudflare Pages。サーバー側にデータベースや管理用 API は持たせていない。",
+      "tips": [
+        "CMS が書き込めるのは staging ブランチだけにし、本番へはプルリクエストを通して出す。",
+        "管理画面のファイルはリポジトリ直下の cms/ に置き、テスト環境のビルドのときだけ dist/admin/ にコピーする。本番には /admin/ 自体がない。",
+        "テスト環境へのログイン（自前の OIDC）と、CMS から GitHub へ書き込むログインを分ける。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/phosprism/status/2131710308414804021",
+          "author": "@phosprism",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-13-bdd-ai-feature-1-15-claude-code-8c47612c",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "「BDD × AI」：.feature 全体を対象に、1回の指示で15件のシナリオが成功するまで Claude Code に実装させる",
+      "summary": "連載「BDD × AI」の Python 編で、.feature の全体を対象に、1回の指示で15件のシナリオが成功する状態まで Claude Code に実装させた記録。実装前に AI が提示した実装名の案と判断の質問も紹介している。",
+      "tips": [
+        "Gherkin で書いた仕様を受け入れ条件にし、シナリオの成功で完了を判定する進め方の参考になる。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/fullness_furu/status/2131578059778375803",
+          "author": "@fullness_furu",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    }
+  ]
+}

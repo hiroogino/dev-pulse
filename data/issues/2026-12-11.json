@@ -1,0 +1,369 @@
+{
+  "issueDate": "2026-12-11",
+  "issueNumber": 2,
+  "publishedAt": "2026-12-11T07:30:00+09:00",
+  "period": "12/10 10:30〜12/11 08:50 JST ごろ（UTC 12/10 01:30〜）",
+  "summary": "今日は、「Astro 7.5 リリース」「Next.js公式ブログ」を Frontend Trends で取り上げます。AI Coding Trends では、「Claude Duet が正式提供、Claude Code とも連携」を紹介します。",
+  "status": "published",
+  "articles": [
+    {
+      "id": "2026-12-11-astro-7-5-sqlite-1df78581",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Astro 7.5 リリース：大規模コンテンツコレクションをSQLiteに逃がす実験的ストレージドライバー、ポータブルなビルド出力",
+      "summary": "Astro公式が7.5を発表。実験的な content collection のストレージドライバー（公式SQLiteドライバー付き）で、大きなコレクションをメモリに載せずに扱える。加えて、ビルド成果物を別ディレクトリや別マシンへ移しても動くポータブルなビルド出力、Rust製の新しい画像サービス、サーバーアイランドのルートプレフィックス変更に対応。",
+      "tips": [
+        "既存プロジェクトの更新は npx @astrojs/upgrade（@astrojs/node や @astrojs/mdx を使っていれば一緒に更新）。",
+        "CIでビルドした dist/ を別パスに配置する運用なら、ポータブルなビルド出力が効く。Nodeアダプターのstandaloneモードでは dist/ の隣に node_modules/ を置き node dist/server/entry.mjs で起動（公式ブログより）。",
+        "数千件規模のコレクションがあるなら、experimental.collectionStorageDrivers と @astrojs/collection-storage-sqlite を検証ブランチで試す。実験的機能なので本番は様子見。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/astrodotbuild/status/2131065970680627359",
+          "author": "@astrodotbuild",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://astro.build/blog/astro-750/",
+          "author": "Astro 7.5 公式ブログ",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-next-js-9e4dfeab",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Next.js公式ブログ：アップグレードごとに「安全・高速・高品質」にするためのセキュリティ強化・日次ベンチマーク・エージェント評価",
+      "summary": "Next.js公式は、コーディングエージェントがコードを生成する時代には、フレームワークは機能だけでなくリリースを重ねるごとに本番アプリを安全・高速・良くする仕組みで選ばれる、と説明。プロアクティブな監査や敵対的PRレビュー、日次のカナリアベンチマークと自動PRバイセクト、エージェント向けのフルアプリ評価に投資していると紹介。",
+      "tips": [
+        "公式ブログによると、公開されたNext.jsのセキュリティアドバイザリは2024年6件、2025年14件、2026年51件以上。増加は監査・報告の活発化を反映したもので、セキュリティは低下していないと同ブログは説明。",
+        "Next.js 16.5 の画像最適化 safe mode（experimental.imgOptSafeMode）は、メモリ安全なRustライブラリをサンドボックス内で動かす仕組み。画像最適化を使う案件は有効化を検討。",
+        "アップグレード判断の材料として、公式ブログのベンチマーク項目（ビルド成功率、ナビゲーション遅延、dev起動、運用コスト）を自案件のチェック項目に流用できる。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/nextjs/status/2131067771027124295",
+          "author": "@nextjs",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
+          "author": "Next.js公式ブログ",
+          "label": "補足",
+          "lang": ""
+        },
+        {
+          "url": "https://x.com/rauchg/status/2131082259918938388",
+          "author": "@rauchg",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-chrome-2-supports-at-rule-named-feature-3e343421",
+      "pillar": "frontend",
+      "subcategoryId": "web-standards-browser",
+      "title": "Chrome：機能検出のハックを減らす2つの @supports 関数（at-rule() と named-feature()）",
+      "summary": "Chromium公式が、@supports at-rule(...) で @starting-style のようなアットルールの対応を、@supports named-feature(...) で新しい構文を伴わない挙動変更を検出できると紹介。CSS Wrapped 2026 のハイライトのひとつ。",
+      "tips": [
+        "新しいCSS機能を段階的に導入するとき、JavaScriptでの機能検出やハックの代わりに @supports 内で判定できるか確認する。対応ブラウザの範囲は採用前に要確認。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ChromiumDev/status/2131068632377458721",
+          "author": "@ChromiumDev",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-apple-ecdsa-p-256-2027-3-15-apple-829730c5",
+      "pillar": "frontend",
+      "subcategoryId": "web-standards-browser",
+      "title": "Appleも認証局のECDSA P-256鍵を非推奨に：2027年3月15日以降、該当サイトはApple端末で接続エラー",
+      "summary": "Vercel CEO の @rauchg によると、AppleがGoogle Chromeに続いて、認証局（CA）のECDSA P-256鍵を2027年3月15日という短い期限で非推奨にする。それ以降、影響を受けるサイトをApple端末のブラウザやiOS/macOSアプリから開くとセキュリティエラーで接続できない。VercelはP-384証明書を自動で展開中とのこと。",
+      "tips": [
+        "自サイトやクライアントサイトの証明書チェーンに使われているCAの鍵アルゴリズムを確認し、ホスティング事業者の案内をチェック。期限が短いので早めに。※Vercel側の発表に基づく情報。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/rauchg/status/2130844732251324793",
+          "author": "@rauchg",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-hono-5-0-0-esm-cloudflare-cli-1-0-typesc-adbf1997",
+      "pillar": "frontend",
+      "subcategoryId": "typescript",
+      "title": "週刊プログラミングニュース：Hono 5.0.0（ESM専用化）、Cloudflare CLI 1.0、TypeScript 7.1 RC",
+      "summary": "12/4〜12/10の更新をまとめた日本語の週刊ニュース。Hono 5.0.0 は本体パッケージがESM専用になり、ランタイム別アダプターが別パッケージに分かれた。Cloudflareの新CLI「cf」が一般提供。TypeScript 7.1 RC では、インポート属性に応じてテキストやバイト列などの型を宣言できるようになるとしている。",
+      "tips": [
+        "Hono v4からの移行を見積もるなら、モジュール形式、アダプターの参照先、削除された非推奨APIの利用箇所を確認（投稿より）。",
+        "TypeScript 7.1 はリリース候補段階。本番採用は正式版を待つ。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ChartDesign/status/2131150838257324182",
+          "author": "@ChartDesign",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-claude-duet-claude-code-26dad74c",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Duet が正式提供、Claude Code とも連携：セッションの開始や実行中セッションへの指示が可能",
+      "summary": "Claude公式によると、プロアクティブな業務エージェント「Claude Duet」がリサーチプレビューを卒業。ClaudeDevs は、DuetからClaude Codeの新しいセッションを開始したり、クラウドやRemote Control経由でローカルの実行中セッションにメッセージを送ったりできると説明。",
+      "tips": [
+        "バグ報告をDuetに渡してClaude Codeに引き継がせる、リファクタの進み具合をDuetから確認する、といった使い方が紹介されている。Claude Codeの作者 @bcherny は、散歩中にDuetへToDoを話すと戻る頃にはPRができている、と自分の使い方を紹介。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ClaudeDevs/status/2131092474659541373",
+          "author": "@ClaudeDevs",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/claudeai/status/2131090969177334183",
+          "author": "@claudeai",
+          "label": "関連",
+          "lang": ""
+        },
+        {
+          "url": "https://x.com/bcherny/status/2131105499487887415",
+          "author": "@bcherny",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-claude-approvals-team-enterprise-observe-3d21506a",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Claude Approvals（Team/Enterprise向けベータ）：ポリシーファイルで承認範囲を決め、observeモードで試してから適用",
+      "summary": "ClaudeDevs が、Claude Approvals の設定方法を説明。ポリシーファイルで、どのPRをClaudeが承認できるか、誰がサインオフするかを定める。まず observe モードで実際のPRに対してどう判断するかを確認してから、enforce（適用）に切り替える流れ。",
+      "tips": [
+        "AIによるPR承認を入れるなら、いきなり適用せず observe モードで判定結果を人間のレビューと突き合わせてから。対象はTeam/Enterpriseプランのベータ。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ClaudeDevs/status/2131114528100237504",
+          "author": "@ClaudeDevs",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-claude-changelog-claude-code-claude-plat-739fd09d",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude に changelog ページが登場：アプリ・Claude Code・Claude Platform の更新を1か所で確認",
+      "summary": "Claude公式が、Claudeアプリ、Claude Code、Claude Platform の新機能をまとめて見られる changelog を公開。製品やローンチ段階で絞り込みでき、RSSでの購読も可能。",
+      "tips": [
+        "Claude Codeの細かな更新（権限やサンドボックスの既定変更など）を追うならRSS購読が楽。日本語の解説アカウントの情報を鵜呑みにせず、ここで一次確認できる。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/claudeai/status/2131062331207569431",
+          "author": "@claudeai",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://claude.com/changelog",
+          "author": "Claude changelog",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-vs-code-sweeper-25-000-issue-ai-2d97e2d6",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "VS Code Sweeper：25,000件超のIssueをAIでレビュー、「提案→別モデルで再確認→自動クローズ」の段階導入",
+      "summary": "VS Code公式が、OpenClawのClawSweeperに着想を得たAI Issueレビューツール「VS Code Sweeper」を紹介。25,000件超のIssueをレビューした。公式ブログによると、最初は提案のみ、8月に別モデルによる二次レビューを追加、10月下旬から二次レビューを通った提案だけボットがクローズ、という3段階で導入した。",
+      "tips": [
+        "AIにIssue整理を任せるなら「まず提案だけ、人が判断」から始め、精度を見て段階的に自動化する設計が参考になる。",
+        "公式ブログによると、クローズ提案約3,300件のうち4分の3がクローズされ、誤クローズは把握している範囲で6件（うちボットによるもの1件）。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/code/status/2131047468062199968",
+          "author": "@code",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper",
+          "author": "VS Code公式ブログ：VS Code Sweeper",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-cursor-grok-build-co-authored-by-cursor-3d38301d",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Cursor／Grok Build のコミットに付く「Co-authored-by: Cursor」を消す設定",
+      "summary": "Cursor や Grok Build がコミットに付ける「Co-authored-by: Cursor」行を消す方法として、~/.cursor/cli-config.json に attribution 設定を追加するようエージェントに頼む、というユーザーのTips。",
+      "tips": [
+        "設定例：\"attribution\": { \"attributeCommitsToAgent\": false, \"attributePRsToAgent\": false } を ~/.cursor/cli-config.json に追加。※個人ユーザーの投稿で、公式ドキュメントでの確認はしていない。",
+        "```json { \"attribution\": { \"attributeCommitsToAgent\": false, \"attributePRsToAgent\": false } } ```"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/perlausten/status/2130993074599874789",
+          "author": "@perlausten",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-lauren-tan-pstack-claude-code-6824c5f6",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Lauren Tan氏のスキル集「pstack」がClaude Codeにも：エージェントに「自分の仕事を証明させる」",
+      "summary": "React Compiler の開発にも関わった Lauren Tan 氏のスキル集 pstack（59スキル・22手順書）をClaude Codeに入れる方法を紹介した日本語投稿。中心は prove-it-works の原則で、「コンパイルが通った」は証拠に数えず、動作を直接確かめる。",
+      "tips": [
+        "入れ方：/plugin marketplace add cursor/plugins → /plugin install pstack@cursor-plugins（投稿より。MIT）。",
+        "使えるスキル：/interrogate（別モデルに穴を探させ、実際に動かして失敗を示せた指摘だけ残す）、/create-verification-skill（アプリ専用の検証スキルを作る）。",
+        "トークン消費は大きめ。投稿が引く検証動画では約30分の作業が約1時間に（代わりに誤った主張を3つ検出）。全部入れず考え方だけ借りるのも手。※二次情報。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/yomi_se_teiten/status/2130882619256820050",
+          "author": "@yomi_se_teiten",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-claude-code-4-frontmatter-model-98712426",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Codeのスキルをチームで育てる運用：スキル化の基準4つと frontmatter の model 指定の落とし穴",
+      "summary": "Claude Codeのスキルをチームで育てたQiita記事の紹介。スキルにする基準は「また同じ作業をしそう」「手順が長い」「間違えると痛い」「引き継ぎが絡む」の4つ。後半では、frontmatter の model を付けるとそのターンの残り全部に効くため、途中で呼ばれる補助スキルには付けない方針になった、と紹介している。",
+      "tips": [
+        "読み取り専用にしたいスキルは、allowed-tools を足すだけでは禁止できない。disallowed-tools で編集系ツールを外す。",
+        "スキルは作ることより運用の線引きで差が出る、というのが投稿の結論。※Qiita記事の紹介（二次情報）。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/_TK_YM_/status/2131154510768644165",
+          "author": "@_TK_YM_",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-claude-code-30-cleanupperioddays-9d5201c9",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Codeのセッション履歴は既定で30日で消える：cleanupPeriodDays の設定と型ミスの注意",
+      "summary": "Claude Code の ~/.claude/projects/ 以下のセッション履歴（jsonl）は、既定で30日後に通知なく削除される、という検証を紹介した日本語投稿。残したい場合は ~/.claude/settings.json に \"cleanupPeriodDays\": 3650 と書く。別の投稿では、この値を文字列の \"7\" と書くと、そのファイルの deny 設定が丸ごと無効になる、とQiitaの検証記事が報告していると紹介。",
+      "tips": [
+        "履歴を長く残すなら cleanupPeriodDays を数値（クォートなし）で設定。すでに消えた分は戻らない。",
+        "確認手順（投稿より）：jq empty ~/.claude/settings.json でJSON構文を確認 → claude doctor を実行 → cleanupPeriodDays が数値になっているか目視。※二次情報。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/Rascal_AI_Dev/status/2130916944903835780",
+          "author": "@Rascal_AI_Dev",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://x.com/Rascal_AI_Dev/status/2130841327424442471",
+          "author": "@Rascal_AI_Dev",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-11-hono-yusukebe-github-hono-kun-pr-mizu-ku-58033ab6",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "Hono作者・yusukebe氏：GitHub上でエージェント「Hono-kun」がPRを作り「Mizu-kun」がレビューする運用を開始",
+      "summary": "Hono作者の yusukebe 氏が、HonoのGitHubで、Hono-kun がPRを作り Mizu-kun がレビューする流れを本格的に回し始めたと投稿。関連投稿では、AIが「想定外の使い方」をバグとして報告してくるため、OSSでは想定外の使い方をなるべく潰すのがよい、という気づきも述べている。",
+      "tips": [
+        "OSSやチーム開発でエージェントにPR作成とレビューを分担させる事例。AIが指摘してくる想定外の使い道を、仕様やテストで先に潰しておく発想はライブラリ開発以外にも応用できる。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/yusukebe/status/2130890622466949275",
+          "author": "@yusukebe",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://x.com/yusukebe/status/2130893822947479943",
+          "author": "@yusukebe",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    }
+  ]
+}

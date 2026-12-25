@@ -1,0 +1,30 @@
+{
+  "pillars": [
+    {
+      "id": "frontend",
+      "nameEn": "Frontend Trends",
+      "nameJa": "フロントエンドの技術動向",
+      "description": "フロントエンド技術の進化を、「何を使って開発するか」という視点で紹介します。"
+    },
+    {
+      "id": "ai-coding",
+      "nameEn": "AI Coding Trends",
+      "nameJa": "AIコーディングの動向",
+      "description": "開発手法の進化を、「どのように開発するか」という視点で追います。"
+    }
+  ],
+  "subcategories": [
+    { "id": "react-next-vue", "pillarId": "frontend", "name": "React・Next.js・Vue" },
+    { "id": "html-css-js", "pillarId": "frontend", "name": "HTML・CSS・JavaScript" },
+    { "id": "typescript", "pillarId": "frontend", "name": "TypeScript" },
+    { "id": "ui-ux-ds", "pillarId": "frontend", "name": "UI/UX・デザインシステム" },
+    { "id": "web-standards-browser", "pillarId": "frontend", "name": "Web標準・ブラウザ動向" },
+    { "id": "dev-tools-libraries", "pillarId": "frontend", "name": "開発ツール・ライブラリ" },
+    { "id": "claude-cursor-codex", "pillarId": "ai-coding", "name": "Claude Code・Cursor・Codex" },
+    { "id": "ai-coding-agents", "pillarId": "ai-coding", "name": "AIコーディングエージェント" },
+    { "id": "vibe-coding", "pillarId": "ai-coding", "name": "バイブコーディング" },
+    { "id": "mcp-harness", "pillarId": "ai-coding", "name": "MCP・ハーネスエンジニアリング" },
+    { "id": "ai-driven-dev", "pillarId": "ai-coding", "name": "AI駆動開発" },
+    { "id": "workflow-qa", "pillarId": "ai-coding", "name": "開発ワークフロー・QA" }
+  ]
+}

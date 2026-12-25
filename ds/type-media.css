@@ -1,0 +1,34 @@
+/**
+ * 自動生成ファイル。直接編集しない。
+ * 再生成: npm run build:tokens（元データは tokens/ の JSON）
+ */
+
+[data-product-type="media"] {
+  --media-body-measure: 38ic; /** メディア本文1行の上限。全角38字相当。DTCG の dimension に ic が無いため other。利用側は ic 非対応向けに 38em を先に書く */
+  --typography-body-default-font-family: var(--font-family-jp); /** メディアの本文。theme の body-default を [data-product-type="media"] で上書きする（2026-12-23 案A） */
+  --typography-body-default-font-weight: var(--font-weight-regular); /** メディアの本文。theme の body-default を [data-product-type="media"] で上書きする（2026-12-23 案A） */
+  --typography-body-default-font-size: var(--font-size-16); /** メディアの本文。theme の body-default を [data-product-type="media"] で上書きする（2026-12-23 案A） */
+  --typography-body-default-line-height: var(--font-line-height-body-practice); /** メディアの本文。theme の body-default を [data-product-type="media"] で上書きする（2026-12-23 案A） */
+  --typography-body-small-font-family: var(--font-family-jp); /** メディアの補足。theme の body-small を [data-product-type="media"] で上書きする（2026-12-23 案A） */
+  --typography-body-small-font-weight: var(--font-weight-regular); /** メディアの補足。theme の body-small を [data-product-type="media"] で上書きする（2026-12-23 案A） */
+  --typography-body-small-font-size: var(--font-size-14); /** メディアの補足。theme の body-small を [data-product-type="media"] で上書きする（2026-12-23 案A） */
+  --typography-body-small-line-height: var(--font-line-height-body-note); /** メディアの補足。theme の body-small を [data-product-type="media"] で上書きする（2026-12-23 案A） */
+  --type-border-frame: var(--border-width-bold); /** カード・ヘッダーなどの枠線の太さ */
+  --type-border-control: var(--border-width-bold); /** ボタンの枠線の太さ */
+  --type-border-pane: var(--border-width-bold); /** 作業欄どうしの仕切りの太さ（作業ツール以外は枠と同じ） */
+  --type-shadow-raised: var(--shadow-hard-md); /** カードの硬い影 */
+  --type-shadow-control: var(--shadow-hard-md); /** ボタンの硬い影 */
+  --type-shadow-pane: var(--shadow-none); /** 作業欄の影（付けない） */
+  --type-shadow-raised-hover: var(--shadow-hard-sm); /** カードのホバー時の硬い影（既定より 1px 縮める） */
+  --type-shadow-raised-active: var(--shadow-hard-xs); /** カードの押下時の硬い影（既定より 2px 縮める） */
+  --type-shadow-control-hover: var(--shadow-hard-sm); /** ボタンのホバー時の硬い影（既定より 1px 縮める） */
+  --type-shadow-control-active: var(--shadow-hard-xs); /** ボタンの押下時の硬い影（既定より 2px 縮める） */
+  --type-radius-card: var(--radius-12); /** カードの角丸 */
+  --type-radius-control: var(--radius-8); /** ボタンなどの操作部品の角丸 */
+  --type-radius-label: var(--radius-full); /** ラベル（タグ・バッジ）の角丸 */
+  --type-font-heading: var(--font-family-jp); /** 見出し（H2〜H4）の書体。3タイプともゴシック */
+  --type-font-hero: var(--font-family-jp); /** 入口の大きいタイトルの書体 */
+  --media-paragraph-gap: var(--space-20); /** メディア本文の段落間余白 */
+  --type-footer-background: var(--color-bg-default); /** フッターの背景 */
+  --type-footer-border: var(--color-border-frame); /** フッター上端の線 */
+}

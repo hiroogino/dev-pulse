@@ -1,0 +1,11 @@
+{
+  "name": "dev-pulse",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs --offline",
+    "test": "node scripts/test.mjs",
+    "migrate": "node scripts/migrate.mjs"
+  }
+}

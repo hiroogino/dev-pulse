@@ -1,0 +1,475 @@
+{
+  "issueDate": "2026-12-23",
+  "issueNumber": 13,
+  "publishedAt": "2026-12-23T07:30:00+09:00",
+  "period": "12/22 07:30〜12/23 07:30 JST ごろ（UTC 12/21 22:30〜）",
+  "summary": "今日は、「React 公式」を Frontend Trends で取り上げます。AI Coding Trends では、「Next.js 公式が Opus 5.6 と Sonnet 5.6 を評価」「Cursor（Grok Build）などでフォルダを開くだけでコードが実行される脆弱性」を紹介します。",
+  "status": "published",
+  "articles": [
+    {
+      "id": "2026-12-23-react-oxc-react-compiler-react-react-com-b41f6216",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "React 公式：Oxc React Compiler が React に移管され、正式な React Compiler としてリリース予定",
+      "summary": "React 公式（@reactjs）は、Oxc React Compiler が React に移管され、正式な React Compiler としてリリースする予定だと発表した。Oxc 版は Babel 版より 12〜16 倍速いとされる。",
+      "tips": [
+        "Babel 版を使っている場合は babel-plugin-react-compiler@2.0.0 から内部が Oxc になる予定。oxc-transform-react を使っているなら、すでに正式版となる実装を使っていることになる。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/reactjs/status/2135489899654517127",
+          "author": "@reactjs",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/reactjs/status/2135490971609821661",
+          "author": "@reactjs",
+          "label": "関連",
+          "lang": ""
+        },
+        {
+          "url": "https://github.com/react/compiler",
+          "author": "react/compiler（GitHub）",
+          "label": "補足",
+          "lang": ""
+        },
+        {
+          "url": "https://x.com/reactjs/status/2135490026079395956",
+          "author": "@reactjs",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-oxlint-v1-99-0-oxfmt-v0-84-0-rust-svelte-689dbaeb",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Oxlint v1.99.0 / Oxfmt v0.84.0：Rust による Svelte のネイティブフォーマット、React Compiler の性能改善",
+      "summary": "Svelte チームの @dummdidumm_ が「Oxlint 🤝 Svelte」として紹介したリリース。Oxc の @Cameron_C2 によると、Oxlint v1.99.0 と Oxfmt v0.84.0 では、Rust による Svelte のネイティブフォーマット、React Compiler の多数の性能最適化、JS リンタープラグインの高速化、JS/TS フォーマットの 5.5% 高速化などが入った。",
+      "tips": [
+        "Svelte プロジェクトで Oxfmt を試すなら v0.84.0 以降を入れ、既存のフォーマッターとの差分を確認する。React Compiler を有効にした Oxlint の実行時間も比べてみる価値がある。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/dummdidumm_/status/2135175836105838595",
+          "author": "@dummdidumm_",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.99.0",
+          "author": "oxlint_v1.99.0 リリース",
+          "label": "補足",
+          "lang": ""
+        },
+        {
+          "url": "https://x.com/Cameron_C2/status/2135096645406855494",
+          "author": "@Cameron_C2",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-react-tla-react-19-3-1-tla-react-029a6bc7",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "react-tla 公開：React 19.3.1 の TLA+ 仕様で、自分のコードが React の約束を守っているか形式検証",
+      "summary": "@_philpl が、React と React ライブラリ向けの形式検証スイート react-tla を公開した。react@19.3.1 の、実行トレースで裏付けられた TLA+ 仕様と、CLI と skill を組み合わせ、React の契約に照らして自分のコードを証明する。いくつかの人気ライブラリにエージェントを向けたところ、10分以内にエッジケースのバグを見つけたという（作者の報告）。",
+      "tips": [
+        "hooks、Suspense、非同期の競合など、テストだけでは拾いにくい振る舞いの検証に向く",
+        "日本語での紹介（@cu30rry_）では、reconciler・hooks・Suspense・Activity・RSC/Flight・hydration・React Native（Fabric 含む）まで対象とされている"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/_philpl/status/2135028016099033379",
+          "author": "@_philpl",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/cu30rry_/status/2135336044480647251",
+          "author": "@cu30rry_",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-orval-typescript-7-1-content-mapper-open-5a680365",
+      "pillar": "frontend",
+      "subcategoryId": "typescript",
+      "title": "orval の次期リリース：TypeScript 7.1 の content mapper で、OpenAPI YAML から型を直接読み込む",
+      "summary": "@SoartecL は、orval の次のリリースで TypeScript 7.1 向けの content mapper が加わると紹介した。生成した型ファイルをコミットせずに、OpenAPI YAML から直接型を import でき、Go to Definition で YAML 内のスキーマへ飛べる。",
+      "tips": [
+        "OpenAPI から型を生成してコミットしているプロジェクトは、生成物の差分管理が不要になるか確認する。TypeScript 7.1 の content mappers を使う前提。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/SoartecL/status/2135155725722894487",
+          "author": "@SoartecL",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://orval.dev/docs/guides/content-mapper",
+          "author": "orval content mapper ガイド",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-deno-v2-9-10-c4d949cb",
+      "pillar": "frontend",
+      "subcategoryId": "dev-tools-libraries",
+      "title": "Deno v2.9.10：セキュリティリリース、早めの更新を推奨",
+      "summary": "Deno 公式（@deno_land）が Deno v2.9.10 を公開し、セキュリティリリースなのでできるだけ早く更新するよう呼びかけた。",
+      "tips": [
+        "`deno upgrade` で更新する。詳細は GitHub のリリースノートで確認する。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/deno_land/status/2135398998512984504",
+          "author": "@deno_land",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://github.com/denoland/deno/releases/tag/v2.9.10",
+          "author": "Deno v2.9.10 リリースノート",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-css-random-firefox-161-css-1ebdb59a",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "CSS `random()`：Firefox 161 で実装、CSS だけで範囲内のランダム値を得られる",
+      "summary": "Firefox の Web 開発チーム（@FirefoxWebDevs）が、アドベントカレンダー22日目として、Firefox 161 で実装された CSS `random()` を紹介した。CSS だけで、範囲内のランダムな値を使える。",
+      "tips": [
+        "ランダムな配置や遅延を JavaScript なしで書ける可能性がある。対応状況は MDN で確認し、未対応ブラウザ向けのフォールバックを用意する。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/FirefoxWebDevs/status/2135406825570742753",
+          "author": "@FirefoxWebDevs",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/random",
+          "author": "MDN: random()",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-chrome-devtools-dom-9c8a7d9c",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "Chrome DevTools：DOM ノードやネットワークリクエストにレビューコメントを残し、コーディングエージェントへ文脈を渡す",
+      "summary": "Chrome 公式開発者アカウント（@ChromiumDev）は、DOM ノードやネットワークリクエストにレビューコメントを残してコーディングエージェントに文脈を渡し、その応答を Chrome DevTools 内で見られる機能を紹介した。あわせて年末の DevTools の新機能として、CSS アンカー位置指定の視覚的なスウォッチ、ECMA-426 のソースマップスコープによる元の変数名表示、大きなトレース解析の約26%高速化を挙げている。",
+      "tips": [
+        "エージェントへの文脈コメントは Chrome 159 以降。UI の修正依頼を「この要素のここ」と画面上で指定して渡したいときに使える。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ChromiumDev/status/2135445401280872939",
+          "author": "@ChromiumDev",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-oxc-ecmascript-rolldown-vite-5be4e87c",
+      "pillar": "frontend",
+      "subcategoryId": "dev-tools-libraries",
+      "title": "Oxc が ECMAScript デコレーターの変換に対応、Rolldown と Vite にも近日搭載",
+      "summary": "@Cameron_C2 は、Oxc が ECMAScript デコレーターの変換に対応したと発表した。Rolldown と Vite にも近日入る予定。",
+      "tips": [
+        "デコレーターを使うライブラリ（依存性注入など）で、Babel や SWC の変換に頼っている場合は、Rolldown / Vite での対応後に置き換えられるか確認する。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/Cameron_C2/status/2135416258602705261",
+          "author": "@Cameron_C2",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-next-js-opus-5-6-sonnet-5-6-opus-5-6-pas-5ecb1b57",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Next.js 公式が Opus 5.6 と Sonnet 5.6 を評価：Opus 5.6 は pass@1 42%、`use client` を Opus 5.5 比で約40%削減",
+      "summary": "Next.js 公式が nextjs.org/evals での評価結果を公開。Opus 5.6 は pass@1 42%（$2.84/run）で Opus 5.5 の 17% から上昇、Sonnet 5.6 は 27%（$1.48/run）。",
+      "tips": [
+        "Opus 5.6 はサーバー優先のパターン、React transitions、`error.tsx` の利用が増えた。Sonnet 5.6 は `use client` をほぼ半減したが、レイアウトシフトは多めだった。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/nextjs/status/2135440352853258305",
+          "author": "@nextjs",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/nextjs/status/2135440364966392059",
+          "author": "@nextjs",
+          "label": "関連",
+          "lang": ""
+        },
+        {
+          "url": "https://nextjs.org/evals",
+          "author": "Next.js Evals",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-cursor-grok-build-cve-2026-70094-442eb146",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Cursor（Grok Build）などでフォルダを開くだけでコードが実行される脆弱性 CVE-2026-70094",
+      "summary": "@sysxplore によると、VS Code 内蔵 JavaScript デバッガーの脆弱性（CVE-2026-70094）の修正が、VS Code 派生の AI IDE に取り込まれておらず、Cursor、Antigravity、Positron は 12月21日時点で脆弱なままだった。",
+      "tips": [
+        "Devin Desktop は 3.17.16、Kiro は 1.7.25 で修正済みとのこと。修正が出るまでは、見覚えのないリポジトリをブラウザか使い捨て VM で確認する。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/sysxplore/status/2135195493223526551",
+          "author": "@sysxplore",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-kent-c-dodds-57244aeb",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "Kent C. Dodds のエージェント運用の要点：セッションの最後に「何がやりにくかったか」をエージェントに聞き、夜間に直させる",
+      "summary": "@neciudan が Kent C. Dodds の話から得た要点を10個にまとめ、Kent 本人（@kentcdodds）が「These are good tips」と引用した。エージェントに作業の摩擦を報告させ、それを改善作業につなげる運用や、エージェントに秘密情報そのものを見せない扱いなどが挙がっている。",
+      "tips": [
+        "セッションの最後に「どんな摩擦があったか」をエージェントに聞き、ship-PR の skill の最後で摩擦を記録させる。毎晩ジョブが分類し、分類ごとにエージェントを起動して直す",
+        "エージェントには GitHub トークンそのものではなく参照だけを渡し、サンドボックスが外向きの通信で差し替える。エージェントのプロフィールごとに必要な権限だけを与える"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/neciudan/status/2135389937834873098",
+          "author": "@neciudan",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/kentcdodds/status/2135402686497562991",
+          "author": "@kentcdodds",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-grok-build-cli-v1-0-118-tui-v2-0-27-pr-s-b1de2326",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Grok Build CLI v1.0.118 / TUI v2.0.27：PR リンクに状態アイコン、`/sessions` がセッション選択を開く",
+      "summary": "@GrokInsider が Grok Build CLI v1.0.118 の変更履歴を紹介した（非公式アカウントによる転載）。Grok Build 2.0 ではチャット内の PR リンクに open・draft・merged・closed を色で示すアイコンが付き、`/sessions` が `/resume` と同じセッション選択画面を開くようになった。",
+      "tips": [
+        "ほかに、離席中に終わったプロジェクトやセッションがサイドバーで青い菱形で示される、`/side` が `/btw` の別名になる、バックグラウンドのシェルコマンドが Ctrl+B で移しても出力を失わない、などの修正がある。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/GrokInsider/status/2135159920961921412",
+          "author": "@GrokInsider",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-claude-code-9-1-3-ab7246f5",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "食べログの販売管理チーム：Claude Code のスキルとエージェントを9か月育て、人が確認するレビュー指摘を約1/3に",
+      "summary": "@nagasawatsubasa が、食べログの販売管理チームが Claude Code のスキルとエージェントを9か月育てた記録を紹介した。スキル30本、エージェント66本を整備し、issue の URL を渡すと要件定義書からリリース判断まで工程別のエージェントが進める「auto-dev」を構築したという。",
+      "tips": [
+        "観点別の並列レビューと「要修正／要人確認／不要」の仕分けで、人が確認する指摘を約1/3にした",
+        "利用量の見える化と運用の見直しで、個人の AI 使用量は半分以下に。次の課題は動作確認と E2E の自動化",
+        "人のレビューを「AI が判断できないことの確認」に絞る設計が参考になる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/nagasawatsubasa/status/2135140772886229357",
+          "author": "@nagasawatsubasa",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-claude-code-941edb9f",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "テストケース作りを Claude Code のスキルに：期待結果に仕様書の根拠を付けさせ、仕様のあいまいさを質問として先に出させる",
+      "summary": "@yomi_se_teiten が、ゲーム開発の QA 担当がテストケース作成を Claude Code のスキルにした記録（Qiita）を紹介した。1機能あたり2〜3人日だった作業が半日〜1日になり、スキル作成には約1人日かかったという。",
+      "tips": [
+        "スキルには QA の資料4つ（テスト設計の技法、観点表、設計の流れ、ケースのひな形）を入れ、実行時は仕様書・機能名・アセットの版を渡す",
+        "手順は、仕様書と関連資料を読む → コードとマスタデータを読む → 境界値分析や状態遷移表で観点を整理 → 仕様のあいまいさと実装との食い違いを質問にまとめる → テストケースを書く",
+        "期待結果は推測で書かず、仕様書の該当箇所を必ず添えさせる。「質問の一覧を先に出す」段を入れておく"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/yomi_se_teiten/status/2135295517747781897",
+          "author": "@yomi_se_teiten",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-claude-code-orca-git-worktree-65ff52f1",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code を並列で回すなら Orca：タスクごとに git worktree を切り、作業場所の共有による事故を防ぐ",
+      "summary": "@sxzBST は、Claude Code を並列で回すときの事故は作業場所の共有から起きやすいとして、タスクごとに git worktree を切るツール Orca を紹介した。worktree の作成、.env のコピー、セットアップスクリプトの実行、エージェントの起動までを1操作で行う。",
+      "tips": [
+        "画面は要素を指してコメント、コードは diff の行にコメントしてまとめて送れる",
+        "注意点として、Yolo モードが既定で ON になっており確認なしにコマンド実行とファイル編集をするため、業務リポジトリでは最初に OFF にするか判断する。並列にすると利用上限の減りも早くなる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/sxzBST/status/2135279707017113844",
+          "author": "@sxzBST",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-css-gap-decorations-row-rule-column-rule-1776e073",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "CSS の gap decorations：`row-rule` と `column-rule` で Grid / Flex のカード間の区切り線を描く",
+      "summary": "@hiro_ghap1 は、Grid や Flex のカード間の区切り線を簡単に表示できるようになったとして、`row-rule` と `column-rule` を紹介した。gap に線が描かれ、折り返しに合わせて本数も自動で変わる。`rule-break` や `rule-inset` まで Zenn の記事にまとめている。",
+      "tips": [
+        "カード一覧の区切り線を疑似要素や border で調整している場合、gap に線を引く方法で折り返し時の線の扱いが簡単になるか試す。対応状況は記事で確認する。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/hiro_ghap1/status/2135291758493798703",
+          "author": "@hiro_ghap1",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://zenn.dev/hiro_ghap1/articles/css-gap-decorations-guide",
+          "author": "Zenn: CSS gap decorations ガイド",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-laiso-claude-code-pstack-skill-9bc542ee",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "laiso：Claude Code に pstack を入れた場合と入れない場合でベンチマークに差が出ず、skill は人間が読んで理解するほうがよいのでは",
+      "summary": "laiso は、Claude Code に pstack を入れた場合と入れない場合でベンチマークタスクを比べたが、ほとんど差が出なかったと書いた。エージェントに読ませるより、人間が読み物として理解するほうがよいのではないか、と述べている。",
+      "tips": [
+        "skill を追加したら、同じタスクで入れた場合と入れない場合を比べて効果を確かめる。効果が見えにくい skill は、チームの読み物やレビュー観点として使う手もある。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/laiso/status/2135303305098392001",
+          "author": "@laiso",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-23-cursor-grok-build-vs-code-ide-ed79aca2",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Cursor（Grok Build）などでフォルダを開くだけでコードが実行される脆弱性：VS Code の修正が取り込まれていない派生 IDE に注意",
+      "summary": "@sysxplore は、Cursor、Google の Antigravity、Positron でフォルダを開くと、「このファイルの作者を信頼しますか？」と聞かれる前に攻撃者のコードが実行されうると伝えた。原因は VS Code 内蔵の JavaScript デバッガーで、Microsoft は 2026年11月10日に VS Code 1.145.3 で修正済み（CVE-2026-70094、CVSS 8.8）。VS Code から派生した AI IDE が修正を取り込んでいなかったという。",
+      "tips": [
+        "投稿によると、Cognition は 12月8日に Devin Desktop 3.17.16 で修正し、Amazon の Kiro 1.7.25 にも修正済みの部品が入っている。Cursor、Antigravity、Positron は 12月21日時点で脆弱なままだった",
+        "Pluto Security の研究者は、悪用できる実証コードを見つけたとしており、「実際に悪用されている可能性を高める」としている（投稿者による紹介）",
+        "ベンダーが修正を出すまでは、見覚えのないリポジトリはブラウザか使い捨て VM で確認する、というのが投稿の勧め"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/sysxplore/status/2135195493223526551",
+          "author": "@sysxplore",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": true,
+      "originalSection": "今日のトップ3",
+      "status": "published"
+    }
+  ]
+}
