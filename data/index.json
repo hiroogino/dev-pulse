@@ -1,7 +1,16 @@
 {
   "site_name": "Dev Pulse.",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "issues": [
+    {
+      "issueDate": "2026-12-26",
+      "file": "issues/2026-12-26.json",
+      "article_count": 16,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
     {
       "issueDate": "2026-12-25",
       "file": "issues/2026-12-25.json",

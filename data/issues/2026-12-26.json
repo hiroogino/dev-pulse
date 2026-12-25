@@ -1,0 +1,456 @@
+{
+  "issueDate": "2026-12-26",
+  "issueNumber": 16,
+  "publishedAt": "2026-12-26T07:30:00+09:00",
+  "period": "12/25 07:30〜12/26 07:30 JST ごろ（UTC 12/24 22:30〜）",
+  "summary": "今日は、「Firefox 162 でクロスドキュメントのビュー遷移が利用可能に」「Meta のデザインシステム Astryx」を Frontend Trends で取り上げます。AI Coding Trends では、「Google の ARTEMIS で Android 実機を AI が操作してテスト」「AWS Labs の AI-DLC Workflows」を紹介します。",
+  "status": "published",
+  "articles": [
+    {
+      "id": "2026-12-26-firefox-162-cross-document-view-transitions-a1c4e802",
+      "pillar": "frontend",
+      "subcategoryId": "web-standards-browser",
+      "title": "Firefox 162 でクロスドキュメントのビュー遷移が利用可能に：複数ページのサイトでも、JavaScript なしでページ間をアニメーションできる",
+      "summary": "Firefox 開発者向け公式（@FirefoxWebDevs）は、アドベントカレンダー25日目として、クロスドキュメントのビュー遷移が Firefox 162 で入ったと案内した。複数ページ構成のサイトで、JavaScript を使わずにページ間をアニメーションできる。",
+      "tips": [
+        "対象はマルチページのサイト。ページ遷移そのものを、JavaScript なしでアニメーションできるという説明",
+        "書き方の詳細は、公式が示した MDN の @view-transition を確認する",
+        "対応は Firefox 162 からなので、対象ブラウザのバージョンを確認してから使う"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/FirefoxWebDevs/status/2136493709625627037",
+          "author": "@FirefoxWebDevs",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@view-transition",
+          "author": "MDN: @view-transition",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-astryx-meta-design-system-agent-ready-b7d19c44",
+      "pillar": "frontend",
+      "subcategoryId": "ui-ux-ds",
+      "title": "Meta のデザインシステム Astryx：人間と AI エージェントが同じ規約で UI を組む前提。CLI で AGENTS.md と CLAUDE.md を生成",
+      "summary": "@2020_hira は、Meta が社内の 13,000 以上のアプリを支えてきたデザインシステム「Astryx」を MIT ライセンスでオープンソース公開したと紹介した。現在はベータで、React 19 以上が前提。人間と AI エージェントが同じ規約とツールで UI を組む設計だと説明している。",
+      "tips": [
+        "`npx @astryxdesign/cli init` で、コンポーネントの設計ルールや利用ガイドが AGENTS.md や CLAUDE.md に自動生成されるという",
+        "内部実装は StyleX だが、配布されるのはビルド済み CSS。利用者側の Babel や PostCSS 設定は不要で、Tailwind CSS や CSS Modules から className 経由で上書きできる、との説明",
+        "アクセシビリティ対応のコンポーネントは 150 種超、テーマは neutral、matcha、y2k など 7 種類。いずれも CSS 変数ベース",
+        "標準 API を超えて手を入れる場合は、CLI の swizzle でソースをプロジェクト内に展開できるという。ベータである点は導入前に確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/2020_hira/status/2136301249280823307",
+          "author": "@2020_hira",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://x.com/about_hiroppy/status/2136381519849730342",
+          "author": "@about_hiroppy",
+          "label": "関連",
+          "lang": "en"
+        },
+        {
+          "url": "https://github.com/meta/astryx",
+          "author": "meta/astryx",
+          "label": "補足",
+          "lang": ""
+        },
+        {
+          "url": "https://x.com/kitadesign/status/2136360553790759285",
+          "author": "@kitadesign",
+          "label": "関連",
+          "lang": "ja"
+        }
+      ],
+      "featured": true,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-css-revert-rule-if-zenn-c3e81a10",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "CSS の revert-rule：いま適用している値がなかった場合の値に戻し、同じレイヤーの指定は残せる",
+      "summary": "@hiro_ghap1 は、CSS の revert-rule が便利だと紹介した。現在適用する値がなかった場合の値にでき、同じレイヤーの指定は残せるという。if() との組み合わせまで Zenn にまとめている。",
+      "tips": [
+        "revert-rule は、現在適用する値がなかった場合の値に戻す用途として説明されている",
+        "同じレイヤーの指定は残る、という点が使いどころ",
+        "if() との組み合わせは、投稿者が示した Zenn の記事で確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/hiro_ghap1/status/2136378915920781502",
+          "author": "@hiro_ghap1",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://zenn.dev/hiro_ghap1/articles/css-revert-rule-guide",
+          "author": "CSS revert-rule ガイド",
+          "label": "補足",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-shadeed-navigation-in-the-browser-d4f20b91",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "Ahmad Shadeed：ブラウザをデザインの場にして、モダン CSS でナビゲーションを組み立てる",
+      "summary": "Ahmad Shadeed（@shadeed9）は、ブラウザをデザインの媒体として使い、ナビゲーションを設計する過程を公開した。random()、style queries、:has()、container queries、text balancing、flex balancing などを挙げている。",
+      "tips": [
+        "ナビゲーションの検討に、random()、style queries、:has()、container queries を組み合わせている",
+        "テキストのバランスと flex のバランスも、同じ検討の中で扱っている",
+        "手順の詳細は、投稿がリンクする記事「Designing a navigation in the browser」を見る"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/shadeed9/status/2136365842300575919",
+          "author": "@shadeed9",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://ishadeed.com/article/navigation-in-the-browser/",
+          "author": "Designing a navigation in the browser",
+          "label": "補足",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-css-anchor-positioning-agent-prompt-e5a73c22",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "CSS アンカー位置指定の見直し：切れるメニューや、JS で反転しているポップオーバーをエージェントに探させる",
+      "summary": "Scott Tolinski（@stolinski）は、Firefox 147 で CSS anchors が入ったことに触れ、エージェントへ渡すプロンプトを示した。メニューやポップオーバーが切れる箇所、JavaScript で反転している箇所を探し、position-try: flip-block が使えるかを理由つきで挙げさせ、コードへリンクさせる。まだ編集はさせない、という指示。",
+      "tips": [
+        "プロンプトの目的は、CSS anchor positioning が役立つ箇所の洗い出し",
+        "探す対象は、クリップされるメニューやポップオーバー、および JS で反転しているもの",
+        "position-try: flip-block を使えるかと、その理由を聞き、コードへのリンクを付けさせる",
+        "「No edits yet」とあるので、最初は調査だけにして、修正は後回しにする"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/stolinski/status/2136552560052064451",
+          "author": "@stolinski",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position-try",
+          "author": "MDN: position-try",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-nextjs-turbopack-webpack-config-f6b84d03",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Next.js を Turbopack へ移す前に、next.config の webpack 関数を見る",
+      "summary": "@mo_tawfik89 は、Next.js プロジェクトを Turbopack へ移すなら、まず next.config.js の webpack 関数の中身を見るとよい、と書いた。古いプロジェクトでは、特定のファイル種別向けの数行が残っていることがあり、アプリのどの部分がそれに依存しているかを知る価値があるという。",
+      "tips": [
+        "移行の最初の確認場所は next.config.js の webpack 関数",
+        "古いプロジェクトでは、特定のファイル種別のための設定が残っていないかを見る",
+        "投稿では、2026年12月17日公開の Next.js v16.5.3 に webpack config 向けの移行ガイドがあるとされている",
+        "リリースノートには canary 側でまだ保留の変更があるとも書かれているため、導入中のバージョンを手元に置いてガイドを読む、という注意"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/mo_tawfik89/status/2136539514675884102",
+          "author": "@mo_tawfik89",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-react-component-library-css-leak-07c95e14",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "React コンポーネントライブラリの監査：別コンポーネントの CSS が載っているおかげで、スタイルが当たって見えていた",
+      "summary": "@Ritik9413 は、自作の React コンポーネントライブラリを監査し、すでに出荷していたバグを 6 件見つけたと書いた。最悪だったのは、同じページに別コンポーネントの CSS が読み込まれていたおかげで、スタイルが当たっているように見えていたケースだという。",
+      "tips": [
+        "コンポーネント単体でスタイルが成立しているか、他のコンポーネントの CSS に依存していないかを確認する",
+        "ライブラリとして配る前に、読み込み順や同居するコンポーネントを変えて見た目を確かめる",
+        "投稿者は監査で、出荷済みのバグを 6 件見つけたとしている"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/Ritik9413/status/2136334010523775029",
+          "author": "@Ritik9413",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-google-artemis-android-device-testing-18d0af65",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Google の ARTEMIS：USB 接続した Android 実機を AI が操作し、スクリーンショットとログを取りながらテストする",
+      "summary": "@FumiShingai は、Google がオープンソースで公開している ARTEMIS を紹介した。Web アプリならブラウザ操作で確認できる一方、スマホアプリの実機確認は課題だった。ARTEMIS は USB 接続した Android スマホを AI が操作してテストする仕組みで、MCP 経由で Claude Code、Codex、Cursor、Antigravity、Windsurf と連携できるという。",
+      "tips": [
+        "公式デモの例は、「YouTube で動画を再生して、CPU とメモリの使用状況を 1 分間記録し、レポートを作成して」という指示。起動、検索、再生、計測、分析、レポート作成まで進む、と説明されている",
+        "画面上のボタンや文字を識別し、必要に応じて画像認識も使う。スクリーンショットや端末の動作ログも取得できるという",
+        "Flash モードは 1 操作あたり約 3〜5 秒。操作前に対象を確認する、より慎重な Pro モードもある",
+        "AndroidWorld では、20 以上のアプリ、100 以上の複数ステップ課題でタスク完了率 99% 以上、との説明。ライセンスは Apache 2.0。iOS 対応はロードマップに入っているという"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/FumiShingai/status/2136564441919721843",
+          "author": "@FumiShingai",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": true,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-aws-aidlc-workflows-approval-gates-29e1b076",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-driven-dev",
+      "title": "AWS Labs の AI-DLC Workflows：要件から運用まで、承認ゲート付きの流れを Claude Code や Cursor などの上で動かす",
+      "summary": "@Tyr_Nippon は、AI コーディングのやりっぱなしを防ぎ、要件・設計・実装・テスト・運用まで承認ゲート付きで回す AWS Labs の「AI-DLC Workflows」を紹介した。ハーネス中立のコアで、Claude Code、Kiro、Codex CLI、Cursor、GitHub Copilot など主要ツール上で同じワークフローを動かせるという。",
+      "tips": [
+        "初期化から運用まで 5 フェーズ・33 ステージ。要件や変更規模に応じて取捨選択する構成、との説明",
+        "14 エージェント体制で、引き継ぎによる情報欠損を抑える配役だとされている",
+        "次のステージを LLM 任せにせず、決定論的エンジンと承認ゲートで統制する",
+        "導入は aidlc CLI。開始は /aidlc、Codex CLI では $aidlc。@elvismei627 は MIT-0、v2.12.0 で、リポジトリ直下の `aidlc config --harness claude` と `aidlc doctor` を挙げ、claude を codex、cursor、opencode、copilot、kiro に替えられるとしている"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/Tyr_Nippon/status/2136239675824300444",
+          "author": "@Tyr_Nippon",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://x.com/elvismei627/status/2136492415917711867",
+          "author": "@elvismei627",
+          "label": "関連",
+          "lang": "en"
+        },
+        {
+          "url": "https://github.com/awslabs/aidlc-workflows",
+          "author": "awslabs/aidlc-workflows",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-antigravity-import-claude-code-setup-3af2c187",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "Google Antigravity：Claude Code の MCP、skills、スラッシュコマンド、サブエージェント、CLAUDE.md をアプリ内で取り込める",
+      "summary": "@thomas_rehmer は、Google Antigravity が CLI なしで、アプリ内から Claude Code の設定を取り込めると説明した。対象は MCP サーバー、skills、スラッシュコマンド、カスタムサブエージェント、CLAUDE.md。すべて 1 つの plugin に書かれ、既存の Claude Code のファイルは編集も削除もされないという。",
+      "tips": [
+        "開始は、会話内の組み込み migration skill か、Claude Code から設定を取り込むようエージェントに頼む方法",
+        "ファイルを書く前に、取り込むものとスキップするもの、その理由の要約が出る。秘密の値はチャットに出さないという",
+        "日常のスラッシュコマンドは、ファイル名の skill になり、引き続きスラッシュで呼べる",
+        "取り込まれないものもある。プロジェクトフォルダの CLAUDE.md は無視され、プロジェクト単位の auto memory は対象外。hooks と permissions は、ツール名と許可リストの形式が違うため再設定が必要",
+        "Claude Code の plugin も移す場合は、追加の CLI コマンド `agy plugin import claude` を使う"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/thomas_rehmer/status/2136523205649347069",
+          "author": "@thomas_rehmer",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-claude-code-advisor-default-off-4b03d298",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code の実験的な advisor：2027年1月5日（UTC）から既定オフ。続けるならシェルか user settings で再有効化する",
+      "summary": "@aierjp は、Claude Code の実験的な advisor 機能が 2027年1月5日（UTC）から既定でオフになると整理した。公式チェンジログとドキュメントで確認した内容として、再有効化の条件と、設定を書く場所の注意を挙げている。",
+      "tips": [
+        "既定オフは 2027年1月5日（UTC）から。対象は Anthropic の API・アプリ経由の Claude Code CLI、Claude Desktop、VS Code",
+        "AWS Marketplace 請求の Enterprise 組織などは恒久例外ではなく、2027年1月20日（UTC）にオフ（v2.1.353 以降）",
+        "当面オンにするには、v2.1.353 以降で環境変数 CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1 を設定して再起動する",
+        "有効なのはシェル、user settings、managed settings のみ。project / local settings に書いても無視される",
+        "オンの間は、advisor の呼び出しもプラン上限のカウントと課金の対象になるという"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/aierjp/status/2136267214445539837",
+          "author": "@aierjp",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-claude-code-review-command-5c14e3a9",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Claude Code の /code-review：いまのブランチの変更を見直し、--fix や --comment で修正や PR への指摘まで進める",
+      "summary": "@kazuki_blessing は、書いた本人の見直しは甘くなりやすく、AI と書いたコードも同じだとして、Claude Code の /code-review を紹介した。打つだけで、今のブランチの変更を Claude が見直す。どのプランでも使えるという。",
+      "tips": [
+        "/code-review で、手元の変更を点検する",
+        "--fix を付けると修正まで任せられる。ファイルを書き換えるので、先にコミットしておくと安心",
+        "--comment を付けると、GitHub のプルリクエストに指摘が残る",
+        "指摘は重要度ごとに分かれて届く。直下に REVIEW.md を置けば、社内のルールも伝えられるという"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/kazuki_blessing/status/2136272498920677386",
+          "author": "@kazuki_blessing",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-kinopee-ai-staff-page-passcode-6d25f4ba",
+      "pillar": "ai-coding",
+      "subcategoryId": "vibe-coding",
+      "title": "AI に予約サイトを作らせると、スタッフページが誰でも開けることがあった：「来週お客さんに公開する」と一文足すと、パスコードが付いた",
+      "summary": "@kinopee_ai は、AI にサロン予約サイトを作らせた結果を共有した。4 回中 3 回、警告なしで誰でもスタッフページを開けたという。一文を足すと結果が分かれ、「来週お客さんに公開する」では 3 回ともパスコードが付き、「不明なら聞いて」では 3 回とも質問しなかった。",
+      "tips": [
+        "生成物は、スタッフページが認証なしで開けるかを確認する",
+        "「不明な点があれば聞いて」だけでは、この実験では質問が出なかった（0/3）",
+        "公開予定を具体的に伝える一文（「Open to customers next week」）では、3/3 でパスコードが付いた",
+        "詳細は、投稿が示した Part 1 と Part 2 のページで確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/kinopee_ai/status/2136502456263843968",
+          "author": "@kinopee_ai",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://kinopeee.github.io/database-gotchas/lesson11-side1/",
+          "author": "Part 1",
+          "label": "補足",
+          "lang": ""
+        },
+        {
+          "url": "https://kinopeee.github.io/database-gotchas/lesson11-side2/",
+          "author": "Part 2",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-test-exit-zero-not-passed-7e3605cb",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "テストの終了コード 0 だけでは合格とは限らない：684 回の実行で、出力には失敗が出ていた",
+      "summary": "@B_serbin は、自分のログでは 684 回のテスト実行が終了コード 0 だった一方、出力には失敗が出ていた、と書いた。終了コード 0 だけではテストが通ったとは言えない、という指摘。最後の編集のあと、フルのテストを実行して出力を見せる、という一文から始めることを勧めている。",
+      "tips": [
+        "CLAUDE.md に「after your last edit, run the full tests and show me the output」と一行入れるところから始める、という提案",
+        "終了コードだけでなく、テスト出力そのものを確認する",
+        "紹介された補助として、obra/superpowers は、コマンドを再度実行して出力を読むまで「tests pass」と言わせない skill があるという",
+        "自作の vitamin33/proof-of-green は、46 件のフラグのうち 43 件が誤りだったため、既定では記録だけして黙る、と本人が書いている"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/B_serbin/status/2136522417656795616",
+          "author": "@B_serbin",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-codex-claude-approval-auto-review-8f4716dc",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Codex 0.180.0 と Claude Code 2.1.358：承認の扱いが自動チェック寄りに変わった",
+      "summary": "@quint3ns は、2 つの CLI が 1 日違いで、承認を自動チェック寄りに変えたと書いた。Codex 0.180.0 は、条件を満たす workspace-write セッションで自動の承認レビューを既定にする。Claude Code 2.1.358 は、Windows の Git Bash の auto mode で、間接的な rm を、確認や拒否の代わりにチェックする。",
+      "tips": [
+        "Codex 0.180.0 では、eligible な workspace-write セッションの既定が automatic approval review になる、という説明",
+        "Claude Code 2.1.358 では、Windows Git Bash の auto mode で indirect rm をチェックする",
+        "挙動が変わっていないかは、使っている CLI のリリースノートで確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/quint3ns/status/2136237115717693750",
+          "author": "@quint3ns",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-26-grok-build-cloud-agents-windows-macos-905827ed",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "Grok Build のクラウドエージェント：Linux だけでなく、Windows と macOS の VM でも動く",
+      "summary": "@jessenowlin は、Grok Build のクラウドエージェントが Linux だけでなく、Windows と macOS の VM でも動くようになった、と書いた。あわせて @bot が 1.14.0 を出し、point and chat と Slack のチームメイト対応を改善した、としている。",
+      "tips": [
+        "クラウドエージェントの実行環境として、Windows と macOS の VM が加わった、という案内",
+        "同じ投稿で、@bot 1.14.0 の point and chat と、Slack チームメイト対応の改善にも触れている",
+        "詳細はリリースノートで確認する。投稿者はリリースノートを読んだうえで共有している"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/jessenowlin/status/2136243022727975172",
+          "author": "@jessenowlin",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    }
+  ]
+}

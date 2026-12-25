@@ -6,6 +6,13 @@
     <description>フロントエンドとAIコーディング。2つの視点からWeb開発の現在と未来を読み解く日刊メディア。</description>
     <language>ja</language>
     <item>
+      <title>Dev Pulse. 2026-12-26号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-26.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-26.html</guid>
+      <pubDate>Fri, 25 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Firefox 162 でクロスドキュメントのビュー遷移が利用可能に」「Meta のデザインシステム Astryx」を Frontend Trends で取り上げます。AI Coding Trends では、「Google の ARTEMIS で Android 実機を AI が操作してテスト」「AWS Labs の AI-DLC Workflows」を紹介します。</description>
+    </item>
+    <item>
       <title>Dev Pulse. 2026-12-25号</title>
       <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-25.html</link>
       <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-25.html</guid>

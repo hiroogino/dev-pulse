@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>2026-12-26号｜Dev Pulse.</title>
+  <meta name="description" content="今日は、「Firefox 162 でクロスドキュメントのビュー遷移が利用可能に」「Meta のデザインシステム Astryx」を Frontend Trends で取り上げます。AI Coding Trends では、「Google の ARTEMIS で Android 実機を AI が操作してテスト」「AWS Labs の AI-DLC Workflows」を紹介します。">
+  <link rel="canonical" href="https://hiroogino.github.io/dev-pulse/issues/2026-12-26.html">
+  <link rel="alternate" type="application/rss+xml" title="Dev Pulse." href="https://hiroogino.github.io/dev-pulse/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dev Pulse.">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="2026-12-26号｜Dev Pulse.">
+  <meta property="og:description" content="今日は、「Firefox 162 でクロスドキュメントのビュー遷移が利用可能に」「Meta のデザインシステム Astryx」を Frontend Trends で取り上げます。AI Coding Trends では、「Google の ARTEMIS で Android 実機を AI が操作してテスト」「AWS Labs の AI-DLC Workflows」を紹介します。">
+  <meta property="og:url" content="https://hiroogino.github.io/dev-pulse/issues/2026-12-26.html">
+  <meta property="og:image" content="https://hiroogino.github.io/dev-pulse/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dev Pulse. — 毎日更新。技術の進化と、開発の変化を追う。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-12-26号｜Dev Pulse.">
+  <meta name="twitter:description" content="今日は、「Firefox 162 でクロスドキュメントのビュー遷移が利用可能に」「Meta のデザインシステム Astryx」を Frontend Trends で取り上げます。AI Coding Trends では、「Google の ARTEMIS で Android 実機を AI が操作してテスト」「AWS Labs の AI-DLC Workflows」を紹介します。">
+  <meta name="twitter:image" content="https://hiroogino.github.io/dev-pulse/ogp.png">
+  <meta name="twitter:image:alt" content="Dev Pulse. — 毎日更新。技術の進化と、開発の変化を追う。">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#EDA318">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" href="../favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200;400;500&family=Geist+Mono:wght@400;500&family=IBM+Plex+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap">
+  <link rel="stylesheet" href="../ds/core.css">
+  <link rel="stylesheet" href="../ds/theme-portfolio.css">
+  <link rel="stylesheet" href="../ds/type-media.css">
+  <link rel="stylesheet" href="../ds/components.css">
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body data-product-type="media">
+  <a class="site-skip-link" href="#main">本文へ移動</a>
+  <header class="ods-header">
+    <div class="ods-header__bar">
+      <a class="ods-header__brand" href="../index.html">
+        <svg class="ods-header__icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="none">
+  <rect x="0.75" y="0.75" width="28.5" height="28.5" rx="7.25" fill="#EDA318" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M4.6 16.6H8.6L10.6 13.6L13.2 20.6L16.2 9.6L18.4 16.6H25.4" fill="none" stroke="#1E293B" stroke-width="4.0" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="8"/><path d="M4.6 16.6H8.6L10.6 13.6L13.2 20.6L16.2 9.6L18.4 16.6H25.4" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="8"/>
+  <circle cx="23.6" cy="6.6" r="2.3" fill="#D9383A" stroke="#1E293B" stroke-width="1.2"/>
+</svg>
+        <span class="ods-header__brand-name">Dev Pulse.</span>
+      </a>
+      <div class="ods-header__panel" id="ods-header-menu-media">
+        <nav class="ods-header__nav" aria-label="主要ナビゲーション">
+          <ul class="ods-header__list">
+            <li class="ods-header__item"><a class="ods-header__link" href="../index.html"><span class="ods-header__link-label">トップ</span></a></li>
+            <li class="ods-header__item"><a class="ods-header__link" href="../articles.html"><span class="ods-header__link-label">記事一覧</span></a></li>
+            <li class="ods-header__item"><a class="ods-header__link" href="../archive.html"><span class="ods-header__link-label">バックナンバー</span></a></li>
+            <li class="ods-header__item">
+              <a class="ods-header__link" href="../bookmarks.html">
+                <span class="site-header-bookmarks-label">
+                  <span class="ods-header__link-label">お気に入り</span>
+                  <span class="site-bookmark-count" data-bookmark-count hidden></span>
+                </span>
+              </a>
+            </li>
+            <li class="ods-header__item"><a class="ods-header__link" href="../about.html"><span class="ods-header__link-label">このサイトについて</span></a></li>
+          </ul>
+        </nav>
+        <a class="ods-button ods-button--primary ods-header__action" href="../issues/2026-12-26.html">最新号を読む</a>
+      </div>
+      <button class="ods-header__menu-button" type="button" aria-expanded="false" aria-controls="ods-header-menu-media" aria-label="メニューを開く">
+        <span class="ods-header__bars" aria-hidden="true">
+          <span class="ods-header__bar-line"></span>
+          <span class="ods-header__bar-line"></span>
+          <span class="ods-header__bar-line"></span>
+        </span>
+      </button>
+    </div>
+    <div class="ods-header__backdrop"></div>
+  </header>
+  <main id="main">
+    <section class="ods-hero">
+      <div class="ods-hero__inner">
+        <div class="ods-hero__copy">
+          <p class="site-hero-back"><a class="ods-link" href="../index.html">← トップへ戻る</a></p>
+          <h1 class="ods-heading ods-heading--1">2026-12-26号</h1>
+          <p class="ods-hero__lead">今日は、「Firefox 162 でクロスドキュメントのビュー遷移が利用可能に」「Meta のデザインシステム Astryx」を Frontend Trends で取り上げます。AI Coding Trends では、「Google の ARTEMIS で Android 実機を AI が操作してテスト」「AWS Labs の AI-DLC Workflows」を紹介します。</p>
+          <p class="site-hero-issue"><time datetime="2026-12-26">2026-12-26</time></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="site-section">
+      <div class="site-container site-container--reading">
+        <p class="site-section__actions">
+          <a class="ods-button site-share-btn site-share-btn--ink" href="https://x.com/intent/post?text=Dev+Pulse.+2026-12-26%E5%8F%B7%0A%E6%8A%80%E8%A1%93%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%A8%E3%80%81%E9%96%8B%E7%99%BA%E3%81%AE%E5%A4%89%E5%8C%96%E3%82%92%E8%BF%BD%E3%81%86%E3%80%82&amp;url=https%3A%2F%2Fhiroogino.github.io%2Fdev-pulse%2Fissues%2F2026-12-26.html&amp;via=hiroHTMLCSSzkzk" target="_blank" rel="noopener noreferrer"><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg><span>Xでシェアする</span></a>
+        </p>
+        <section class="article-section" id="pillar-frontend" aria-labelledby="pillar-heading-frontend">
+          <h2 class="ods-heading ods-heading--2 article-section__title" id="pillar-heading-frontend">Frontend Trends</h2>
+          <p class="article-section__en">フロントエンド技術の進化を、「何を使って開発するか」という視点で紹介します。</p>
+          <div class="article-stack">
+          <article class="ods-card article-card" id="article-2026-12-26-firefox-162-cross-document-view-transitions-a1c4e802" data-article-id="2026-12-26-firefox-162-cross-document-view-transitions-a1c4e802">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Firefox 162 でクロスドキュメントのビュー遷移が利用可能に：複数ページのサイトでも、JavaScript なしでページ間をアニメーションできる</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-firefox-162-cross-document-view-transitions-a1c4e802" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">Firefox 開発者向け公式（@FirefoxWebDevs）は、アドベントカレンダー25日目として、クロスドキュメントのビュー遷移が Firefox 162 で入ったと案内した。複数ページ構成のサイトで、JavaScript を使わずにページ間をアニメーションできる。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">対象はマルチページのサイト。ページ遷移そのものを、JavaScript なしでアニメーションできるという説明</li>
+                <li class="ods-list__item">書き方の詳細は、公式が示した MDN の @view-transition を確認する</li>
+                <li class="ods-list__item">対応は Firefox 162 からなので、対象ブラウザのバージョンを確認してから使う</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/FirefoxWebDevs/status/2136493709625627037" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@FirefoxWebDevs ・ https://x.com/FirefoxWebDevs/status/2136493709625627037</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@view-transition" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">MDN: @view-transition ・ https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@view-transition</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=web-standards-browser">Web標準・ブラウザ動向</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-astryx-meta-design-system-agent-ready-b7d19c44" data-article-id="2026-12-26-astryx-meta-design-system-agent-ready-b7d19c44">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Meta のデザインシステム Astryx：人間と AI エージェントが同じ規約で UI を組む前提。CLI で AGENTS.md と CLAUDE.md を生成</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-astryx-meta-design-system-agent-ready-b7d19c44" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@2020_hira は、Meta が社内の 13,000 以上のアプリを支えてきたデザインシステム「Astryx」を MIT ライセンスでオープンソース公開したと紹介した。現在はベータで、React 19 以上が前提。人間と AI エージェントが同じ規約とツールで UI を組む設計だと説明している。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">`npx @astryxdesign/cli init` で、コンポーネントの設計ルールや利用ガイドが AGENTS.md や CLAUDE.md に自動生成されるという</li>
+                <li class="ods-list__item">内部実装は StyleX だが、配布されるのはビルド済み CSS。利用者側の Babel や PostCSS 設定は不要で、Tailwind CSS や CSS Modules から className 経由で上書きできる、との説明</li>
+                <li class="ods-list__item">アクセシビリティ対応のコンポーネントは 150 種超、テーマは neutral、matcha、y2k など 7 種類。いずれも CSS 変数ベース</li>
+                <li class="ods-list__item">標準 API を超えて手を入れる場合は、CLI の swizzle でソースをプロジェクト内に展開できるという。ベータである点は導入前に確認する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/2020_hira/status/2136301249280823307" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@2020_hira ・ https://x.com/2020_hira/status/2136301249280823307</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/about_hiroppy/status/2136381519849730342" target="_blank" rel="noopener noreferrer"><span>関連</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@about_hiroppy ・ https://x.com/about_hiroppy/status/2136381519849730342</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://github.com/meta/astryx" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">meta/astryx ・ https://github.com/meta/astryx</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/kitadesign/status/2136360553790759285" target="_blank" rel="noopener noreferrer"><span>関連</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@kitadesign ・ https://x.com/kitadesign/status/2136360553790759285</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=ui-ux-ds">UI/UX・デザインシステム</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-css-revert-rule-if-zenn-c3e81a10" data-article-id="2026-12-26-css-revert-rule-if-zenn-c3e81a10">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">CSS の revert-rule：いま適用している値がなかった場合の値に戻し、同じレイヤーの指定は残せる</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-css-revert-rule-if-zenn-c3e81a10" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@hiro_ghap1 は、CSS の revert-rule が便利だと紹介した。現在適用する値がなかった場合の値にでき、同じレイヤーの指定は残せるという。if() との組み合わせまで Zenn にまとめている。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">revert-rule は、現在適用する値がなかった場合の値に戻す用途として説明されている</li>
+                <li class="ods-list__item">同じレイヤーの指定は残る、という点が使いどころ</li>
+                <li class="ods-list__item">if() との組み合わせは、投稿者が示した Zenn の記事で確認する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/hiro_ghap1/status/2136378915920781502" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@hiro_ghap1 ・ https://x.com/hiro_ghap1/status/2136378915920781502</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://zenn.dev/hiro_ghap1/articles/css-revert-rule-guide" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">CSS revert-rule ガイド ・ https://zenn.dev/hiro_ghap1/articles/css-revert-rule-guide</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=html-css-js">HTML・CSS・JavaScript</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-shadeed-navigation-in-the-browser-d4f20b91" data-article-id="2026-12-26-shadeed-navigation-in-the-browser-d4f20b91">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Ahmad Shadeed：ブラウザをデザインの場にして、モダン CSS でナビゲーションを組み立てる</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-shadeed-navigation-in-the-browser-d4f20b91" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">Ahmad Shadeed（@shadeed9）は、ブラウザをデザインの媒体として使い、ナビゲーションを設計する過程を公開した。random()、style queries、:has()、container queries、text balancing、flex balancing などを挙げている。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">ナビゲーションの検討に、random()、style queries、:has()、container queries を組み合わせている</li>
+                <li class="ods-list__item">テキストのバランスと flex のバランスも、同じ検討の中で扱っている</li>
+                <li class="ods-list__item">手順の詳細は、投稿がリンクする記事「Designing a navigation in the browser」を見る</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/shadeed9/status/2136365842300575919" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@shadeed9 ・ https://x.com/shadeed9/status/2136365842300575919</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://ishadeed.com/article/navigation-in-the-browser/" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">Designing a navigation in the browser ・ https://ishadeed.com/article/navigation-in-the-browser/</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=html-css-js">HTML・CSS・JavaScript</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-css-anchor-positioning-agent-prompt-e5a73c22" data-article-id="2026-12-26-css-anchor-positioning-agent-prompt-e5a73c22">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">CSS アンカー位置指定の見直し：切れるメニューや、JS で反転しているポップオーバーをエージェントに探させる</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-css-anchor-positioning-agent-prompt-e5a73c22" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">Scott Tolinski（@stolinski）は、Firefox 147 で CSS anchors が入ったことに触れ、エージェントへ渡すプロンプトを示した。メニューやポップオーバーが切れる箇所、JavaScript で反転している箇所を探し、position-try: flip-block が使えるかを理由つきで挙げさせ、コードへリンクさせる。まだ編集はさせない、という指示。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">プロンプトの目的は、CSS anchor positioning が役立つ箇所の洗い出し</li>
+                <li class="ods-list__item">探す対象は、クリップされるメニューやポップオーバー、および JS で反転しているもの</li>
+                <li class="ods-list__item">position-try: flip-block を使えるかと、その理由を聞き、コードへのリンクを付けさせる</li>
+                <li class="ods-list__item">「No edits yet」とあるので、最初は調査だけにして、修正は後回しにする</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/stolinski/status/2136552560052064451" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@stolinski ・ https://x.com/stolinski/status/2136552560052064451</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position-try" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">MDN: position-try ・ https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position-try</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=html-css-js">HTML・CSS・JavaScript</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-nextjs-turbopack-webpack-config-f6b84d03" data-article-id="2026-12-26-nextjs-turbopack-webpack-config-f6b84d03">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Next.js を Turbopack へ移す前に、next.config の webpack 関数を見る</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-nextjs-turbopack-webpack-config-f6b84d03" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@mo_tawfik89 は、Next.js プロジェクトを Turbopack へ移すなら、まず next.config.js の webpack 関数の中身を見るとよい、と書いた。古いプロジェクトでは、特定のファイル種別向けの数行が残っていることがあり、アプリのどの部分がそれに依存しているかを知る価値があるという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">移行の最初の確認場所は next.config.js の webpack 関数</li>
+                <li class="ods-list__item">古いプロジェクトでは、特定のファイル種別のための設定が残っていないかを見る</li>
+                <li class="ods-list__item">投稿では、2026年12月17日公開の Next.js v16.5.3 に webpack config 向けの移行ガイドがあるとされている</li>
+                <li class="ods-list__item">リリースノートには canary 側でまだ保留の変更があるとも書かれているため、導入中のバージョンを手元に置いてガイドを読む、という注意</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/mo_tawfik89/status/2136539514675884102" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@mo_tawfik89 ・ https://x.com/mo_tawfik89/status/2136539514675884102</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=react-next-vue">React・Next.js・Vue</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-react-component-library-css-leak-07c95e14" data-article-id="2026-12-26-react-component-library-css-leak-07c95e14">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">React コンポーネントライブラリの監査：別コンポーネントの CSS が載っているおかげで、スタイルが当たって見えていた</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-react-component-library-css-leak-07c95e14" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@Ritik9413 は、自作の React コンポーネントライブラリを監査し、すでに出荷していたバグを 6 件見つけたと書いた。最悪だったのは、同じページに別コンポーネントの CSS が読み込まれていたおかげで、スタイルが当たっているように見えていたケースだという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">コンポーネント単体でスタイルが成立しているか、他のコンポーネントの CSS に依存していないかを確認する</li>
+                <li class="ods-list__item">ライブラリとして配る前に、読み込み順や同居するコンポーネントを変えて見た目を確かめる</li>
+                <li class="ods-list__item">投稿者は監査で、出荷済みのバグを 6 件見つけたとしている</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/Ritik9413/status/2136334010523775029" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@Ritik9413 ・ https://x.com/Ritik9413/status/2136334010523775029</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=react-next-vue">React・Next.js・Vue</a></p>
+          </article>
+          </div>
+        </section>
+
+        <section class="article-section" id="pillar-ai-coding" aria-labelledby="pillar-heading-ai-coding">
+          <h2 class="ods-heading ods-heading--2 article-section__title" id="pillar-heading-ai-coding">AI Coding Trends</h2>
+          <p class="article-section__en">開発手法の進化を、「どのように開発するか」という視点で追います。</p>
+          <div class="article-stack">
+          <article class="ods-card article-card" id="article-2026-12-26-google-artemis-android-device-testing-18d0af65" data-article-id="2026-12-26-google-artemis-android-device-testing-18d0af65">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Google の ARTEMIS：USB 接続した Android 実機を AI が操作し、スクリーンショットとログを取りながらテストする</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-google-artemis-android-device-testing-18d0af65" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@FumiShingai は、Google がオープンソースで公開している ARTEMIS を紹介した。Web アプリならブラウザ操作で確認できる一方、スマホアプリの実機確認は課題だった。ARTEMIS は USB 接続した Android スマホを AI が操作してテストする仕組みで、MCP 経由で Claude Code、Codex、Cursor、Antigravity、Windsurf と連携できるという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">公式デモの例は、「YouTube で動画を再生して、CPU とメモリの使用状況を 1 分間記録し、レポートを作成して」という指示。起動、検索、再生、計測、分析、レポート作成まで進む、と説明されている</li>
+                <li class="ods-list__item">画面上のボタンや文字を識別し、必要に応じて画像認識も使う。スクリーンショットや端末の動作ログも取得できるという</li>
+                <li class="ods-list__item">Flash モードは 1 操作あたり約 3〜5 秒。操作前に対象を確認する、より慎重な Pro モードもある</li>
+                <li class="ods-list__item">AndroidWorld では、20 以上のアプリ、100 以上の複数ステップ課題でタスク完了率 99% 以上、との説明。ライセンスは Apache 2.0。iOS 対応はロードマップに入っているという</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/FumiShingai/status/2136564441919721843" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@FumiShingai ・ https://x.com/FumiShingai/status/2136564441919721843</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=workflow-qa">開発ワークフロー・QA</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-aws-aidlc-workflows-approval-gates-29e1b076" data-article-id="2026-12-26-aws-aidlc-workflows-approval-gates-29e1b076">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">AWS Labs の AI-DLC Workflows：要件から運用まで、承認ゲート付きの流れを Claude Code や Cursor などの上で動かす</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-aws-aidlc-workflows-approval-gates-29e1b076" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@Tyr_Nippon は、AI コーディングのやりっぱなしを防ぎ、要件・設計・実装・テスト・運用まで承認ゲート付きで回す AWS Labs の「AI-DLC Workflows」を紹介した。ハーネス中立のコアで、Claude Code、Kiro、Codex CLI、Cursor、GitHub Copilot など主要ツール上で同じワークフローを動かせるという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">初期化から運用まで 5 フェーズ・33 ステージ。要件や変更規模に応じて取捨選択する構成、との説明</li>
+                <li class="ods-list__item">14 エージェント体制で、引き継ぎによる情報欠損を抑える配役だとされている</li>
+                <li class="ods-list__item">次のステージを LLM 任せにせず、決定論的エンジンと承認ゲートで統制する</li>
+                <li class="ods-list__item">導入は aidlc CLI。開始は /aidlc、Codex CLI では $aidlc。@elvismei627 は MIT-0、v2.12.0 で、リポジトリ直下の `aidlc config --harness claude` と `aidlc doctor` を挙げ、claude を codex、cursor、opencode、copilot、kiro に替えられるとしている</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/Tyr_Nippon/status/2136239675824300444" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@Tyr_Nippon ・ https://x.com/Tyr_Nippon/status/2136239675824300444</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/elvismei627/status/2136492415917711867" target="_blank" rel="noopener noreferrer"><span>関連</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@elvismei627 ・ https://x.com/elvismei627/status/2136492415917711867</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://github.com/awslabs/aidlc-workflows" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">awslabs/aidlc-workflows ・ https://github.com/awslabs/aidlc-workflows</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=ai-driven-dev">AI駆動開発</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-antigravity-import-claude-code-setup-3af2c187" data-article-id="2026-12-26-antigravity-import-claude-code-setup-3af2c187">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Google Antigravity：Claude Code の MCP、skills、スラッシュコマンド、サブエージェント、CLAUDE.md をアプリ内で取り込める</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-antigravity-import-claude-code-setup-3af2c187" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@thomas_rehmer は、Google Antigravity が CLI なしで、アプリ内から Claude Code の設定を取り込めると説明した。対象は MCP サーバー、skills、スラッシュコマンド、カスタムサブエージェント、CLAUDE.md。すべて 1 つの plugin に書かれ、既存の Claude Code のファイルは編集も削除もされないという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">開始は、会話内の組み込み migration skill か、Claude Code から設定を取り込むようエージェントに頼む方法</li>
+                <li class="ods-list__item">ファイルを書く前に、取り込むものとスキップするもの、その理由の要約が出る。秘密の値はチャットに出さないという</li>
+                <li class="ods-list__item">日常のスラッシュコマンドは、ファイル名の skill になり、引き続きスラッシュで呼べる</li>
+                <li class="ods-list__item">取り込まれないものもある。プロジェクトフォルダの CLAUDE.md は無視され、プロジェクト単位の auto memory は対象外。hooks と permissions は、ツール名と許可リストの形式が違うため再設定が必要</li>
+                <li class="ods-list__item">Claude Code の plugin も移す場合は、追加の CLI コマンド `agy plugin import claude` を使う</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/thomas_rehmer/status/2136523205649347069" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@thomas_rehmer ・ https://x.com/thomas_rehmer/status/2136523205649347069</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=ai-coding-agents">AIコーディングエージェント</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-claude-code-advisor-default-off-4b03d298" data-article-id="2026-12-26-claude-code-advisor-default-off-4b03d298">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Claude Code の実験的な advisor：2027年1月5日（UTC）から既定オフ。続けるならシェルか user settings で再有効化する</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-claude-code-advisor-default-off-4b03d298" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@aierjp は、Claude Code の実験的な advisor 機能が 2027年1月5日（UTC）から既定でオフになると整理した。公式チェンジログとドキュメントで確認した内容として、再有効化の条件と、設定を書く場所の注意を挙げている。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">既定オフは 2027年1月5日（UTC）から。対象は Anthropic の API・アプリ経由の Claude Code CLI、Claude Desktop、VS Code</li>
+                <li class="ods-list__item">AWS Marketplace 請求の Enterprise 組織などは恒久例外ではなく、2027年1月20日（UTC）にオフ（v2.1.353 以降）</li>
+                <li class="ods-list__item">当面オンにするには、v2.1.353 以降で環境変数 CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1 を設定して再起動する</li>
+                <li class="ods-list__item">有効なのはシェル、user settings、managed settings のみ。project / local settings に書いても無視される</li>
+                <li class="ods-list__item">オンの間は、advisor の呼び出しもプラン上限のカウントと課金の対象になるという</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/aierjp/status/2136267214445539837" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@aierjp ・ https://x.com/aierjp/status/2136267214445539837</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-claude-code-review-command-5c14e3a9" data-article-id="2026-12-26-claude-code-review-command-5c14e3a9">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Claude Code の /code-review：いまのブランチの変更を見直し、--fix や --comment で修正や PR への指摘まで進める</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-claude-code-review-command-5c14e3a9" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@kazuki_blessing は、書いた本人の見直しは甘くなりやすく、AI と書いたコードも同じだとして、Claude Code の /code-review を紹介した。打つだけで、今のブランチの変更を Claude が見直す。どのプランでも使えるという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">/code-review で、手元の変更を点検する</li>
+                <li class="ods-list__item">--fix を付けると修正まで任せられる。ファイルを書き換えるので、先にコミットしておくと安心</li>
+                <li class="ods-list__item">--comment を付けると、GitHub のプルリクエストに指摘が残る</li>
+                <li class="ods-list__item">指摘は重要度ごとに分かれて届く。直下に REVIEW.md を置けば、社内のルールも伝えられるという</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/kazuki_blessing/status/2136272498920677386" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@kazuki_blessing ・ https://x.com/kazuki_blessing/status/2136272498920677386</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=workflow-qa">開発ワークフロー・QA</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-kinopee-ai-staff-page-passcode-6d25f4ba" data-article-id="2026-12-26-kinopee-ai-staff-page-passcode-6d25f4ba">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">AI に予約サイトを作らせると、スタッフページが誰でも開けることがあった：「来週お客さんに公開する」と一文足すと、パスコードが付いた</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-kinopee-ai-staff-page-passcode-6d25f4ba" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@kinopee_ai は、AI にサロン予約サイトを作らせた結果を共有した。4 回中 3 回、警告なしで誰でもスタッフページを開けたという。一文を足すと結果が分かれ、「来週お客さんに公開する」では 3 回ともパスコードが付き、「不明なら聞いて」では 3 回とも質問しなかった。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">生成物は、スタッフページが認証なしで開けるかを確認する</li>
+                <li class="ods-list__item">「不明な点があれば聞いて」だけでは、この実験では質問が出なかった（0/3）</li>
+                <li class="ods-list__item">公開予定を具体的に伝える一文（「Open to customers next week」）では、3/3 でパスコードが付いた</li>
+                <li class="ods-list__item">詳細は、投稿が示した Part 1 と Part 2 のページで確認する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/kinopee_ai/status/2136502456263843968" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@kinopee_ai ・ https://x.com/kinopee_ai/status/2136502456263843968</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://kinopeee.github.io/database-gotchas/lesson11-side1/" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">Part 1 ・ https://kinopeee.github.io/database-gotchas/lesson11-side1/</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://kinopeee.github.io/database-gotchas/lesson11-side2/" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">Part 2 ・ https://kinopeee.github.io/database-gotchas/lesson11-side2/</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=vibe-coding">バイブコーディング</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-test-exit-zero-not-passed-7e3605cb" data-article-id="2026-12-26-test-exit-zero-not-passed-7e3605cb">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">テストの終了コード 0 だけでは合格とは限らない：684 回の実行で、出力には失敗が出ていた</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-test-exit-zero-not-passed-7e3605cb" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@B_serbin は、自分のログでは 684 回のテスト実行が終了コード 0 だった一方、出力には失敗が出ていた、と書いた。終了コード 0 だけではテストが通ったとは言えない、という指摘。最後の編集のあと、フルのテストを実行して出力を見せる、という一文から始めることを勧めている。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">CLAUDE.md に「after your last edit, run the full tests and show me the output」と一行入れるところから始める、という提案</li>
+                <li class="ods-list__item">終了コードだけでなく、テスト出力そのものを確認する</li>
+                <li class="ods-list__item">紹介された補助として、obra/superpowers は、コマンドを再度実行して出力を読むまで「tests pass」と言わせない skill があるという</li>
+                <li class="ods-list__item">自作の vitamin33/proof-of-green は、46 件のフラグのうち 43 件が誤りだったため、既定では記録だけして黙る、と本人が書いている</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/B_serbin/status/2136522417656795616" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@B_serbin ・ https://x.com/B_serbin/status/2136522417656795616</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=workflow-qa">開発ワークフロー・QA</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-codex-claude-approval-auto-review-8f4716dc" data-article-id="2026-12-26-codex-claude-approval-auto-review-8f4716dc">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Codex 0.180.0 と Claude Code 2.1.358：承認の扱いが自動チェック寄りに変わった</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-codex-claude-approval-auto-review-8f4716dc" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@quint3ns は、2 つの CLI が 1 日違いで、承認を自動チェック寄りに変えたと書いた。Codex 0.180.0 は、条件を満たす workspace-write セッションで自動の承認レビューを既定にする。Claude Code 2.1.358 は、Windows の Git Bash の auto mode で、間接的な rm を、確認や拒否の代わりにチェックする。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">Codex 0.180.0 では、eligible な workspace-write セッションの既定が automatic approval review になる、という説明</li>
+                <li class="ods-list__item">Claude Code 2.1.358 では、Windows Git Bash の auto mode で indirect rm をチェックする</li>
+                <li class="ods-list__item">挙動が変わっていないかは、使っている CLI のリリースノートで確認する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/quint3ns/status/2136237115717693750" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@quint3ns ・ https://x.com/quint3ns/status/2136237115717693750</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-26-grok-build-cloud-agents-windows-macos-905827ed" data-article-id="2026-12-26-grok-build-cloud-agents-windows-macos-905827ed">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Grok Build のクラウドエージェント：Linux だけでなく、Windows と macOS の VM でも動く</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-26-grok-build-cloud-agents-windows-macos-905827ed" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@jessenowlin は、Grok Build のクラウドエージェントが Linux だけでなく、Windows と macOS の VM でも動くようになった、と書いた。あわせて @bot が 1.14.0 を出し、point and chat と Slack のチームメイト対応を改善した、としている。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">クラウドエージェントの実行環境として、Windows と macOS の VM が加わった、という案内</li>
+                <li class="ods-list__item">同じ投稿で、@bot 1.14.0 の point and chat と、Slack チームメイト対応の改善にも触れている</li>
+                <li class="ods-list__item">詳細はリリースノートで確認する。投稿者はリリースノートを読んだうえで共有している</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/jessenowlin/status/2136243022727975172" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@jessenowlin ・ https://x.com/jessenowlin/status/2136243022727975172</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=ai-coding-agents">AIコーディングエージェント</a></p>
+          </article>
+          </div>
+        </section>
+        <nav class="issue-footer-nav" aria-label="号の移動">
+          <a class="ods-button ods-button--secondary" href="../issues/2026-12-25.html">前の号（2026-12-25）</a>
+          <a class="ods-button ods-button--secondary" href="../archive.html">バックナンバー一覧へ戻る</a>
+        </nav>
+      </div>
+    </div>
+  </main>
+  <footer class="ods-footer">
+    <div class="ods-footer__inner">
+      <div class="ods-footer__brand">
+        <p class="ods-footer__name">Dev Pulse.</p>
+        <p class="site-footer-thanks"><a class="ods-link" href="../about.html#contact">このサイトについて・訂正／削除窓口</a></p>
+      </div>
+      <nav class="ods-footer__nav" aria-label="フッターナビゲーション">
+        <ul class="ods-footer__list">
+          <li class="ods-footer__item"><a class="ods-footer__link" href="../index.html">トップ</a></li>
+          <li class="ods-footer__item"><a class="ods-footer__link" href="../articles.html">記事一覧</a></li>
+          <li class="ods-footer__item"><a class="ods-footer__link" href="../archive.html">バックナンバー</a></li>
+          <li class="ods-footer__item"><a class="ods-footer__link" href="../bookmarks.html">お気に入り</a></li>
+          <li class="ods-footer__item"><a class="ods-footer__link" href="../feed.xml">RSS</a></li>
+        </ul>
+      </nav>
+      <p class="ods-footer__copyright">© 2026 hiroZkZk</p>
+    </div>
+  </footer>
+  <button class="site-back-to-top" type="button" hidden inert data-back-to-top aria-label="ページ上部へ戻る">
+    <svg class="site-back-to-top__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5"></path><path d="m5 12 7-7 7 7"></path></svg>
+  </button>
+  <script src="../site.js" defer></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3d3f135fa9024616bb56a9a07f6d828e"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
