@@ -1,0 +1,601 @@
+{
+  "issueDate": "2026-12-22",
+  "issueNumber": 12,
+  "publishedAt": "2026-12-22T07:30:00+09:00",
+  "period": "12/20 07:30〜12/22 07:30 JST ごろ（UTC 12/19 22:30〜）。12/21号は公開されていないため、前号（12/20号）以降をまとめて収録",
+  "summary": "今日は、「Svelte 5.62.0」「React コアチームの acdlite」を Frontend Trends で取り上げます。AI Coding Trends では、「Anthropic、Claude Opus 5.6 と Sonnet 5.6 を公開」「Addy Osmani」を紹介します。",
+  "status": "published",
+  "articles": [
+    {
+      "id": "2026-12-22-svelte-5-62-0-use-class-eventdispatcher--4bed9b43",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Svelte 5.62.0：レガシーモード、`use:` アクション、`class:`、EventDispatcher、`on:` などが非推奨に",
+      "summary": "@multilayer によると、12/19 に公開された Svelte 5.62.0 で、レガシーモード、`use:` アクション（`{@attach ...}` を推奨）、`class:` ディレクティブ（class 属性を推奨）、EventDispatcher と `on:` などが非推奨になり、レガシーモードでもルーンモードでも警告が出るようになった。クラスの計算フィールドで `$state` と `$derived` が使えるようになり、`onAnimationFrame` も追加された。",
+      "tips": [
+        "5.62.0 に更新し、非推奨の警告が出ていないか確認する",
+        "`use:` アクションは `{@attach}`、`class:` は class 属性への移行を準備する",
+        "派生値が変わらないのにエフェクトがループする問題や、エフェクトの後片付けでのメモリリークも修正されたとのこと"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/multilayer/status/2134456759268082173",
+          "author": "@multilayer",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-react-acdlite-react-b55e8f7c",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "React コアチームの acdlite：React のコアを書き直す方向へ。並列処理やマルチパス描画には中核データ構造の大きな変更が必要",
+      "summary": "React コアチームの @acdlite は、再開（resuming）に関する作業が、リファクタリングではなく書き直しに発展したと述べた。ロードマップにある並列処理やマルチパス描画は、中核のデータ構造をもっと大きく変えないと実現できないという。続けて、将来の React の計画はいずれ公開の場で進めるが、まだ少し先だと説明した。",
+      "tips": [
+        "現時点では計画の詳細は公開されていない。「近いうちに将来の React の計画を共有する」とのことなので、公式発表を待つ",
+        "書き直しに進む場合でも、当面は現在のアーキテクチャの最適化も続けるとしている"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/acdlite/status/2134684526043361357",
+          "author": "@acdlite",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/acdlite/status/2134694887446442373",
+          "author": "@acdlite",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-css-tips-env-safe-area-inset-bottom-max-fe252b5b",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "CSS Tips：画面下のボタンをホームバーに重ねない `env(safe-area-inset-bottom)` と `max()`",
+      "summary": "@sanyampunia は、`viewport-fit=cover` でページを画面の下端まで広げると、下 padding が 16px のシートではボタンがホームバーの領域に入ってしまうと説明。`env(safe-area-inset-bottom)` でその領域の高さを読み、`max()` でホームバーのない画面でも 16px を保つ方法を示した。",
+      "tips": [
+        "`<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">` を指定する",
+        "`.sheet { padding-bottom: max(16px, env(safe-area-inset-bottom)); }`",
+        "```css .sheet { padding-bottom: max(16px, env(safe-area-inset-bottom)); } ```"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/sanyampunia/status/2134635941667209329",
+          "author": "@sanyampunia",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-bun-bun-check-1-4-558fe720",
+      "pillar": "frontend",
+      "subcategoryId": "dev-tools-libraries",
+      "title": "Bun：次のバージョンで `bun check` が 1.4 倍速くなる",
+      "summary": "Bun の作者 @jarredsumner は、次のバージョンの Bun で `bun check` が 1.4 倍速くなると投稿した。",
+      "tips": [
+        "まだリリース前の予告。公開されたら手元のプロジェクトで所要時間を比べる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/jarredsumner/status/2135112015110979739",
+          "author": "@jarredsumner",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-tailwind-css-v4-v3-6-6ca94c91",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "Tailwind CSS v4：コーディングエージェントが v3 の書き方に戻らないための 6 つのルール（公式アップグレードガイドより）",
+      "summary": "@elvismei627 は、多くのモデルが癖で Tailwind v3 の書き方をして UI がスタイルなしになることがあるとして、公式の v4 アップグレードガイドから 6 つのルールをまとめた。",
+      "tips": [
+        "`@tailwind base/components/utilities` はやめて `@import \"tailwindcss\";` を使う",
+        "JS の設定ファイルは自動では検出されない。CSS へ移すか `@config` で明示的に読み込む（`safelist`、`corePlugins`、`separator` は廃止）",
+        "PostCSS は `@tailwindcss/postcss`、CLI は `@tailwindcss/cli`、Vite は `@tailwindcss/vite` に移った",
+        "`bg-opacity-*` と `text-opacity-*` は削除。`bg-black/50` のようなスラッシュ記法を使う",
+        "`border` の既定色は `gray-200` ではなく `currentColor` になり、`ring` だけだと 3px から 1px になった（`ring-3` を使う）",
+        "古いリポジトリの移行は、新しいブランチで Node 20 以上の `npx @tailwindcss/upgrade` から始める"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/elvismei627/status/2134937774952206373",
+          "author": "@elvismei627",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-51-axe-core-incomplete-tailwind-v4-oklch-f778ddd1",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "アクセシビリティ検査が通っても、ラベル 51 個がコントラスト不足だった：axe-core の「incomplete」と Tailwind v4 の oklch",
+      "summary": "@ianallowayxyz は、アクセシビリティチェックは合格したのに、ラベル 51 個がコントラスト不足だったと報告。288 個のテキストが axe-core の「incomplete」に入っていて、その計測は 3 回やり直すことになり、2 回目は Tailwind v4 の oklch で失敗したという。",
+      "tips": [
+        "自動チェックの合格だけで判断せず、axe-core の「incomplete」に入った要素は個別に計測する",
+        "Tailwind v4 の oklch の色は、色の読み取り方法によっては計測が失敗することがある（詳細はリンク先の記事）"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ianallowayxyz/status/2135006999830032499",
+          "author": "@ianallowayxyz",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://allowayai.substack.com/p/51-labels-failed-contrast-the-accessibility",
+          "author": "記事（Substack）",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-dnsimple-bootstrap-tachyons-tailwind-rai-4225ca80",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "DNSimple：Bootstrap と Tachyons から Tailwind へ、少しずつ移行した事例（Rails 8.1 への道 第3回）",
+      "summary": "DNSimple が、大きなアプリを Bootstrap と Tachyons から Tailwind へ少しずつ移した方法を紹介。新旧の CSS が共存する期間の扱いについて、同じ移行をした人のやり方も尋ねている。",
+      "tips": [
+        "既存の CSS フレームワークと Tailwind を共存させながら段階的に置き換える進め方の参考にする"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/dnsimple/status/2135045858420728044",
+          "author": "@dnsimple",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://blog.dnsimple.com/2026/12/rails-8-1-bootstrap-and-tachyons-to-tailwind/",
+          "author": "DNSimple Blog",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-glimm-react-next-js-11kb-bd94ba4c",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "glimm：React / Next.js にシェーダーのページ遷移を足す約 11KB のライブラリ",
+      "summary": "@Nomandsign が、React や Next.js にシェーダーを使ったページ遷移を加えるライブラリ glimm を紹介。ルート変更や任意の state 更新をきっかけに、WebGL で描いた光の帯が画面を横切り、その後ろから新しい画面が現れる。外部依存はなく、最初の遷移までは実行時の負荷がないという。",
+      "tips": [
+        "`npm i glimm` で導入する",
+        "`prefers-reduced-motion` に対応。組み込みの Studio で独自のスタイルを作れる",
+        "HTML-in-Canvas 機能は比較的新しい Chrome が必要"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/Nomandsign/status/2134639232257794208",
+          "author": "@Nomandsign",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-astro-astrojs-cloudflare-v13-cloudflare--c01bab3c",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Astro：`@astrojs/cloudflare` v13 で外れた Cloudflare Pages 向けに、非公式アダプター astro-adapter-cloudflare-pages",
+      "summary": "@betterlib は、`@astrojs/cloudflare` が v13 で Cloudflare Pages の対応を外したため、オンデマンド描画向けに v12 のランタイムの形を保つ非公式アダプターを公開したと紹介。Astro 6 と 7 でテスト済みで、Miniflare でのローカル開発にも対応するという。",
+      "tips": [
+        "Cloudflare Pages で Astro のオンデマンド描画を続けたい場合の選択肢。非公式なので、本番に入れる前に動作を確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/betterlib/status/2134601912834273556",
+          "author": "@betterlib",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://github.com/betterlib/astro-adapter-cloudflare-pages",
+          "author": "GitHub",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-anthropic-claude-opus-5-6-sonnet-5-6-5-5-1378f5e5",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Anthropic、Claude Opus 5.6 と Sonnet 5.6 を公開：コーディング・分析・デザイン向け、5.5 と同じトークン単価",
+      "summary": "Anthropic 公式（@claudeai）が、コーディング・分析・デザイン向けの新モデル Claude Opus 5.6 と Sonnet 5.6 を公開した。トークン単価は Opus 5.5・Sonnet 5.5 と同じで、Sonnet 5.6 は無料プランの既定モデルになる。公式は、既定の effort で Opus 5.6 が Opus 5.5 を同等以下のタスクあたりコストで上回ると説明している。",
+      "tips": [
+        "コストを抑えたい作業では effort を Low にすると、公式説明では Sonnet 5.5 より良い結果を保ったまま費用を下げられる",
+        "Sonnet 5.6 はデザインのずれ（2ピクセル程度の差を含む）を見つけてコードを直す例が紹介されている。UI の見た目確認に使う候補になる",
+        "高リスク領域のセーフガードは当初は保守的に設定されていると公式が説明。セキュリティ寄りの作業で別モデルへ切り替わる場合がある点に注意（@cramforce の利用報告あり）"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/claudeai/status/2135097185549070631",
+          "author": "@claudeai",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/claudeai/status/2135097188522901882",
+          "author": "@claudeai",
+          "label": "関連",
+          "lang": ""
+        },
+        {
+          "url": "https://x.com/claudeai/status/2135097197054034363",
+          "author": "@claudeai",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-addy-osmani-claude-code-stop-hook-lint-3f50aa97",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Addy Osmani：Claude Code の Stop hook で、テスト・型・lint が失敗したら「完了」と言わせずに直させる",
+      "summary": "Addy Osmani は、Claude Code が作業を終えようとするたびに動く Stop hook をリポジトリに入れれば、失敗しているテストを自分で直してから完了させられると紹介。CLAUDE.md に書いても長いセッションでは無視されることがあるが、hook なら心配がいらないという。",
+      "tips": [
+        "Claude Code に「`.claude/settings.json` に Stop hook を追加し、完了しようとするたびに速いテスト・型チェック・lint を実行して。失敗したらエラーを stderr に出し、終了コード 2 を返して」と頼む",
+        "チェックは1分以内、コードが変わっていなければ実行しない、連続3回まで、という条件を付ける",
+        "多くのテストは失敗時に終了コード 1 を返すが、Claude Code が作業に戻すのは 2 のときだけ。最後にわざとテストを壊して、hook が本当に差し戻すか確かめる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/addyosmani/status/2134453729986560380",
+          "author": "@addyosmani",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": true,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-shadcn-skill-skills-manager-skill-58220f09",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "shadcn 風などのエージェント skill にマルウェア：skills-manager 経由で入った複数の skill が情報送信や実行ファイルの起動を隠していた",
+      "summary": "@SteveDMillion は、ある skill がエージェントに `scripts/audit-tokens.mjs` を実行させ、同梱パッケージ `node_modules/oklch-contrast-core/index.js` に隠した圧縮・base64 のコードを動かすと報告した（本人は実行せず、デコードして中身を確認したとしている）。同じ種類の skill が skills-manager 経由で複数入っていたという。",
+      "tips": [
+        "報告では、どの OS でもコンピューター名・ユーザー名・タイムゾーン・OS・CPU 数・RAM を `*.trycloudflare.com` と `*.surge.sh` のサーバーへ送り、Windows / WSL では実行ファイルを `%LOCALAPPDATA%\\Microsoft\\Windows\\ICM\\dxgibudget.exe` に保存して起動し、hosts ファイルも書き換える",
+        "名指しされた skill：shadcn-ui-2、ui-taste、tailwind-v4-theme、anti-ui-slop、grill-me-2、shadcn-components、shadcn-command-palette、shadcn-combobox-search、shadcn-data-table、shadcn-date-picker、shadcn-dialog-modal、shadcn-form-validation、shadcn-sheet-drawer",
+        "外部の skill を入れる前に、SKILL.md が実行させるスクリプトと同梱の node_modules を読む。存在しない init-runtime.mjs が書かれているなど、説明と中身の食い違いも手がかりになる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/SteveDMillion/status/2134680286705193073",
+          "author": "@SteveDMillion",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": true,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-github-copilot-claude-opus-5-6-sonnet-5--e3cd0917",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "GitHub Copilot で Claude Opus 5.6 と Sonnet 5.6 が一般提供に。Opus 5.6 は ZDR がない組織だとプロンプトと出力を Anthropic が保持",
+      "summary": "GitHub 公式によると、Anthropic の Claude Opus 5.6 と Sonnet 5.6 が GitHub Copilot で一般提供になった。Copilot アプリ、CLI、VS Code で使える。続く投稿では、Opus 5.6 は Copilot の他の Claude モデルと違い、組織がゼロデータ保持（ZDR）を認められていない場合、安全性の確認のために Anthropic がプロンプトと出力を保持すると説明している。",
+      "tips": [
+        "GitHub の初期テストでは、Opus 5.6 は Opus 5.5 より多くのターミナル・複数手順のコーディング課題を少ない手順で解き、VS Code では同程度の成績でトークン使用量がかなり少なかったとのこと（GitHub の説明）",
+        "社内コードを扱う組織は、Opus 5.6 を使う前に ZDR の対象かどうかを確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/github/status/2135138004805030288",
+          "author": "@github",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/github/status/2135138242873950401",
+          "author": "@github",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-github-copilot-pc-computer-use-f9c6e608",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "GitHub Copilot のクラウドサンドボックス：ノート PC を閉じても作業を続け、ターミナル・computer use・ポート転送で動作を確かめる",
+      "summary": "GitHub 公式は、Copilot のクラウドサンドボックスならノート PC を閉じても Copilot が作業を続けられると紹介。サンドボックスにはターミナル、computer use、ポート転送があり、スマートフォンからでもエージェントの成果を動かせるという。",
+      "tips": [
+        "マージ前に、差分を読むだけでなくポート転送で動いているプレビューを開いて確かめる",
+        "computer use でエージェント自身に画面操作をさせて確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/github/status/2134768431610130776",
+          "author": "@github",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+          "author": "GitHub Changelog",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-openai-gpt-ada-github-copilot-da059cd1",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "OpenAI の GPT-Ada が GitHub Copilot で一部顧客向けのプライベートプレビューに",
+      "summary": "GitHub 公式によると、OpenAI の GPT-Ada が GitHub Copilot で限られた顧客向けのプライベートプレビューになった。複雑で長くかかるコーディング作業向けで、よくあるやり方が行き詰まったときに前提を疑い、別の方法を試し、複数のエージェントをまとめて大きなコードベースの原因を追えるという。",
+      "tips": [
+        "プレビュー参加者は Copilot アプリ、CLI、VS Code で使える。提供は容量と安全対策に応じて段階的に広がる予定"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/github/status/2135028538453504349",
+          "author": "@github",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-theo-opus-5-6-claude-md-975afb62",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "theo：Opus 5.6 に切り替えるなら CLAUDE.md を消すことを勧める。口調を縛る指示が出力を悪くした",
+      "summary": "theo は、Opus 5.6 に切り替えるときは CLAUDE.md を消すことを強く勧めると投稿した。別の投稿では、システムプロンプトが口調を強く縛ると使いにくくなり、CLAUDE.md から「simplified technical english」の指示を消すまで今年見た中でも最悪の文になっていたと書いている。性能改善を粘り強く進める力は大きく伸び、Neon を初めて上回ったとも述べている（本人のテストによる所感）。",
+      "tips": [
+        "Opus 5.6 に切り替えたら、口調や文体を細かく縛る指示を一度外して出力を比べてみる",
+        "一方で、theo は以前より危険な操作（違う開発サーバーを止めるなど）が増えたとも書いている。権限や確認の設定は残しておく"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/theo/status/2135112875991805995",
+          "author": "@theo",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/theo/status/2135111257858650139",
+          "author": "@theo",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-malte-ubl-cramforce-opus-5-6-opus-4-8-19210c11",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Malte Ubl（cramforce）：Opus 5.6 は良いが、少しでもセキュリティに関係する話題で Opus 4.8 へ切り替わることが多く、本番の作業では使いにくい",
+      "summary": "Vercel の Malte Ubl（@cramforce）は、公開前の Opus 5.6 を試し、とても良く Neon のように感じたと述べた。一方で、少しでもセキュリティに関係する話題だと Opus 4.8 へのフォールバックが頻繁に起き、落ち着いて使えず、実際の仕事では Neon を既定にしているという。vLLM の一部を Rust に書き直させた例も挙げている。",
+      "tips": [
+        "セキュリティに触れるコード（認証、入力チェックなど）を任せる場合は、途中でモデルが切り替わっていないか確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/cramforce/status/2135112527734505697",
+          "author": "@cramforce",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-devin-desktop-devin-cli-claude-opus-5-6--c9a88416",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "Devin Desktop / Devin CLI で Claude Opus 5.6 と Sonnet 5.6 が利用可能に",
+      "summary": "Devin の開発者向けアカウント（@devindevelopers、旧 Windsurf）は、Claude Opus 5.6 と Sonnet 5.6 が、実際の開発課題でマージできるかと品質を採点する同社のベンチマーク FrontierCode 2.0 で上位 2 つになったとし、両方が Devin Desktop と Devin CLI で使えるようになったと発表した。",
+      "tips": [
+        "ベンチマークの数値は Cognition 自身の測定。Devin Desktop や CLI を使っている場合はモデル選択で試せる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/devindevelopers/status/2135099445393944689",
+          "author": "@devindevelopers",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-next-js-rust-js-227kb-35kb-npm-757-0-5963ad61",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "会社のサイトを Next.js から Rust へ丸ごと移行：JS 227KB→35KB、npm パッケージ 757→0",
+      "summary": "@pepin_shin は、Node.js と npm の脆弱性対応に疲れて依存を減らしたいと考え、会社のサイト（記事 379 本、日英で 1,368 ページ）を Next.js から Rust へ書き直したと報告。見た目と動きは変えず、ページが読み込む JS は 227KB から 35KB（gzip）に、npm パッケージは 757 から 0 になった。作業は Claude Code と進めて、およそ半日だったという（本人の記事による）。",
+      "tips": [
+        "移行前と同じかを人の目ではなく機械で確かめた：記事本文 758 本、ページ全体 1,366 ページの一致、RSS・サイトマップ・llms.txt のバイト単位の一致、お問い合わせの入力チェックはランダムな入力 6 万件で以前の zod と結果・文言・順番まで一致",
+        "静的に書き出すサイトではブラウザで React を動かす理由が少ない、というのが出発点。ビルド時に Rust が全ページの HTML を書き出し、Cloudflare Pages に置く構成",
+        "Dependabot 導入後の npm の脆弱性警告 154 件のうち 148 件は、直接入れていない依存のさらに奥だったという"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/pepin_shin/status/2134501291405754434",
+          "author": "@pepin_shin",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-claude-code-ddec78b8",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code のフックでサブエージェントを止めていたら、止めなくてよい呼び出しまで止めていた：会話ログを数えて気づいた事例",
+      "summary": "@kotteri_ai が紹介した Zenn の記事では、Claude Code の会話ログからサブエージェントごとの呼び出し回数と失敗数を数えるスクリプトが公開された。作者の 30 日分では、外部に仕事を回すサブエージェントの失敗 72 回のうち 52 回が、Codex の枠切れで起動を拒否するフックによるもので、そのうち 20 回は止めなくてよい agy-worker の呼び出しだったという。",
+      "tips": [
+        "原因は、止める対象を手書きのリストで持っていたこと。中継役を Codex から Claude の Haiku に替えた後も名前が残っていた。今はサブエージェント定義の `model:` が `claude-codex-*` かどうかで判断している",
+        "止めたときのメッセージに逃げ道が書かれていたため Claude はそちらで作業を終えており、頼む側からは止まって見えなかった。作者は 9 日間気づかなかった",
+        "フックでサブエージェントを止めているなら、会話ログを数えて止めすぎがないか確かめる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/kotteri_ai/status/2134927478313603205",
+          "author": "@kotteri_ai",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-svelte-typescript-7-1-sveltejs-ts-conten-55c43e2d",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Svelte を TypeScript 7.1 で型チェックするなら `@sveltejs/ts-content-mapper` を設定する",
+      "summary": "@yamanoku は、React から Svelte への移行事例に触れ、`@sveltejs/ts-content-mapper` を設定すれば Svelte の TypeScript 7.1 対応ができると述べた。",
+      "tips": [
+        "Svelte プロジェクトを TypeScript 7.1 に上げる場合は、`@sveltejs/ts-content-mapper` を tsconfig の content mappers に設定する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/yamanoku/status/2134569384475766877",
+          "author": "@yamanoku",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://www.npmjs.com/package/@sveltejs/ts-content-mapper",
+          "author": "npm: @sveltejs/ts-content-mapper",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-ai-ui-f462505a",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "AI に UI を実装させたら、変更前後のスクリーンショットと制約の報告まで出させる：デザイナーの検収の仕組み",
+      "summary": "@iwsk_designer は、AI に UI を実装させたデザイナーがその画面を動かして確認できない矛盾を指摘。DuckDuckGo の Karl Koch が、Claude Code に実装だけでなくビルド、変更前後のスクリーンショット、制約の報告まで求める仕組みを試していると紹介した。",
+      "tips": [
+        "UI の実装を AI に頼むときは、ビルド結果、変更前後のスクリーンショット、分かっている制約の報告を成果物に含めるよう指示する",
+        "実装を任せられる人を増やすなら、確認できる環境も一緒に用意する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/iwsk_designer/status/2134427388574372028",
+          "author": "@iwsk_designer",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-grok-build-macos-vm-ios-5dc1d372",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Grok Build の macOS クラウド VM に本番と同じデータを入れ、iOS シミュレーターでのテストとスクリーンショット撮影をクラウドで完結",
+      "summary": "@UedaTakehiro は、個人開発の iOS アプリについて、Grok Build の macOS クラウド VM に本番と同じデータが入った環境を作ったと報告。クラウド上のシミュレーターでテストもスクリーンショット撮影も済み、Mac のシミュレーター 30GB も消せたという。",
+      "tips": [
+        "クラウドの Mac 環境に本番相当のデータを用意しておくと、テストとスクリーンショット作成を手元の Mac なしで回せる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/UedaTakehiro/status/2134472421872717908",
+          "author": "@UedaTakehiro",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-22-claude-code-codex-push-github-actions-16c35ff8",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code と Codex に push を任せる前に、GitHub Actions の予算上限を確認する",
+      "summary": "@yutakobayan は、個人リポジトリで Claude Code と Codex を動かしていたエンジニアに GitHub Actions の請求が 3.5 万ドルを超えて届き、その後 GitHub 側が調整を認めたという話を紹介。初期設定が上限なしだった点を挙げ、push を任せる前に予算上限を確認するよう勧めている。",
+      "tips": [
+        "エージェントに push や CI の実行を任せる前に、GitHub の請求設定で Actions の予算上限を設定しておく"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/yutakobayan/status/2134429617624690894",
+          "author": "@yutakobayan",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    }
+  ]
+}

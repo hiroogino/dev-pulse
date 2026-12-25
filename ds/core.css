@@ -1,0 +1,128 @@
+/**
+ * 自動生成ファイル。直接編集しない。
+ * 再生成: npm run build:tokens（元データは tokens/ の JSON）
+ */
+
+:root {
+  --space-2: 2px; /** モバイル: 数字（Numeral）内の gap（102:990）。4px基準の外れ値（モバイルカンプ 102:948） */
+  --space-3: 3px; /** モバイル: タグ py 3、Depth ドット間 gap。4px基準の外れ値（モバイルカンプ 102:948）／事例詳細 102:1361 */
+  --space-4: 4px; /** Header Nav Link 内 gap（102:473）、タグ py 4（102:626） */
+  --space-6: 6px; /** Header Nav Item のアイコンと文字 gap（102:471）。4px基準の外れ値 */
+  --space-8: 8px; /** 章ラベルのアイコンと文字 gap（102:579）、タグ px 8（106:849） */
+  --space-10: 10px; /** Hero Identity のラベルと値 gap（102:505）。4px基準の外れ値 */
+  --space-12: 12px; /** 章ラベルと章タイトル gap（102:578）、CTA 内 gap（102:489） */
+  --space-14: 14px; /** CTA py 14（102:489）。4px基準の外れ値 */
+  --space-16: 16px; /** 罫線下の余白 pt 16（102:505）、FAQ Q番号と質問 gap（102:895） */
+  --space-18: 18px; /** Header py 18（102:463）。4px基準の外れ値 */
+  --space-20: 20px; /** Hero ステートメント内 gap（102:498）、Hero「できること」行 py 20（102:546） */
+  --space-22: 22px; /** CTA px 22（102:489）、スキル行 py 22（102:684）。4px基準の外れ値 */
+  --space-24: 24px; /** 列間 gap（102:504）、リスト行 py 24（102:859、102:894） */
+  --space-28: 28px; /** 事例の行 py 28（102:619） */
+  --space-32: 32px; /** Header Nav 項目間 gap（102:470）、Hero CTA gap（102:567） */
+  --space-40: 40px; /** Contact セクション内 gap（102:920） */
+  --space-48: 48px; /** Hero ステートメントとイラスト gap（102:497）、02 AI 本文 gap（102:813） */
+  --space-56: 56px; /** Hero Spacer（102:496）。モバイルの Spacer 56 も同じ値 */
+  --space-64: 64px; /** 章見出しと本文 gap（各セクション）、左右余白 px 64 */
+  --space-72: 72px; /** Hero 上 pt 72（102:492）、Hero Spacer（102:503、102:566）。モバイル 01〜 の pb 72 */
+  --space-80: 80px; /** モバイル: セクション上下 py 80（01〜06 など、モバイルカンプ 102:948） */
+  --space-96: 96px; /** Hero Spacer（102:516） */
+  --space-112: 112px; /** Hero 下 pb 112（102:492）、Hero Spacer（102:540） */
+  --space-128: 128px; /** 01〜06 セクション py 128 */
+  --space-144: 144px; /** Contact 上 pt 144（102:920） */
+  --font-size-9: 9px; /** モバイル: Tier タグ「Now · Limited」（102:1082）。モバイルカンプ 102:948 */
+  --font-size-10: 10px; /** Tier バッジ（102:627 Geist Mono） */
+  --font-size-11: 11px; /** ラベル・番号（Geist Mono） */
+  --font-size-12: 12px; /** 「準備中」（102:883） */
+  --font-size-13: 13px; /** 小さい本文（102:524 など） */
+  --font-size-14: 14px; /** Nav リンク、本文（102:549 など） */
+  --font-size-15: 15px; /** ボタン、章リード（102:490、102:583） */
+  --font-size-16: 16px; /** 課題・対応・結果の小見出し（106:792） */
+  --font-size-17: 17px; /** モバイル: 事例・経歴の見出し、Contact 本文（102:1215、102:1326、102:1017） */
+  --font-size-18: 18px; /** モバイル: 英語リード（102:974）、事例タイトル（102:1084） */
+  --font-size-20: 20px; /** FAQ 質問、記事タイトル（102:897、102:863） */
+  --font-size-22: 22px; /** リスト見出し（102:548） */
+  --font-size-24: 24px; /** 事例タイトル（102:624）、Contact コピー（102:927） */
+  --font-size-26: 26px; /** モバイル: AI ツール名（102:1246） */
+  --font-size-28: 28px; /** スキル名（102:686） */
+  --font-size-30: 30px; /** Hero 英語ステートメント（102:500） */
+  --font-size-32: 32px; /** 「できること」（102:544）、ツール名（102:818） */
+  --font-size-36: 36px; /** Hero Identity の名前（102:507） */
+  --font-size-48: 48px; /** モバイル: Hero ステートメント JP（102:968）、章タイトル（102:1047） */
+  --font-size-56: 56px; /** 数字の「+」（102:522） */
+  --font-size-80: 80px; /** モバイル: Hero の大きな数字（102:991） */
+  --font-size-84: 84px; /** Hero ステートメント JP（102:499） */
+  --font-size-104: 104px; /** 章タイトル（102:582） */
+  --font-size-160: 160px; /** Hero の大きな数字（102:521、102:528） */
+  --font-size-200: 200px; /** Contact「Let's talk.」（102:925） */
+  --font-weight-extralight: 200; /** Geist ExtraLight。大きな数字（102:521）、Contact「Let's talk.」（102:925） */
+  --font-weight-light: 300; /** Geist Light。モバイルの英語リード・AI ツール名（102:974、102:1246） */
+  --font-weight-regular: 400; /** 本文、ラベル、Nav リンク */
+  --font-weight-medium: 500; /** ボタン、リスト見出し、FAQ 質問。Geist Mono Medium は事例詳細の Tier ラベル（102:1367） */
+  --font-weight-bold: 700; /** 章タイトル、Hero ステートメント */
+  --font-line-height-display-tight: 0.9; /** Contact「Let's talk.」（102:925） */
+  --font-line-height-none: 1; /** Hero の大きな数字（102:521 leading-none） */
+  --font-line-height-chapter: 1.1; /** 章タイトル（102:582） */
+  --font-line-height-tool: 1.2; /** ツール名（102:818） */
+  --font-line-height-hero: 1.22; /** Hero ステートメント JP（102:499） */
+  --font-line-height-skill: 1.3; /** スキル名・「できること」（102:686、102:544） */
+  --font-line-height-lead-en: 1.35; /** Hero 英語ステートメント（102:500） */
+  --font-line-height-base: 1.4; /** ラベル、リスト見出し、事例タイトルなど（最多） */
+  --font-line-height-faq: 1.5; /** FAQ 質問（102:897）、AI 実践見出し（102:835） */
+  --font-line-height-body: 1.6; /** 数字の説明（102:524）、記事タイトル（102:863） */
+  --font-line-height-body-list: 1.65; /** Hero「できること」説明（102:549） */
+  --font-line-height-body-tier: 1.7; /** 公開段階の説明（102:595） */
+  --font-line-height-body-note: 1.75; /** ツール説明、経歴ノート（102:820、102:797） */
+  --font-line-height-body-practice: 1.8; /** AI 実践の説明（102:836） */
+  --font-line-height-lead: 1.85; /** 章リード、FAQ 回答（102:583、102:901） */
+  --font-line-height-auto: normal; /** Figma の Auto 行間（leading-[normal]）。ボタン、Nav など。DTCG に該当する型がないため other */
+  --font-line-height-hero-mobile: 1.25; /** モバイル: Hero ステートメント JP 48px（102:968） */
+  --font-line-height-vertical-note: 1.28; /** モバイル: 縦書き風の注記 11px（102:971） */
+  --font-line-height-display-tight-mobile: 0.92; /** モバイル: Contact「Let's talk.」104px（102:1325） */
+  --font-line-height-chapter-mobile: 1.15; /** モバイル: 章タイトル 48px（102:1047、102:1243） */
+  --font-line-height-list-mobile: 1.45; /** モバイル: 経歴・事例の見出し 17px（102:1215） */
+  --font-line-height-faq-mobile: 1.55; /** モバイル: FAQ 質問 16px（102:1306） */
+  --font-letter-spacing-tight-display: -0.06em; /** -9.6px/160px（102:521）、-12px/200px（102:925） */
+  --font-letter-spacing-tight: -0.01em; /** -1.04px/104px（102:582）、-0.84px/84px（102:499）、-0.3px/30px（102:500） */
+  --font-letter-spacing-normal: 0em; /** 字間指定なし */
+  --font-letter-spacing-case: 0.01em; /** 0.24px/24px 事例タイトル（102:624） */
+  --font-letter-spacing-mono-tight: 0.02em; /** 0.22px/11px タグ、記事メタ（106:863、102:858） */
+  --font-letter-spacing-mono-wide: 0.06em; /** 0.66px/11px、0.6px/10px ラベル（102:494、102:627） */
+  --font-letter-spacing-tight-numeral-mobile: -0.04em; /** モバイル: Hero の大きな数字 80px（-3.2px、102:991） */
+  --font-letter-spacing-tight-contact-mobile: -0.05em; /** モバイル: Contact「Let's talk.」104px（-5.2px、102:1325） */
+  --font-letter-spacing-lead-en-mobile: -0.005em; /** モバイル: 英語リード 18px（-0.09px、102:974） */
+  --radius-2: 2px; /** 角丸の段階（小さい）。どの部品に使うかはテーマ側で決める（2026-12-17 追加）。H-9 より前の部品用。新しい部品には使わない */
+  --radius-4: 4px; /** 角丸の段階（中くらい）。どの部品に使うかはテーマ側で決める（2026-12-17 追加）。H-9 より前の部品用。新しい部品には使わない */
+  --radius-6: 6px; /** 角丸の段階。サービスアイコンの角丸四角（2026-12-19 H-9 で追加） */
+  --radius-8: 8px; /** 角丸の段階。ボタンなどの操作部品（2026-12-19 H-9 で追加） */
+  --radius-10: 10px; /** 角丸の段階。ポートフォリオのカード（2026-12-19 H-9 で追加） */
+  --radius-12: 12px; /** 角丸の段階。メディアと作業ツールのカード（2026-12-19 H-9 で追加） */
+  --radius-none: 0px; /** 角丸なし。コードに rounded-* なし、書き出し画像で CTA（102:489）とマーカー（102:501）の角が直角 */
+  --radius-full: 9999px; /** 角丸の段階（完全な円・カプセル）。どの部品に使うかはテーマ側で決める（2026-12-17 追加） */
+  --shadow-none: none; /** 影なし。コードに shadow-* なし。DTCG の shadow 型は色と寸法を持つオブジェクトなので、'none' は other で記録。H-9 以降も、影を付けない場所（作業ツールの作業欄、本文の区切りなど）で使う */
+  --shadow-hard-xs: 0 1px 0 var(--color-shadow-hard); /** 下にずらした硬い影（最小）。ホバー・押下で影を 1px ずつ縮めるときに使う。色は theme の color.shadow.hard。box-shadow に var(--shadow-hard-xs) として使う（2026-12-20 案B） */
+  --shadow-hard-sm: 0 2px 0 var(--color-shadow-hard); /** 下にずらした硬い影（控えめ）。ポートフォリオ。色は theme の color.shadow.hard。box-shadow に var(--shadow-hard-sm) として使う（2026-12-19 H-9 で追加） */
+  --shadow-hard-md: 0 3px 0 var(--color-shadow-hard); /** 下にずらした硬い影。メディア、作業ツールのボタン。色は theme の color.shadow.hard。box-shadow に var(--shadow-hard-md) として使う（2026-12-19 H-9 で追加） */
+  --border-width-default: 1px; /** セクション区切り・リスト罫線・タグ枠 */
+  --border-width-icon-stroke: 1.5px; /** Lucide アイコンの stroke-width */
+  --border-width-focus: 2px; /** focus-visible のリングの太さ。外側リング（outline）。確定 2026-12-10（人が承認、AI の案）。色は color.border.focus。カンプ v3.1 には focus 状態の指定がない */
+  --border-width-hairline: 1.5px; /** 細い枠線。ポートフォリオの枠、作業ツールの作業欄の仕切り（2026-12-19 H-9 で追加） */
+  --border-width-bold: 2px; /** 太い枠線。メディアの枠とボタン、作業ツールの上部バーとボタン（2026-12-19 H-9 で追加） */
+  --border-offset-focus: 2px; /** focus-visible のリングと要素の間の隙間。CSS の outline-offset: 2px に相当。リングの太さは border.width.focus（2px）。2026-12-10 リーダー（AI）判断、取り消し可 */
+  --motion-duration-hover: 0.2s; /** 実装メモ 121:789 --duration-hover: 0.2s。Nav ホバーも 0.2s に統一（方針6。プロトタイプは約0.16s）。行ホバーも 0.2s */
+  --motion-duration-hover-slow: 0.25s; /** 実装メモ 121:789 --duration-hover-slow: 0.25s。FAQ 開閉・スクロール 0.25s */
+  --motion-duration-count-up-min: 0.6s; /** 実装メモ 121:789 カウントアップ 0.6〜0.8s の下限 */
+  --motion-duration-count-up-max: 0.8s; /** 実装メモ 121:789 カウントアップ 0.6〜0.8s の上限 */
+  --motion-easing-out: cubic-bezier(0, 0, 0.58, 1); /** 実装メモ 121:789 --ease-out: ease-out。CSS キーワード ease-out を cubic-bezier に置き換えた値 */
+  --motion-easing-emphasis: cubic-bezier(0.16, 1, 0.3, 1); /** 実装メモ 121:789 --ease-emphasis: cubic-bezier(0.16, 1, 0.3, 1)。カウントアップ */
+  --motion-distance-hover: 1px; /** ホバー時に下へ動かす量。押下は hover-max（2px）まで（2026-12-20 案B） */
+  --motion-distance-hover-max: 2px; /** 実装メモ 121:789「移動量は 2px まで」 */
+  --motion-opacity-dimmed: 0.7; /** 実装メモ 121:789 リスト行ホバー時、ホバー中以外の行の不透明度 0.7（0.6 にはしない） */
+  --size-canvas-desktop: 1440px; /** 102:462 */
+  --size-canvas-mobile: 390px; /** 102:948（参考） */
+  --size-container-desktop: 1312px; /** 1440 − 64×2 */
+  --size-icon-header: 30px; /** ヘッダー左のサービスアイコン。favicon などの元になる SVG の大きさ（2026-12-19 H-9 で追加） */
+  --pattern-dot-radius: 1px; /** ドットの半径 */
+  --pattern-dot-gap: 14px; /** ドットの間隔（background-size） */
+  --size-gutter-desktop: var(--space-64); /** 各セクション px 64 */
+  --size-gutter-mobile: var(--space-20); /** 102:949 など（参考） */
+}

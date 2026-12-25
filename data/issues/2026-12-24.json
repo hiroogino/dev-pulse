@@ -1,0 +1,404 @@
+{
+  "issueDate": "2026-12-24",
+  "issueNumber": 14,
+  "publishedAt": "2026-12-24T07:30:00+09:00",
+  "period": "12/23 07:30〜12/24 07:30 JST ごろ（UTC 12/22 22:30〜）",
+  "summary": "今日は、「Prisma ORM 8 を公開」「Node.js 26.15.1」を Frontend Trends で取り上げます。AI Coding Trends では、「Boris Cherny」を紹介します。",
+  "status": "published",
+  "articles": [
+    {
+      "id": "2026-12-24-prisma-orm-8-typescript-orm-git-postgres-d0035085",
+      "pillar": "frontend",
+      "subcategoryId": "typescript",
+      "title": "Prisma ORM 8 を公開：TypeScript で書き直した ORM。スキーマ変更を git のように並行してマージでき、PostgreSQL で本番利用可能",
+      "summary": "Prisma 公式（@prisma）は、14か月かけて TypeScript で作り直した Prisma ORM 8 を公開した。複数のエージェントがそれぞれ git ブランチ上でスキーマを変え、マイグレーションを壊さずにマージできる、と説明している。SQL のマイグレーションファイルはなく、Prisma が TypeScript のマイグレーションを生成する。",
+      "tips": [
+        "JSON フィールドの型付け、ポリモーフィックモデル、PostgreSQL の全文検索、独自のクエリメソッドを追加",
+        "Prisma 7 比で 42% 高速、80% 小さい。本番利用は PostgreSQL。MySQL、MariaDB、SQLite、MongoDB は Early Access",
+        "新しいプロジェクトには、エージェント向けの skill が同梱されるという"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/prisma/status/2135775086682792209",
+          "author": "@prisma",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/printemps_tokyo/status/2135538266992763306",
+          "author": "@printemps_tokyo",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-node-js-26-15-1-json-parse-cve-2026-1439-b001ea75",
+      "pillar": "frontend",
+      "subcategoryId": "dev-tools-libraries",
+      "title": "Node.js 26.15.1：JSON.parse() のクリティカルな脆弱性 CVE-2026-143945 を修正。26.x は更新を",
+      "summary": "Node.js 公式（@nodejs）は、JSON.parse() のクリティカルな脆弱性 CVE-2026-143945 を修正した Node.js 26.15.1 を公開した。26.x 系は 26.15.1 以降への更新を求めている。24.x と 22.x は影響を受けない。",
+      "tips": [
+        "26.x を使っている場合は 26.15.1 以降へ更新する",
+        "公式は 24.x と 22.x は対象外と明記している"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/nodejs/status/2135703318110392470",
+          "author": "@nodejs",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": true,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-git-2-98-push-alternates-304c3809",
+      "pillar": "frontend",
+      "subcategoryId": "dev-tools-libraries",
+      "title": "Git 2.98：大規模リポジトリへの push を高速化。alternates でオブジェクトを共有するリポジトリの性能も改善",
+      "summary": "GitHub（@github）は、Git 2.98 が大規模リポジトリへの push を高速化し、alternates を通じてオブジェクトを共有するリポジトリの性能も改善すると紹介した。プロジェクトは Git 3.0 の準備も進めている。",
+      "tips": [
+        "大きなリポジトリへの push や、alternates でオブジェクトを共有している環境では、更新後の所要時間を確認する価値がある"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/github/status/2135563551267815872",
+          "author": "@github",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "author": "Highlights from Git 2.98（GitHub Blog）",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-css-playing-js-582179ab",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "CSS の :playing：主要ブラウザがすべて対応。再生状態のためだけに JS で追っているスタイルを見直す",
+      "summary": "Scott Tolinski（@stolinski）は、CSS の :playing がすべての主要ブラウザでサポートされたとし、再生状態をスタイル更新のためだけに追っている音声・動画プレイヤーがないか、エージェントに調べさせるプロンプトを示した。",
+      "tips": [
+        "プロンプトの要点は「CSS の :playing で、うちの JS を置き換えられるか」。再生状態を追ってスタイルを変えている箇所を探し、コードへのリンクと、外せるものを説明させる",
+        "まだ編集はさせない、と指示している",
+        "対応状況は MDN の :playing のページで確認できる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/stolinski/status/2135827785352667140",
+          "author": "@stolinski",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:playing",
+          "author": "MDN: :playing",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-gqqql-graphql-js-typescript-graphql-46847bae",
+      "pillar": "frontend",
+      "subcategoryId": "typescript",
+      "title": "gqqql を公開：graphql.js の置き換えを目指す、バッテリー同梱の TypeScript GraphQL 実装",
+      "summary": "Phil Pluckthun（@_philpl）は、非常に高速だとする TypeScript の GraphQL 実装 gqqql を公開した。graphql.js の仕様上の置き換えで、任意の shim もある。型付きの code-first ビルダーや batch loader などを最初から含むという。",
+      "tips": [
+        "graphql.js を使っている場合、任意の shim があるので、置き換えを試す前に互換の範囲を確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/_philpl/status/2135769322899615851",
+          "author": "@_philpl",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-vercel-ai-gateway-50-081497a7",
+      "pillar": "frontend",
+      "subcategoryId": "dev-tools-libraries",
+      "title": "Vercel AI Gateway：バッチ推論は時間と引き換えに最大50%引き、マークアップなし",
+      "summary": "Guillermo Rauch（@rauchg）は、AI Gateway について、リアルタイム推論は成行注文、バッチは指値注文に例え、時間と引き換えに最大50%引き（マークアップ 0%）になると述べた。",
+      "tips": [
+        "すぐ結果が要らない推論は、バッチに回すと費用を抑えられる、という位置づけ。割引率は投稿の説明による"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/rauchg/status/2135517524351672738",
+          "author": "@rauchg",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-boris-cherny-claude-code-95-projects-1-0d836e48",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Boris Cherny：いまの Claude Code の使い方を公開。仕事の95%はクラウドの Projects、検証手段を渡すことは1年前から変わらず重要",
+      "summary": "Claude Code を作った Boris Cherny（@bcherny）が、1年前とは使い方が変わったとして、現在の使い方を12項目のスレッドで公開した。仕事の95%を Projects、5%を Slack の Tag で進め、作業はクラウドで回すという。",
+      "tips": [
+        "Projects には大きなタスクを渡し、Claude がサブエージェントを編成して、助けが必要なときに本人へ上げる運用",
+        "1年前から変わらない要点は、Claude が作業をエンドツーエンドで確かめられる手段を渡すこと。verify という skill に手順を書く方法を挙げている",
+        "手順を細かく指定するより、同僚に頼むような高レベルの依頼にする。例として、flaky テストの根本原因を CI のデータから直し、毎週やる、という依頼を示している"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/bcherny/status/2135821781680509089",
+          "author": "@bcherny",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/bcherny/status/2135821783450460597",
+          "author": "@bcherny",
+          "label": "関連",
+          "lang": ""
+        },
+        {
+          "url": "https://x.com/bcherny/status/2135821789733499201",
+          "author": "@bcherny",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-openai-agents-api-ci-3-d7459a11",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "OpenAI Agents API ベータ：CI の診断、コードレビュー、セキュリティレビュー向けの事前構築エージェントを3つ追加",
+      "summary": "OpenAI Developers（@OpenAIDevs）は、社内エンジニアがプルリクエストのレビューや flaky テストの追跡に使っていたエージェントの知見を、Agents API ベータの事前構築エージェント3つとして提供すると発表した。CI 診断、コードレビュー、セキュリティレビュー向けで、カスタマイズできる。",
+      "tips": [
+        "CI の失敗調査やレビューをエージェントに任せる場合、用途別に分かれた事前構築エージェントを出発点にできる。ベータである点に注意"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+          "author": "@OpenAIDevs",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-opencode-code-mode-0b26bf9f",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "OpenCode：code mode をデフォルトにする前に、その内容と支える実装を解説",
+      "summary": "OpenCode 公式（@opencode）は、OpenCode を code mode のデフォルト利用へ切り替える前に、code mode とは何か、それを支えるために何を作ったかを書き起こしたと投稿した。",
+      "tips": [
+        "デフォルトが切り替わる前に、公式の解説で挙動を確認しておくとよい"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/opencode/status/2135839794999496852",
+          "author": "@opencode",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://anoma.ly/notes/codemode",
+          "author": "OpenCode: code mode",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-skill-ba6132f8",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "skill を公開する前に、まずドキュメントがエージェントにとって分かりやすいかを確かめる",
+      "summary": "mgonto（@mgonto）は、llms.txt や agent skill を急いで公開するチームが多い一方、順番を誤っていることが多いと指摘した。skill の多くはエージェントをドキュメントへ戻すため、ドキュメントが混乱させるなら、skill の公開は混乱をより速く広げるだけだという。",
+      "tips": [
+        "skill や MCP を llms.txt の先頭に置くのは、元のドキュメントが安定して使えるようになってから",
+        "マーケティング用の llms.txt とドキュメント用の llms.txt を分け、相互にリンクする例を挙げている"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/mgonto/status/2135865537582203301",
+          "author": "@mgonto",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-grok-build-cli-v1-0-119-enter-3596ce68",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Grok Build CLI v1.0.119：末尾がバックスラッシュの貼り付けが Enter で消える不具合などを修正",
+      "summary": "非公式の更新情報アカウント（@GrokInsider）が、Grok Build CLI v1.0.119 の変更点を伝えた。末尾がバックスラッシュの貼り付けブロックが Enter で削除される問題の修正など、バグ修正が中心。",
+      "tips": [
+        "Grok Build 2.0 では、メモリファイルを編集できない問題、always-approve モードが許可を求めすぎる問題、`/usage` が Enterprise メンバー自身の利用額を表示しない問題、サブエージェントを多数動かす長いセッションのメモリ使用過多を修正したという",
+        "非公式アカウントによる変更履歴の転記なので、適用前に公式のリリース情報と照合する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/GrokInsider/status/2135511108643336628",
+          "author": "@GrokInsider",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-prisma-8-prisma-7-cli-8-437b789b",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Prisma 8 の安定版で、Prisma 7 のプロジェクトが意図せず CLI 8 に置き換わる注意",
+      "summary": "@printemps_tokyo は、Prisma ORM 8 の安定版（8.0.1）が出たあと、Prisma 7 のプロジェクトで npm install prisma を実行すると CLI が 8 に置き換わり、prisma generate が CLI.V7_COMMAND（終了コード 2）で失敗すると指摘した。",
+      "tips": [
+        "7 に留まる間は、prisma と @prisma/client を 7 に固定しておく",
+        "投稿によれば、7 の修正は 18 か月続く"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/printemps_tokyo/status/2135538266992763306",
+          "author": "@printemps_tokyo",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-opencode-v2-6-7-settings-secrets-env-sec-5999b273",
+      "pillar": "ai-coding",
+      "subcategoryId": "mcp-harness",
+      "title": "OpenCode v2.6.7：更新前に Settings → Secrets の保存値を確認。env_secrets 廃止で保存済みシークレットが削除される",
+      "summary": "@skr2kyoko は、OpenCode v2.6.7 で実験機能の廃止があり、env_secrets の廃止に伴って Settings → Secrets や /secret が削除され、更新時に保存済みのシークレット値も削除されると整理した。",
+      "tips": [
+        "更新前に、Settings → Secrets や /secret に退避が必要な値が残っていないか確認する",
+        "idle_compaction と wait の実験機能も廃止されている。設定で有効にしていないか見直す",
+        "更新後は MCP の OAuth 連携や Export の動作を確認する。会話の Markdown / JSON 書き出しなどが追加されたという"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/skr2kyoko/status/2135719049132659027",
+          "author": "@skr2kyoko",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-depgraph-oss-cli-mcp-272834f7",
+      "pillar": "ai-coding",
+      "subcategoryId": "mcp-harness",
+      "title": "depgraph を OSS 公開：変更の影響範囲を、依存グラフの行単位の根拠で返す CLI と MCP サーバー",
+      "summary": "@take_pla は、AI エージェントにコードを書かせるほど、変更の影響を grep で推測して事故る、として、依存関係と影響範囲を根拠付きで返す CLI 兼 MCP サーバー「depgraph」を自作して公開した。Rust、Go、TypeScript/JS と、Next.js / Astro / TanStack のルーティングまで1つの依存グラフで横断解析できるという。",
+      "tips": [
+        "depgraph impact --changed main で、変更ファイルに依存する箇所を特定する",
+        "depgraph why A B で、2ファイル間の依存経路と該当する import 位置を表示する",
+        "コードは実行せずファイルを読むだけでグラフを作る。depgraph mcp setup で Claude Code / Codex / Cursor / Grok / Antigravity に読み取り専用 MCP として登録できる、と作者は説明している"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/take_pla/status/2135676801183822173",
+          "author": "@take_pla",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-claude-code-hooks-matcher-6716275a",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code の hooks が発火しないとき：置き場所と matcher の型を確認する",
+      "summary": "@aiinfo_x は、Claude Code で hooks を書いたのに発火しない、または /hooks に出ない場合、置き場所か matcher の型のミスが多いと整理した。特に PreToolUse などで matcher を配列にすると、同じファイルの他のフックまで読み込まれなくなるという。",
+      "tips": [
+        "hooks は独立ファイルや ~/.claude.json ではなく、~/.claude/settings.json または .claude/settings.json の \"hooks\" に書く",
+        "matcher は配列ではなく、\"Edit|Write\" のように | 区切りの文字列にする。ツール名は Bash のように先頭大文字",
+        "claude doctor で無効な設定の警告を確認し、/hooks に載るか見る。載っているのに動かないときは claude --debug で評価ログを見る"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/aiinfo_x/status/2135856348055339206",
+          "author": "@aiinfo_x",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-24-nuxt-devtools-v4-4-0-v3-4-5-npm-rpc-97c7a9ec",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Nuxt DevTools v4.4.0 と v3.4.5：認証のデフォルト設定と npm RPC の検証を強化",
+      "summary": "@qugizuke は、Nuxt DevTools の v4.4.0 と v3.4.5 が公開され、両バージョンとも認証のデフォルト設定と npm RPC の検証が強化されたと伝えた。v4.4.0 では、storage RPC を実際の Nitro storage ランタイムへプロキシする機能も追加された。",
+      "tips": [
+        "Nuxt DevTools を使っている場合は、利用中のメジャーに合わせて v4.4.0 または v3.4.5 への更新を検討する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/qugizuke/status/2135691908123079060",
+          "author": "@qugizuke",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://github.com/nuxt/devtools/releases/tag/v4.4.0",
+          "author": "nuxt/devtools v4.4.0",
+          "label": "補足",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "国内の実践Tips",
+      "status": "published"
+    }
+  ]
+}

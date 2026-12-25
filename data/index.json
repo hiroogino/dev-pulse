@@ -1,0 +1,141 @@
+{
+  "site_name": "Dev Pulse.",
+  "updated": "2026-12-25",
+  "issues": [
+    {
+      "issueDate": "2026-12-25",
+      "file": "issues/2026-12-25.json",
+      "article_count": 13,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-24",
+      "file": "issues/2026-12-24.json",
+      "article_count": 16,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-23",
+      "file": "issues/2026-12-23.json",
+      "article_count": 18,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-22",
+      "file": "issues/2026-12-22.json",
+      "article_count": 24,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-20",
+      "file": "issues/2026-12-20.json",
+      "article_count": 25,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-19",
+      "file": "issues/2026-12-19.json",
+      "article_count": 27,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-18",
+      "file": "issues/2026-12-18.json",
+      "article_count": 21,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-17",
+      "file": "issues/2026-12-17.json",
+      "article_count": 25,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-16",
+      "file": "issues/2026-12-16.json",
+      "article_count": 28,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-15",
+      "file": "issues/2026-12-15.json",
+      "article_count": 20,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-14",
+      "file": "issues/2026-12-14.json",
+      "article_count": 21,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-13",
+      "file": "issues/2026-12-13.json",
+      "article_count": 20,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-12",
+      "file": "issues/2026-12-12.json",
+      "article_count": 19,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-11",
+      "file": "issues/2026-12-11.json",
+      "article_count": 14,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    },
+    {
+      "issueDate": "2026-12-10",
+      "file": "issues/2026-12-10.json",
+      "article_count": 16,
+      "pillars": [
+        "frontend",
+        "ai-coding"
+      ]
+    }
+  ]
+}

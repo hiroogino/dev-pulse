@@ -1,0 +1,147 @@
+/**
+ * 自動生成ファイル。直接編集しない。
+ * 再生成: npm run build:tokens（元データは tokens/ の JSON）
+ */
+
+:where(:root), [data-theme="portfolio"] {
+  --font-family-jp: 'IBM Plex Sans JP'; /** 日本語の本文・ボタン（見出しは 2026-12-17 から font.family.serif） */
+  --font-family-latin: Geist; /** 英語ステートメント、大きな数字 */
+  --font-family-mono: 'Geist Mono'; /** ラベル、番号、メタ情報 */
+  --font-family-serif: 'Noto Serif JP', serif; /** 明朝。ポートフォリオのメインのキャッチコピー（display-hero）だけに使う（2026-12-19 H-9 で範囲を限定） */
+  --color-primitive-white: #FFFFFF; /** 旧カンプの変数名 bg */
+  --color-primitive-gray-50: #F5F5F3; /** 旧カンプの変数名 surface */
+  --color-primitive-gray-100: #F2F2F2; /** 旧カンプの変数名 inverse-text */
+  --color-primitive-gray-200: #EAEAEA; /** 旧カンプの変数名 hairline */
+  --color-primitive-gray-300: #D6D6D6; /** 旧カンプの変数名 rule */
+  --color-primitive-gray-400: #B8B8B8; /** 旧カンプの変数名 inverse-muted */
+  --color-primitive-gray-500: #6E6E6E; /** 旧カンプの変数名 muted */
+  --color-primitive-gray-800: #3A3A3A; /** 旧カンプの変数名 ink-2 */
+  --color-primitive-gray-900: #111111; /** 旧カンプの変数名 ink / on-accent-2 */
+  --color-primitive-slate-50: #F1F5F9; /** 薄い青みグレー。作業ツールのリンク付きカードを押したときの背景（2026-12-20 案B） */
+  --color-primitive-slate-100: #E8EBEE; /** Slate の薄い色。事例詳細 102:1346「Limited Banner (email OTP)」（102:1360）の背景。旧カンプの変数名 accent-weak */
+  --color-primitive-slate-700: #364456; /** Slate。説明文・ナビ用の補助色（2026-12-19 H-9）。旧カンプの変数名 accent / inverse-bg */
+  --color-primitive-amber-100: #FEF3C7; /** 薄いアンバー。ラベル（タグ・バッジ）の地（2026-12-19 H-9 で追加） */
+  --color-primitive-amber-400: #F5B83D; /** 明るいアンバー。Primary ボタンのホバー地（2026-12-20 案B）。文字には使わない */
+  --color-primitive-amber-500: #EDA318; /** Amber。旧カンプの変数名 accent-2。塗りと線のみ。文字には使わない。白い背景の上では装飾だけ、意味のあるアイコンはSlateの背景の上で使う */
+  --color-primitive-amber-600: #DC920F; /** 深いアンバー。Primary ボタンの押下地（2026-12-20 案B）。文字には使わない */
+  --color-primitive-ink: #1E293B; /** 濃紺。線と文字の主色（2026-12-19 H-9 で確定） */
+  --color-primitive-red-500: #D9383A; /** 赤。入口ラベルの小さな点（装飾）（2026-12-19 H-9 で追加） */
+  --color-primitive-pattern-bg: #F8F9FA; /** ドット柄の地（2026-12-19 H-9 で追加） */
+  --color-primitive-pattern-dot: #DCE1E7; /** ドット柄の点（2026-12-19 H-9 で追加） */
+  --radius-tag: var(--radius-full); /** ラベル（タグ・バッジ）。カプセル形（2026-12-19 H-9 で radius.2 から変更） */
+  --radius-control: var(--radius-8); /** ボタンなどの操作部品（2026-12-19 H-9 で radius.4 から変更） */
+  --radius-avatar: var(--radius-full); /** 円形のプロフィール写真 */
+  --color-brand-primary: var(--color-primitive-ink); /** ブランドの主色（この theme では濃紺 #1E293B。2026-12-19 H-9 で Slate から変更）。用途が決まっている場合は text / icon / bg の semantic を優先する */
+  --color-bg-default: var(--color-primitive-white); /** 各セクション背景（102:575 など） */
+  --color-bg-surface: var(--color-primitive-gray-50); /** 開いた事例の背景（106:815） */
+  --color-bg-inverse: var(--color-primitive-slate-700); /** Contact＋Footer 背景（102:920） */
+  --color-bg-accent: var(--color-primitive-amber-500); /** CTA ボタンの塗り（102:489）。文字には使わない。白い背景の上では装飾だけ、意味のあるアイコンはSlateの背景の上で使う */
+  --color-bg-accent-weak: var(--color-primitive-slate-100); /** 事例詳細の Limited Banner 背景（102:1360）。方針7 */
+  --color-bg-action-hover: var(--color-primitive-amber-400); /** Primary ボタンのホバー時の塗り（明るいアンバー #F5B83D）。2026-12-20 案B。H-9-6 の濃紺ホバーを置き換える */
+  --color-bg-action-active: var(--color-primitive-amber-600); /** Primary ボタンの押下時の塗り（深いアンバー #DC920F）。2026-12-20 案B */
+  --color-bg-card-pressed-pane: var(--color-primitive-slate-50); /** 作業ツールのリンク付きカードを押したときの背景（#F1F5F9）。2026-12-20 案B */
+  --color-bg-label: var(--color-primitive-amber-100); /** 薄いアンバーのラベル（タグ・バッジ）の地（2026-12-19 H-9 で追加） */
+  --color-bg-pattern: var(--color-primitive-pattern-bg); /** ドット柄の地（2026-12-19 H-9 で追加） */
+  --color-bg-icon: var(--color-primitive-amber-500); /** サービスアイコンの地（アンバーの角丸四角）（2026-12-19 H-9 で追加） */
+  --color-text-primary: var(--color-primitive-ink); /** 見出し・本文（2026-12-19 H-9 で濃紺に変更） */
+  --color-text-secondary: var(--color-primitive-slate-700); /** 説明文・ナビ（Slate #364456。2026-12-19 H-9 で補助色に確定） */
+  --color-text-muted: var(--color-primitive-gray-500); /** ラベル・番号（102:494） */
+  --color-text-accent: var(--color-primitive-slate-700); /** 章ラベル（102:581）、Hero「仕組み」。この theme では Slate */
+  --color-text-on-accent: var(--color-primitive-gray-900); /** アクセント塗りのボタンの文字（濃紺系） */
+  --color-text-inverse: var(--color-primitive-gray-100); /** 暗い背景の文字（102:925） */
+  --color-text-inverse-muted: var(--color-primitive-gray-400); /** 暗い背景の補助文字（102:923、102:939） */
+  --color-border-strong: var(--color-primitive-ink); /** セクション上端・リスト罫線（2026-12-19 H-9 で濃紺に変更） */
+  --color-border-default: var(--color-primitive-gray-300); /** Hero 数字の上線（102:518）、Tier 枠（102:626） */
+  --color-border-subtle: var(--color-primitive-gray-200); /** Header 下線（102:463）、スキル行下線（102:684） */
+  --color-border-inverse: var(--color-primitive-gray-400); /** Footer 上線（102:938） */
+  --color-border-focus: var(--color-primitive-slate-700); /** focus-visible のリングの色（Slate）。外側リング（border.width.focus、2px）。確定 2026-12-10（人が承認、AI の案）。Slate の背景（color.bg.inverse）の上では背景と同じ色になり見えない（人の判断待ち） */
+  --color-border-focus-inverse: var(--color-primitive-amber-500); /** Slate の背景（color.bg.inverse）の上での focus-visible のリングの色（Amber）。外側リング（border.width.focus、2px）。Slate の上では約4.65:1。Slate の上の線なので Amber のルールに合う。確定 2026-12-10（人が承認、案A、AI の案、PM 経由）。ボタンの塗りも Amber なので、密着したリングはボタンと同化して見えない（リングとボタンの間の隙間 outline-offset が必要か人の判断待ち） */
+  --color-border-frame: var(--color-primitive-ink); /** カード・ボタン・ヘッダー・フッターの枠や上線（濃紺）（2026-12-19 H-9 で追加） */
+  --color-accent-fill: var(--color-primitive-amber-500); /** 下線マーカー（102:501、102:523）、ブランドマーク（102:467）。文字には使わない。白い背景の上では装飾だけ、意味のあるアイコンはSlateの背景の上で使う */
+  --color-accent-line: var(--color-primitive-amber-500); /** Nav ホバー下線（I102:473;49:473）。文字には使わない。白い背景の上では装飾だけ、意味のあるアイコンはSlateの背景の上で使う */
+  --color-accent-icon: var(--color-primitive-amber-500); /** アクティブ状態のアイコン線（102:638、102:898、102:922）、経歴 Now ドット（102:793）。文字には使わない。白い背景の上では装飾だけ、意味のあるアイコンはSlateの背景の上で使う */
+  --color-accent-symbol: var(--color-primitive-amber-500); /** サービスタイトルの装飾記号（波かっこ）。Amber を文字に使わないルールの明示的な例外。aria-hidden=true の装飾としてのみ使う（2026-12-19 H-9 で追加） */
+  --color-icon-default: var(--color-primitive-ink); /** 通常アイコン、線画イラストの線（2026-12-19 H-9 で濃紺に変更） */
+  --color-icon-brand: var(--color-primitive-ink); /** サービスアイコンの線画（濃紺）（2026-12-19 H-9 で追加） */
+  --color-bar-track: var(--color-primitive-gray-200); /** スキルバーの土台（トラック、102:687 など）。確定 2026-12-10（人が承認、AI の案） */
+  --color-bar-practice: var(--color-primitive-gray-800); /** スキルバー Practice 区分のバーの塗り（102:723）。確定 2026-12-10（人が承認、AI の案） */
+  --color-bar-learning: var(--color-primitive-gray-300); /** スキルバー Learning 区分のバーの塗り（102:737）。確定 2026-12-10（人が承認、AI の案） */
+  --color-shadow-hard: var(--color-primitive-ink); /** 下にずらした硬い影の色（濃紺）（2026-12-19 H-9 で追加） */
+  --color-pattern-dot: var(--color-primitive-pattern-dot); /** ドット柄の点（2026-12-19 H-9 で追加） */
+  --color-mark-dot: var(--color-primitive-red-500); /** 入口ラベルの小さな赤い点（装飾）（2026-12-19 H-9 で追加） */
+  --typography-display-hero-font-family: var(--font-family-serif); /** 102:499 */
+  --typography-display-hero-font-weight: var(--font-weight-bold); /** 102:499 */
+  --typography-display-hero-font-size: var(--font-size-84); /** 102:499 */
+  --typography-display-hero-line-height: var(--font-line-height-hero); /** 102:499 */
+  --typography-display-hero-letter-spacing: var(--font-letter-spacing-tight); /** 102:499 */
+  --typography-display-contact-font-family: var(--font-family-latin); /** 102:925 */
+  --typography-display-contact-font-weight: var(--font-weight-extralight); /** 102:925 */
+  --typography-display-contact-font-size: var(--font-size-200); /** 102:925 */
+  --typography-display-contact-line-height: var(--font-line-height-display-tight); /** 102:925 */
+  --typography-display-contact-letter-spacing: var(--font-letter-spacing-tight-display); /** 102:925 */
+  --typography-display-numeral-font-family: var(--font-family-latin); /** 102:521、102:528 */
+  --typography-display-numeral-font-weight: var(--font-weight-extralight); /** 102:521、102:528 */
+  --typography-display-numeral-font-size: var(--font-size-160); /** 102:521、102:528 */
+  --typography-display-numeral-line-height: var(--font-line-height-none); /** 102:521、102:528 */
+  --typography-display-numeral-letter-spacing: var(--font-letter-spacing-tight-display); /** 102:521、102:528 */
+  --typography-heading-chapter-font-family: var(--font-family-jp); /** 102:582 */
+  --typography-heading-chapter-font-weight: var(--font-weight-bold); /** 102:582 */
+  --typography-heading-chapter-font-size: var(--font-size-104); /** 102:582 */
+  --typography-heading-chapter-line-height: var(--font-line-height-chapter); /** 102:582 */
+  --typography-heading-chapter-letter-spacing: var(--font-letter-spacing-tight); /** 102:582 */
+  --typography-heading-subsection-font-family: var(--font-family-jp); /** 102:544 */
+  --typography-heading-subsection-font-weight: var(--font-weight-bold); /** 102:544 */
+  --typography-heading-subsection-font-size: var(--font-size-32); /** 102:544 */
+  --typography-heading-subsection-line-height: var(--font-line-height-skill); /** 102:544 */
+  --typography-heading-list-font-family: var(--font-family-jp); /** 102:548 */
+  --typography-heading-list-font-weight: var(--font-weight-medium); /** 102:548 */
+  --typography-heading-list-font-size: var(--font-size-22); /** 102:548 */
+  --typography-heading-list-line-height: var(--font-line-height-base); /** 102:548 */
+  --typography-heading-case-font-family: var(--font-family-jp); /** 102:624 */
+  --typography-heading-case-font-weight: var(--font-weight-medium); /** 102:624 */
+  --typography-heading-case-font-size: var(--font-size-24); /** 102:624 */
+  --typography-heading-case-line-height: var(--font-line-height-base); /** 102:624 */
+  --typography-heading-case-letter-spacing: var(--font-letter-spacing-case); /** 102:624 */
+  --typography-heading-faq-font-family: var(--font-family-jp); /** 102:897 */
+  --typography-heading-faq-font-weight: var(--font-weight-medium); /** 102:897 */
+  --typography-heading-faq-font-size: var(--font-size-20); /** 102:897 */
+  --typography-heading-faq-line-height: var(--font-line-height-faq); /** 102:897 */
+  --typography-lead-chapter-font-family: var(--font-family-jp); /** 102:583 */
+  --typography-lead-chapter-font-weight: var(--font-weight-regular); /** 102:583 */
+  --typography-lead-chapter-font-size: var(--font-size-15); /** 102:583 */
+  --typography-lead-chapter-line-height: var(--font-line-height-lead); /** 102:583 */
+  --typography-body-default-font-family: var(--font-family-jp); /** 102:549（行間は 1.65 / 1.8 / 1.85 の揺れあり） */
+  --typography-body-default-font-weight: var(--font-weight-regular); /** 102:549（行間は 1.65 / 1.8 / 1.85 の揺れあり） */
+  --typography-body-default-font-size: var(--font-size-14); /** 102:549（行間は 1.65 / 1.8 / 1.85 の揺れあり） */
+  --typography-body-default-line-height: var(--font-line-height-body-list); /** 102:549（行間は 1.65 / 1.8 / 1.85 の揺れあり） */
+  --typography-body-small-font-family: var(--font-family-jp); /** 102:524（行間は 1.6 / 1.7 / 1.75 の揺れあり） */
+  --typography-body-small-font-weight: var(--font-weight-regular); /** 102:524（行間は 1.6 / 1.7 / 1.75 の揺れあり） */
+  --typography-body-small-font-size: var(--font-size-13); /** 102:524（行間は 1.6 / 1.7 / 1.75 の揺れあり） */
+  --typography-body-small-line-height: var(--font-line-height-body); /** 102:524（行間は 1.6 / 1.7 / 1.75 の揺れあり） */
+  --typography-label-button-font-family: var(--font-family-jp); /** 102:490 行間 auto */
+  --typography-label-button-font-weight: var(--font-weight-medium); /** 102:490 行間 auto */
+  --typography-label-button-font-size: var(--font-size-15); /** 102:490 行間 auto */
+  --typography-nav-link-font-family: var(--font-family-jp); /** I102:473;49:472 行間 auto */
+  --typography-nav-link-font-weight: var(--font-weight-regular); /** I102:473;49:472 行間 auto */
+  --typography-nav-link-font-size: var(--font-size-14); /** I102:473;49:472 行間 auto */
+  --typography-label-mono-font-family: var(--font-family-mono); /** 102:494 英大文字（uppercase） */
+  --typography-label-mono-font-weight: var(--font-weight-regular); /** 102:494 英大文字（uppercase） */
+  --typography-label-mono-font-size: var(--font-size-11); /** 102:494 英大文字（uppercase） */
+  --typography-label-mono-line-height: var(--font-line-height-base); /** 102:494 英大文字（uppercase） */
+  --typography-label-mono-letter-spacing: var(--font-letter-spacing-mono-wide); /** 102:494 英大文字（uppercase） */
+  --typography-label-mono-strong-font-family: var(--font-family-mono); /** 事例詳細 102:1367「Tier 2 — Limited」。Geist Mono Medium（方針7）。英大文字（uppercase） */
+  --typography-label-mono-strong-font-weight: var(--font-weight-medium); /** 事例詳細 102:1367「Tier 2 — Limited」。Geist Mono Medium（方針7）。英大文字（uppercase） */
+  --typography-label-mono-strong-font-size: var(--font-size-11); /** 事例詳細 102:1367「Tier 2 — Limited」。Geist Mono Medium（方針7）。英大文字（uppercase） */
+  --typography-label-mono-strong-line-height: var(--font-line-height-base); /** 事例詳細 102:1367「Tier 2 — Limited」。Geist Mono Medium（方針7）。英大文字（uppercase） */
+  --typography-label-mono-strong-letter-spacing: var(--font-letter-spacing-mono-wide); /** 事例詳細 102:1367「Tier 2 — Limited」。Geist Mono Medium（方針7）。英大文字（uppercase） */
+  --typography-display-service-font-family: var(--font-family-jp); /** サービス・メディア名の大きいタイトル（ゴシック）。PC 48px。SP は display-service-mobile（2026-12-19 確定） */
+  --typography-display-service-font-weight: var(--font-weight-bold); /** サービス・メディア名の大きいタイトル（ゴシック）。PC 48px。SP は display-service-mobile（2026-12-19 確定） */
+  --typography-display-service-font-size: var(--font-size-48); /** サービス・メディア名の大きいタイトル（ゴシック）。PC 48px。SP は display-service-mobile（2026-12-19 確定） */
+  --typography-display-service-line-height: var(--font-line-height-tool); /** サービス・メディア名の大きいタイトル（ゴシック）。PC 48px。SP は display-service-mobile（2026-12-19 確定） */
+  --typography-display-service-mobile-font-family: var(--font-family-jp); /** SP のサービス・メディア名の大きいタイトル（ゴシック）。SP 30px（2026-12-19 確定） */
+  --typography-display-service-mobile-font-weight: var(--font-weight-bold); /** SP のサービス・メディア名の大きいタイトル（ゴシック）。SP 30px（2026-12-19 確定） */
+  --typography-display-service-mobile-font-size: var(--font-size-30); /** SP のサービス・メディア名の大きいタイトル（ゴシック）。SP 30px（2026-12-19 確定） */
+  --typography-display-service-mobile-line-height: var(--font-line-height-tool); /** SP のサービス・メディア名の大きいタイトル（ゴシック）。SP 30px（2026-12-19 確定） */
+  --color-bg-card-hover: var(--color-bg-pattern); /** リンク付きカードのホバー背景（#F8F9FA）。ドット柄は付けない。2026-12-20 案B */
+  --color-bg-nav-pressed: var(--color-bg-label); /** ナビ項目を押したときの薄い背景（薄いアンバー #FEF3C7）。2026-12-19 確定 */
+}

@@ -1,0 +1,43 @@
+name: Rebuild static pages
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-static-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Rebuild static pages
+        run: node scripts/build.mjs
+
+      - name: Check generated files
+        run: node scripts/check.mjs --offline
+
+      - name: Commit generated files when they change
+        run: |
+          git add -A -- data/index.json data/articles.json index.html articles.html bookmarks.html archive.html about.html feed.xml sitemap.xml robots.txt issues
+          if git diff --cached --quiet; then
+            echo "生成物は最新です。コミットしません。"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: rebuild static pages"
+          git push

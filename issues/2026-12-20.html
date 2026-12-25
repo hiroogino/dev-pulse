@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>2026-12-20号｜Dev Pulse.</title>
+  <meta name="description" content="今日は、「GitHub Code Security」を Frontend Trends で取り上げます。AI Coding Trends では、「Addy Osmani」「Claude Code」を紹介します。">
+  <link rel="canonical" href="https://hiroogino.github.io/dev-pulse/issues/2026-12-20.html">
+  <link rel="alternate" type="application/rss+xml" title="Dev Pulse." href="https://hiroogino.github.io/dev-pulse/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dev Pulse.">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="2026-12-20号｜Dev Pulse.">
+  <meta property="og:description" content="今日は、「GitHub Code Security」を Frontend Trends で取り上げます。AI Coding Trends では、「Addy Osmani」「Claude Code」を紹介します。">
+  <meta property="og:url" content="https://hiroogino.github.io/dev-pulse/issues/2026-12-20.html">
+  <meta property="og:image" content="https://hiroogino.github.io/dev-pulse/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dev Pulse. — 毎日更新。技術の進化と、開発の変化を追う。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-12-20号｜Dev Pulse.">
+  <meta name="twitter:description" content="今日は、「GitHub Code Security」を Frontend Trends で取り上げます。AI Coding Trends では、「Addy Osmani」「Claude Code」を紹介します。">
+  <meta name="twitter:image" content="https://hiroogino.github.io/dev-pulse/ogp.png">
+  <meta name="twitter:image:alt" content="Dev Pulse. — 毎日更新。技術の進化と、開発の変化を追う。">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#EDA318">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" href="../favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200;400;500&family=Geist+Mono:wght@400;500&family=IBM+Plex+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap">
+  <link rel="stylesheet" href="../ds/core.css">
+  <link rel="stylesheet" href="../ds/theme-portfolio.css">
+  <link rel="stylesheet" href="../ds/type-media.css">
+  <link rel="stylesheet" href="../ds/components.css">
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body data-product-type="media">
+  <a class="site-skip-link" href="#main">本文へ移動</a>
+  <header class="ods-header">
+    <div class="ods-header__bar">
+      <a class="ods-header__brand" href="../index.html">
+        <svg class="ods-header__icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="none">
+  <rect x="0.75" y="0.75" width="28.5" height="28.5" rx="7.25" fill="#EDA318" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M4.6 16.6H8.6L10.6 13.6L13.2 20.6L16.2 9.6L18.4 16.6H25.4" fill="none" stroke="#1E293B" stroke-width="4.0" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="8"/><path d="M4.6 16.6H8.6L10.6 13.6L13.2 20.6L16.2 9.6L18.4 16.6H25.4" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="8"/>
+  <circle cx="23.6" cy="6.6" r="2.3" fill="#D9383A" stroke="#1E293B" stroke-width="1.2"/>
+</svg>
+        <span class="ods-header__brand-name">Dev Pulse.</span>
+      </a>
+      <div class="ods-header__panel" id="ods-header-menu-media">
+        <nav class="ods-header__nav" aria-label="主要ナビゲーション">
+          <ul class="ods-header__list">
+            <li class="ods-header__item"><a class="ods-header__link" href="../index.html"><span class="ods-header__link-label">トップ</span></a></li>
+            <li class="ods-header__item"><a class="ods-header__link" href="../articles.html"><span class="ods-header__link-label">記事一覧</span></a></li>
+            <li class="ods-header__item"><a class="ods-header__link" href="../archive.html"><span class="ods-header__link-label">バックナンバー</span></a></li>
+            <li class="ods-header__item">
+              <a class="ods-header__link" href="../bookmarks.html">
+                <span class="site-header-bookmarks-label">
+                  <span class="ods-header__link-label">お気に入り</span>
+                  <span class="site-bookmark-count" data-bookmark-count hidden></span>
+                </span>
+              </a>
+            </li>
+            <li class="ods-header__item"><a class="ods-header__link" href="../about.html"><span class="ods-header__link-label">このサイトについて</span></a></li>
+          </ul>
+        </nav>
+        <a class="ods-button ods-button--primary ods-header__action" href="../issues/2026-12-25.html">最新号を読む</a>
+      </div>
+      <button class="ods-header__menu-button" type="button" aria-expanded="false" aria-controls="ods-header-menu-media" aria-label="メニューを開く">
+        <span class="ods-header__bars" aria-hidden="true">
+          <span class="ods-header__bar-line"></span>
+          <span class="ods-header__bar-line"></span>
+          <span class="ods-header__bar-line"></span>
+        </span>
+      </button>
+    </div>
+    <div class="ods-header__backdrop"></div>
+  </header>
+  <main id="main">
+    <section class="ods-hero">
+      <div class="ods-hero__inner">
+        <div class="ods-hero__copy">
+          <p class="site-hero-back"><a class="ods-link" href="../index.html">← トップへ戻る</a></p>
+          <h1 class="ods-heading ods-heading--1">2026-12-20号</h1>
+          <p class="ods-hero__lead">今日は、「GitHub Code Security」を Frontend Trends で取り上げます。AI Coding Trends では、「Addy Osmani」「Claude Code」を紹介します。</p>
+          <p class="site-hero-issue"><time datetime="2026-12-20">2026-12-20</time></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="site-section">
+      <div class="site-container site-container--reading">
+        <p class="site-section__actions">
+          <a class="ods-button site-share-btn site-share-btn--ink" href="https://x.com/intent/post?text=Dev+Pulse.+2026-12-20%E5%8F%B7%0A%E6%8A%80%E8%A1%93%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%A8%E3%80%81%E9%96%8B%E7%99%BA%E3%81%AE%E5%A4%89%E5%8C%96%E3%82%92%E8%BF%BD%E3%81%86%E3%80%82&amp;url=https%3A%2F%2Fhiroogino.github.io%2Fdev-pulse%2Fissues%2F2026-12-20.html&amp;via=hiroHTMLCSSzkzk" target="_blank" rel="noopener noreferrer"><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg><span>Xでシェアする</span></a>
+        </p>
+        <section class="article-section" id="pillar-frontend" aria-labelledby="pillar-heading-frontend">
+          <h2 class="ods-heading ods-heading--2 article-section__title" id="pillar-heading-frontend">Frontend Trends</h2>
+          <p class="article-section__en">フロントエンド技術の進化を、「何を使って開発するか」という視点で紹介します。</p>
+          <div class="article-stack">
+          <article class="ods-card article-card" id="article-2026-12-20-github-code-security-ai-scan-8718b0f7" data-article-id="2026-12-20-github-code-security-ai-scan-8718b0f7">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">GitHub Code Security：弱い暗号や従来型の暗号の使用箇所を検出し、理由も説明する機能がパブリックプレビューに（AI Scan）</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-github-code-security-ai-scan-8718b0f7" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">GitHub 公式によると、ポスト量子暗号への移行は「コードのどこで、変更が必要な暗号を使っているか」という問いから始まる。GitHub Code Security が、弱い暗号や従来型の暗号の一部の使用箇所を指摘し、その理由も説明するようになった。AI Scan による機能で、パブリックプレビュー。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">Code Security を使えるリポジトリで、暗号の使用箇所に関するアラートが出ていないか確認する</li>
+                <li class="ods-list__item">ポスト量子移行の対象を洗い出す最初の棚卸しとして使う（パブリックプレビューのため結果は人が確認する）</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/github/status/2134059890607861944" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@github ・ https://x.com/github/status/2134059890607861944</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">GitHub Changelog ・ https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=dev-tools-libraries">開発ツール・ライブラリ</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-next-js-16-blocking-route-use-cache-load-62e5427e" data-article-id="2026-12-20-next-js-16-blocking-route-use-cache-load-62e5427e">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Next.js 16 の動的ページで「Blocking Route」エラー：`&quot;use cache&quot;` で黙らせず、`loading.tsx` を置く</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-next-js-16-blocking-route-use-cache-load-62e5427e" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@TyrTrades は、Next.js 16 の動的ページで Blocking Route エラーが出たとき、`&quot;use cache&quot;` を足して黙らせると SSR のページがキャッシュ済みのページに固定されてしまうと注意。代わりに `loading.tsx` を置くと、ページを囲む Suspense 境界が自動で入るという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">Blocking Route エラーを消すために `&quot;use cache&quot;` を安易に追加しない</li>
+                <li class="ods-list__item">動的ページと同じ階層に `loading.tsx` を置き、Suspense 境界として働かせる</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/TyrTrades/status/2134276311338336681" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@TyrTrades ・ https://x.com/TyrTrades/status/2134276311338336681</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=react-next-vue">React・Next.js・Vue</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-next-js-output-standalone-public-next-st-b6335947" data-article-id="2026-12-20-next-js-output-standalone-public-next-st-b6335947">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Next.js を `output: &quot;standalone&quot;` でセルフホストするとき：`public` と `.next/static` は自動ではコピーされない</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-next-js-output-standalone-public-next-st-b6335947" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@mahafuz770 は、standalone 出力でセルフホストする場合、`public` と `.next/static` の2つのフォルダは自動ではコピーされないと説明。`.next/static` のコピーを忘れると、CSS が当たらない状態でサイトが表示されるという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">`cp -r public .next/standalone/`</li>
+                <li class="ods-list__item">`cp -r .next/static .next/standalone/.next/`</li>
+                <li class="ods-list__item">Dockerfile やデプロイスクリプトにこの2つのコピーを入れておく</li>
+                <li class="ods-list__item">```sh cp -r public .next/standalone/ cp -r .next/static .next/standalone/.next/ ```</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/mahafuz770/status/2134371830563807561" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@mahafuz770 ・ https://x.com/mahafuz770/status/2134371830563807561</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=react-next-vue">React・Next.js・Vue</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-next-js-turbopack-next-js-17-webpack-5-n-fdebbb4c" data-article-id="2026-12-20-next-js-turbopack-next-js-17-webpack-5-n-fdebbb4c">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Next.js の Turbopack 移行：Next.js 17 で webpack が外される前に確認したい5つのチェック（NuxtIT のブログ）</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-next-js-turbopack-next-js-17-webpack-5-n-fdebbb4c" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@nuxtit が、Next.js 17 で webpack が削除される前に行う Turbopack 移行について、「5 proven checks」をまとめたブログ記事を紹介。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">webpack 前提の設定（カスタム loader やプラグイン）があるプロジェクトは、記事のチェック項目で Turbopack での動作を早めに確かめる</li>
+                <li class="ods-list__item">第三者のブログ記事のため、詳細は Next.js 公式の案内とあわせて確認する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/nuxtit/status/2134366707259248868" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@nuxtit ・ https://x.com/nuxtit/status/2134366707259248868</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://nuxtit.com/blog/next-js-turbopack-migration-guide/" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">NuxtIT ブログ ・ https://nuxtit.com/blog/next-js-turbopack-migration-guide/</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=react-next-vue">React・Next.js・Vue</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-openapi-typescript-typescript-7-1aed928b" data-article-id="2026-12-20-openapi-typescript-typescript-7-1aed928b">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">openapi-typescript が TypeScript 7 で動かない：更新は終了しており、移行の選択肢と手順を整理</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-openapi-typescript-typescript-7-1aed928b" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@yuji_naramoto は、openapi-typescript が TypeScript 7 で落ちる一方、更新は終了していて対応版は出ないと説明。生成処理だけを隔離する、別ツールに替える、生成をやめる、という選択肢について、選ぶ条件と API を変えずに移した手順をまとめたという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">TypeScript 7 へ上げる前に、openapi-typescript など更新が止まった生成ツールが動くか確認する</li>
+                <li class="ods-list__item">記事の3つの選択肢（生成だけ隔離・別ツールへ移行・生成をやめる）から、自分の API の状況に合うものを選ぶ</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/yuji_naramoto/status/2134053871613825424" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@yuji_naramoto ・ https://x.com/yuji_naramoto/status/2134053871613825424</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://www.playpark.co.jp/blog/openapi-typescript-typescript-7-shared-schema" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">ブログ記事 ・ https://www.playpark.co.jp/blog/openapi-typescript-typescript-7-shared-schema</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=typescript">TypeScript</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-typescript-7-1-content-mapper-vue-astro--c09612fd" data-article-id="2026-12-20-typescript-7-1-content-mapper-vue-astro--c09612fd">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">TypeScript 7.1 の content mapper で、.vue も .astro も tsc だけで型チェック（国内の実践記事）</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-typescript-7-1-content-mapper-vue-astro--c09612fd" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@ashunar0 が、TypeScript 7.1 の content mapper を使うと .vue も .astro も tsc だけで型チェックできると紹介し、試した記事を公開。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">Vue や Astro を使っていて TypeScript 7.1 に上げるなら、content mapper で tsc に型チェックを寄せられるか記事の手順で試す</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/ashunar0/status/2134090004117041270" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@ashunar0 ・ https://x.com/ashunar0/status/2134090004117041270</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://ashunar0.dev/posts/typescript-content-mapper" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">ashunar0.dev の記事 ・ https://ashunar0.dev/posts/typescript-content-mapper</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=react-next-vue">React・Next.js・Vue</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-nuxt-nest-react-router-astro-31594f56" data-article-id="2026-12-20-nuxt-nest-react-router-astro-31594f56">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">高トラフィックなアプリを全面的に書き直して無停止で移行：Nuxt・Nest・複数リポジトリから、React Router と Astro のモノレポへ</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-nuxt-nest-react-router-astro-31594f56" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@VicVijayakumar は、高トラフィックなアプリを全面的に書き直し、顧客トラフィックを無停止で移行、報告された顧客影響は1件だけだったと報告。Nuxt・Nest・Astro など複数リポジトリと MongoDB の構成から、React Router の app/api と Astro の www をまとめたモノレポと MySQL に移し、フロントは Cloudflare、それ以外は ECS on EC2 spot で動かしている。レンダラーは Node から Go にして約600msから19msになったという（本人の報告）。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">複数リポジトリをまたぐ変更が多いなら、モノレポ化で変更を1回のコミットにまとめる</li>
+                <li class="ods-list__item">移行の確認には、スプレッドシートに並べた一覧に沿った E2E のブラウザ自動テストを使う</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/VicVijayakumar/status/2134405202040021056" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@VicVijayakumar ・ https://x.com/VicVijayakumar/status/2134405202040021056</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=react-next-vue">React・Next.js・Vue</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-ryan-florence-ai-b9d795f0" data-article-id="2026-12-20-ryan-florence-ai-b9d795f0">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Ryan Florence：AI を使うなら、スタックの中間にある層を捨て、タスクに必要なものを一から組み直させる</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-ryan-florence-ai-b9d795f0" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">React Router の Ryan Florence は、AI を使う大きな利点として、スタックにある中間層を捨て、エージェントにタスクの wish list を作らせて第一原理から組み直させることを挙げた。中間にあるソフトウェアの多くは、もはやあまり役に立たず、しばしば邪魔になるという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">新機能を作るとき、既存の中間層を前提にせず、必要な要件のリストをエージェントに出させてから設計を検討する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/ryanflorence/status/2134074085399478430" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@ryanflorence ・ https://x.com/ryanflorence/status/2134074085399478430</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="../articles.html?category=react-next-vue">React・Next.js・Vue</a></p>
+          </article>
+          </div>
+        </section>
+
+        <section class="article-section" id="pillar-ai-coding" aria-labelledby="pillar-heading-ai-coding">
+          <h2 class="ods-heading ods-heading--2 article-section__title" id="pillar-heading-ai-coding">AI Coding Trends</h2>
+          <p class="article-section__en">開発手法の進化を、「どのように開発するか」という視点で追います。</p>
+          <div class="article-stack">
+          <article class="ods-card article-card" id="article-2026-12-20-addy-osmani-e2e-verify-skill-claude-code-0f2a600f" data-article-id="2026-12-20-addy-osmani-e2e-verify-skill-claude-code-0f2a600f">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Addy Osmani：E2E テストの手順を「verify」skill にまとめ、コミット前に Claude Code 自身にユーザー操作を通しで確認させる</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-addy-osmani-e2e-verify-skill-claude-code-0f2a600f" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">Addy Osmani は、E2E テストがエージェントと一緒にユーザーの一連の操作を最初から最後まで確かめるのに向いていると紹介。Claude Code はアプリを起動してユーザーのように操作をたどれるので、その手順を verify skill に入れておけば、コミット前に Claude 自身に守らせられるという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">`/run` でアプリを起動・操作し、`/verify` で検証ループを回す</li>
+                <li class="ods-list__item">`/run-skill-generator` で、アプリのビルドと起動のやり方を Claude に覚えさせる</li>
+                <li class="ods-list__item">主要なユーザー操作の流れを verify skill に書き、コミット前の確認に組み込む</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/addyosmani/status/2134195032739754184" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@addyosmani ・ https://x.com/addyosmani/status/2134195032739754184</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-t3-code-0-1-17-500-fork-ctrl-tab-e3febb5c" data-article-id="2026-12-20-t3-code-0-1-17-500-fork-ctrl-tab-e3febb5c">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">T3 Code 0.1.17：500件超のパフォーマンス改善、音声メモ、`/fork`、Ctrl+Tab でのスレッド切り替えなど</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-t3-code-0-1-17-500-fork-ctrl-tab-e3febb5c" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">Theo（@theo）が T3 Code 0.1.17 を公開。6日間で240人のコントリビューターによる2,500件超の変更が入り、500件超のパフォーマンス改善を行ったという。音声を文字起こしせずモデルに直接送る「Voice notes」、リポジトリごとに GitHub アカウントを固定する機能、`/fork` コマンド、デスクトップで Ctrl+Tab による最近のスレッド切り替え、コンポーザーでの Escape による実行中ターンの停止などが加わった。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">デスクトップでは Ctrl+Tab で最近のスレッドを切り替える</li>
+                <li class="ods-list__item">実行中のターンはコンポーザーで Escape を押して止める</li>
+                <li class="ods-list__item">「Claude in Chrome」がデフォルトで有効になったと本人が書いているので、不要なら設定を確認する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/theo/status/2134132514877030684" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@theo ・ https://x.com/theo/status/2134132514877030684</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=workflow-qa">開発ワークフロー・QA</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-grok-build-gemini-helium-1-50-m-7-50-m-36b38a36" data-article-id="2026-12-20-grok-build-gemini-helium-1-50-m-7-50-m-36b38a36">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Grok Build で Gemini Helium が利用可能に：入力 $1.50/M、出力 $7.50/M トークン</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-grok-build-gemini-helium-1-50-m-7-50-m-36b38a36" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">Grok Build 公式（@build）は、Gemini Helium が Grok Build で使えるようになったと発表。価格は入力 $1.50/M、出力 $7.50/M トークン。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">Grok Build でモデルを選ぶとき、Gemini Helium の料金を他のモデルと比べて、大量に回す作業に向くか判断する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/build/status/2134069587792781466" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@build ・ https://x.com/build/status/2134069587792781466</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-grok-build-agents-window-remote-ssh-pc-216280cb" data-article-id="2026-12-20-grok-build-agents-window-remote-ssh-pc-216280cb">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Grok Build：新しい agents window と、Remote SSH でノート PC を閉じてもエージェントが動き続ける変更</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-grok-build-agents-window-remote-ssh-pc-216280cb" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@aadisriram は、新しい agents window を試すなら最新の Grok Build に更新するよう案内。Remote SSH を使う場合、エージェントのライフサイクルがノート PC の電源に縛られなくなり、クラウドエージェントと同じように離席中も動き続けるという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">Remote SSH で作業している場合、最新版に更新して agents window を試し、離席中も処理が続くか確認する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/aadisriram/status/2134282703050858587" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@aadisriram ・ https://x.com/aadisriram/status/2134282703050858587</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-github-copilot-cli-12-12-12-19-agent-plu-3d331a19" data-article-id="2026-12-20-github-copilot-cli-12-12-12-19-agent-plu-3d331a19">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">GitHub Copilot CLI 週間まとめ（12/12〜12/19）：Agent Plugins 1.1 対応、`.copilot/skills/` からのプロジェクト skill 読み込みなど</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-github-copilot-cli-12-12-12-19-agent-plu-3d331a19" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@GHCopilotLog による Copilot CLI の週間まとめ。2リリースで62件の改善があり、Agent Plugins 1.1 対応（持ち運べる hooks、skills、MCP プロファイル、拡張）、GPT-6.3 Astra で WAV などの音声をプロンプトに添付、プロジェクトの skill を `.copilot/skills/` から、MCP サーバーを `.copilot/mcp-config.json` から読み込む、`/add-dir --save` でフォルダアクセスを保存、などが挙がっている。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">プロジェクト共通の skill は `.copilot/skills/`、MCP 設定は `.copilot/mcp-config.json` に置けるか確認する</li>
+                <li class="ods-list__item">保存済みフォルダは `/list-dirs` と `/remove-dir` で確認・削除できる</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/GHCopilotLog/status/2134348085023150333" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@GHCopilotLog ・ https://x.com/GHCopilotLog/status/2134348085023150333</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://github.com/github/copilot-cli/releases" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">Copilot CLI releases ・ https://github.com/github/copilot-cli/releases</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=ai-coding-agents">AIコーディングエージェント</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-github-copilot-day-copilot-fusion-ai-3e4e647a" data-article-id="2026-12-20-github-copilot-day-copilot-fusion-ai-3e4e647a">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">GitHub Copilot Day の質問に回答：Copilot Fusion のモデル選択、コードレビューの調整、自動化、AI コストの予測</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-github-copilot-day-copilot-fusion-ai-3e4e647a" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">GitHub 公式が、Copilot Day で寄せられた質問への回答をまとめたブログを紹介。Copilot Fusion がどうモデルを選ぶか、コードレビューの調整と自動化の作り方、AI コストを予測可能に保つ方法を扱っている。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">Copilot の利用コストを管理したいチームは、ブログのコストに関する回答を確認する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/github/status/2134348540155514954" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@github ・ https://x.com/github/status/2134348540155514954</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">GitHub Blog ・ https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=ai-coding-agents">AIコーディングエージェント</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-ben-holmes-software-factory-1-c19c2922" data-article-id="2026-12-20-ben-holmes-software-factory-1-c19c2922">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Ben Holmes「software factory」の意味：各自のローカルなエージェント設定を1つの共有設定に移し、チームで定義・評価・改善する</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-ben-holmes-software-factory-1-c19c2922" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">Astro の Ben Holmes（@BHolmesDev）は、「software factory」とは、各自のローカルなエージェント設定を1つの共有設定に移し、全員でエージェントを定義・評価・改善できるようにすることだと説明。エージェントにとっての CI/CD や Terraform のようなものだという。続く投稿で、共有設定のためにオープンソースの仕様を定めたと案内している。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">チームでエージェントの設定がばらばらなら、共有設定にまとめて評価できるようにする</li>
+                <li class="ods-list__item">評価は、まず少数のタスクで採点の方向性とばらつきを確かめ、その後20件以上のタスクと2〜3回の繰り返しに広げる（同氏の返信より）</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/BHolmesDev/status/2134333098964004961" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@BHolmesDev ・ https://x.com/BHolmesDev/status/2134333098964004961</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/BHolmesDev/status/2134333110758379717" target="_blank" rel="noopener noreferrer"><span>関連</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@BHolmesDev ・ https://x.com/BHolmesDev/status/2134333110758379717</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=ai-coding-agents">AIコーディングエージェント</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-claude-code-go-skill-194e2ee3" data-article-id="2026-12-20-claude-code-go-skill-194e2ee3">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Claude Code：実装前に手順書を作らせ、サブエージェントにレビューさせ、直した手順を見せて GO が出てから作業させる skill で出力が安定</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-claude-code-go-skill-194e2ee3" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@kadal_jp は、Claude Code に「実装前に手順書を作り、サブエージェントにレビューさせ、修正した手順をユーザーに見せて GO が出てから作業する」という内容の skill を作り、毎回かませるようにしたところ、出力がとても安定したと報告。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">実装に入る前に手順書を作らせる段階を skill として固定する</li>
+                <li class="ods-list__item">手順書はサブエージェントにレビューさせ、修正版を人が見て GO を出してから実装させる</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/kadal_jp/status/2134141734452130205" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@kadal_jp ・ https://x.com/kadal_jp/status/2134141734452130205</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-claude-code-skills-over-mcp-skill-mcp-sk-70db5244" data-article-id="2026-12-20-claude-code-skills-over-mcp-skill-mcp-sk-70db5244">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Claude Code の「Skills over MCP」正式版：チームへの skill 配布は楽になるが、MCP 経由の skill では hooks やシェル実行が動かない</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-claude-code-skills-over-mcp-skill-mcp-sk-70db5244" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@hyu001225 は、チームで skill を Git で配り直す手間を、Claude Code 2.1.353 で正式版になった「Skills over MCP」で減らせると紹介。一方で、MCP 経由の skill では hooks もシェル実行も動かないため、サーバー配信とローカル配置の切り分け基準を公式仕様から整理した。記事によると、MCP 経由では `allowed-tools`、`hooks`、`model` などの frontmatter が無視され、skill は `/&lt;server&gt;:&lt;skill&gt;` の名前で並ぶ。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">hooks やシェル実行、ツール許可に頼る skill はローカル配置のまま残す</li>
+                <li class="ods-list__item">手順書やレビュー観点のような読み物中心の skill は MCP 配信を検討する</li>
+                <li class="ods-list__item">サーバー名は `/` の候補に出るので、短い英数字にそろえる</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/hyu001225/status/2134124963305300382" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@hyu001225 ・ https://x.com/hyu001225/status/2134124963305300382</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=mcp-harness">MCP・ハーネスエンジニアリング</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-skill-6-24-18-skill-relai-f1ad0aa2" data-article-id="2026-12-20-skill-6-24-18-skill-relai-f1ad0aa2">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">人気のコーディング用 skill 6種を測ると、24通り中18通りで「そのままマージできる修正」が skill なしより減少（RELAI の測定を紹介）</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-skill-6-24-18-skill-relai-f1ad0aa2" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@sumika45379 が、RELAI の Soheil Feizi らによる測定を紹介。人気の skill 6つを4つの環境で試したところ、24通りのうち18通りで、そのままマージできる修正が skill なしより減ったという。15問×3回と少なく、RELAI 自身の測定で第三者の再現はまだない、と投稿自身が注記している。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">「人気だから入れる」ではなく、自分のリポジトリで効いた skill だけ残す</li>
+                <li class="ods-list__item">公開された測定ツール agent-eval-loop で、自分のマージ済み PR を使って同じように測る</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/sumika45379/status/2134059894018023700" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@sumika45379 ・ https://x.com/sumika45379/status/2134059894018023700</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=workflow-qa">開発ワークフロー・QA</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-claude-code-skill-doctor-skill-skill-77400ee5" data-article-id="2026-12-20-claude-code-skill-doctor-skill-skill-77400ee5">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Claude Code `/skill-doctor`：skill の使用回数と、一度も呼ばれていない skill を確認する</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-claude-code-skill-doctor-skill-skill-77400ee5" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@peaks2314 は、Claude Code の `/skill-doctor` で skill の使用回数と一度も呼ばれていない skill が見えると紹介。チーム全体では起動イベントを集める設定もできるという。ただし起動回数は仕事の質そのものではない、とも注意している。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">`/skill-doctor` で、一定期間に0回しか呼ばれていない skill を洗い出す</li>
+                <li class="ods-list__item">回数だけで判断せず、呼ばれない理由（名前や説明が分かりにくい等）も見る</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/peaks2314/status/2134395311028425102" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@peaks2314 ・ https://x.com/peaks2314/status/2134395311028425102</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-claude-code-2-1-353-3-claude-settings-js-741dd1f7" data-article-id="2026-12-20-claude-code-2-1-353-3-claude-settings-js-741dd1f7">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">外部リポジトリで Claude Code を開くとき：2.1.353 から、ユーザー設定の3つのキーがリポジトリ側の `.claude/settings.json` より優先される</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-claude-code-2-1-353-3-claude-settings-js-741dd1f7" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@aiinfo_x は、clone した外部リポジトリの `.claude/settings.json` に自分の安全設定を上書きされたくない場合、12/18公開の 2.1.353 から `~/.claude/settings.json` に書いた3つのキーが優先されるようになったと説明。対象は `disableAllHooks`、`disableSkillShellExecution`、`skipWebFetchPreflight`。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">`claude --version` で 2.1.353 以降か確認する</li>
+                <li class="ods-list__item">`~/.claude/settings.json` に `disableAllHooks` などを設定し、`/status` で読み込まれた設定ファイルを確認する</li>
+                <li class="ods-list__item">信頼できるリポジトリだけ有効にしたい場合は `.claude/settings.local.json` で上書きする</li>
+                <li class="ods-list__item">```json {&quot;disableAllHooks&quot;:true,&quot;disableSkillShellExecution&quot;:true,&quot;skipWebFetchPreflight&quot;:false} ```</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/aiinfo_x/status/2134221049088864505" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@aiinfo_x ・ https://x.com/aiinfo_x/status/2134221049088864505</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-claude-code-skill-allowed-tools-3141b952" data-article-id="2026-12-20-claude-code-skill-allowed-tools-3141b952">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Claude Code の skill に `allowed-tools` を書いても、次のメッセージでまた確認される理由</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-claude-code-skill-allowed-tools-3141b952" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@tommyitenginner は、skill に `allowed-tools` を書いたのに次のメッセージからまた確認を聞かれる場合について、公式では確認なしで使えるのはその skill を呼んだ回だけで、次のメッセージを送ると許可が消えると説明。ずっと許可したいなら設定の allow に書くよう勧めている。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">skill の `allowed-tools` は、その skill を実行した回だけ有効だと理解しておく</li>
+                <li class="ods-list__item">継続して許可したい操作は、設定の allow に登録する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/tommyitenginner/status/2134257453856592233" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@tommyitenginner ・ https://x.com/tommyitenginner/status/2134257453856592233</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-claude-code-goal-ba914172" data-article-id="2026-12-20-claude-code-goal-ba914172">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Claude Code の `/goal`：「ここまでできたら終わり」を先に渡すと、条件を満たすまで作業を続ける</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-claude-code-goal-ba914172" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@crowd_town は、Claude Code の `/goal` コマンドで終了条件を先に渡すと、毎回「続けて」と打たなくても条件を満たすまで作業を続けると紹介。1回分の作業が終わるたびに、別の小さなモデルが条件を満たしたかを確かめる仕組みだという。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">繰り返し「続けて」と指示している作業では、`/goal` で完了条件（テストが通る等）を先に渡す</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/crowd_town/status/2134061146411839614" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@crowd_town ・ https://x.com/crowd_town/status/2134061146411839614</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-grok-build-vm-linux-mac-windows-vm-claud-e217df2d" data-article-id="2026-12-20-grok-build-vm-linux-mac-windows-vm-claud-e217df2d">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Grok Build のクラウド VM を実測：Linux・Mac・Windows の VM で自分の Claude Code や Codex も動いたが、SSH の入口は作れない</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-grok-build-vm-linux-mac-windows-vm-claud-e217df2d" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@ishizakahiroshi は、Grok Build のクラウド VM を試し、Linux・Mac・Windows の VM が案件ごとに用意され、自分の Claude Code と Codex も中で動いたと報告。ただし SSH の入口は作れないという。月5,280円という金額は投稿者の記述。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">手元の Claude Code や Codex をクラウド VM で動かしたい場合、SSH で直接入れない点を前提に使い方を決める</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/ishizakahiroshi/status/2134291851633164617" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@ishizakahiroshi ・ https://x.com/ishizakahiroshi/status/2134291851633164617</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://ishizakahiroshi.com/articles/2026/2026-12-19_grok-build-cloud-agents-first-look/" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">実測記事 ・ https://ishizakahiroshi.com/articles/2026/2026-12-19_grok-build-cloud-agents-first-look/</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-claude-code-skill-8ddb14dd" data-article-id="2026-12-20-claude-code-skill-8ddb14dd">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Claude Code でコードを監査する手順：見つける役と確かめる役を分け、注意書きより道具で塞ぐ（skill 全文公開）</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-claude-code-skill-8ddb14dd" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@tskaichi が、Claude Code でコードを監査する手順を紹介。見つける役と確かめる役を分け、注意書きより道具で塞ぐ方針で、skill の全文を公開している。「AIに監査させるとその監査でバグを作る」という課題への対処として書かれている。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">監査では、問題を見つける役と、それが本当に問題か確かめる役を分ける</li>
+                <li class="ods-list__item">再発防止は注意書きだけに頼らず、道具（Lint や hooks など）で防ぐ</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/tskaichi/status/2134227317866352825" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@tskaichi ・ https://x.com/tskaichi/status/2134227317866352825</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://note.com/vast_mint8547/n/n10b82225d9fd" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">note 記事 ・ https://note.com/vast_mint8547/n/n10b82225d9fd</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+          </article>
+          <article class="ods-card article-card" id="article-2026-12-20-project-codeguard-2-0-0-ai-skill-agent-s-40b4125f" data-article-id="2026-12-20-project-codeguard-2-0-0-ai-skill-agent-s-40b4125f">
+            <div class="article-card__head">
+              <h3 class="ods-heading ods-heading--3">Project-CodeGuard 2.0.0：暗号・認証・入力検証などの安全指針を AI のコード生成とレビューに渡す無料 skill が Agent Skills 形式に統一</h3>
+              <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2026-12-20-project-codeguard-2-0-0-ai-skill-agent-s-40b4125f" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">要約</p>
+              <p class="article-block__text">@MalwareBibleJP は、安全指針を AI のコード生成とレビューに渡す無料 skill「Project-CodeGuard」の 2.0.0 を紹介。指示文書を Agent Skills 形式に統一し、Codex や Claude Code にフォルダー単位で導入する構成で、security-review などの手順も提供するという。投稿が引く評価では、安全指示を1文添えた場合のほうが skill 導入より検出数が少ない結果もあり、既存のテストや静的解析、人手レビューとの併用が前提とされている。</p>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">実用Tips</p>
+              <ul class="ods-list ods-list--bullet">
+                <li class="ods-list__item">セキュリティの観点をエージェントに渡したい場合、フォルダー単位で導入して試す</li>
+                <li class="ods-list__item">skill だけで安全になるとは考えず、静的解析や人手レビューと併用する</li>
+              </ul>
+            </div>
+            <div class="article-block">
+              <p class="article-block__label">出典</p>
+              <ul class="article-sources">
+                <li>
+                  <a class="ods-link site-external-link" href="https://x.com/MalwareBibleJP/status/2134152002565529919" target="_blank" rel="noopener noreferrer"><span>引用元</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">@MalwareBibleJP ・ https://x.com/MalwareBibleJP/status/2134152002565529919</span>
+                </li>
+                <li>
+                  <a class="ods-link site-external-link" href="https://github.com/cosai-oasis/project-codeguard/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer"><span>補足</span><svg class="ods-icon ods-icon--16" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 5h5v5"></path><path d="M10 14L19 5"></path><path d="M19 13v6H5V5h6"></path></svg></a>
+                  <span class="article-source__meta">Project-CodeGuard 2.0.0 ・ https://github.com/cosai-oasis/project-codeguard/releases/tag/v2.0.0</span>
+                </li>
+              </ul>
+            </div>
+            <p class="site-category-tags"><a class="site-category-tag" href="../articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="../articles.html?category=workflow-qa">開発ワークフロー・QA</a></p>
+          </article>
+          </div>
+        </section>
+        <nav class="issue-footer-nav" aria-label="号の移動">
+          <a class="ods-button ods-button--secondary" href="../issues/2026-12-19.html">前の号（2026-12-19）</a>
+          <a class="ods-button ods-button--secondary" href="../issues/2026-12-22.html">次の号（2026-12-22）</a>
+        </nav>
+      </div>
+    </div>
+  </main>
+  <footer class="ods-footer">
+    <div class="ods-footer__inner">
+      <div class="ods-footer__brand">
+        <p class="ods-footer__name">Dev Pulse.</p>
+        <p class="site-footer-thanks"><a class="ods-link" href="../about.html#contact">このサイトについて・訂正／削除窓口</a></p>
+      </div>
+      <nav class="ods-footer__nav" aria-label="フッターナビゲーション">
+        <ul class="ods-footer__list">
+          <li class="ods-footer__item"><a class="ods-footer__link" href="../index.html">トップ</a></li>
+          <li class="ods-footer__item"><a class="ods-footer__link" href="../articles.html">記事一覧</a></li>
+          <li class="ods-footer__item"><a class="ods-footer__link" href="../archive.html">バックナンバー</a></li>
+          <li class="ods-footer__item"><a class="ods-footer__link" href="../bookmarks.html">お気に入り</a></li>
+          <li class="ods-footer__item"><a class="ods-footer__link" href="../feed.xml">RSS</a></li>
+        </ul>
+      </nav>
+      <p class="ods-footer__copyright">© 2026 hiroZkZk</p>
+    </div>
+  </footer>
+  <button class="site-back-to-top" type="button" hidden inert data-back-to-top aria-label="ページ上部へ戻る">
+    <svg class="site-back-to-top__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5"></path><path d="m5 12 7-7 7 7"></path></svg>
+  </button>
+  <script src="../site.js" defer></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3d3f135fa9024616bb56a9a07f6d828e"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

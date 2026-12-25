@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Dev Pulse.</title>
+    <link>https://hiroogino.github.io/dev-pulse/</link>
+    <description>フロントエンドとAIコーディング。2つの視点からWeb開発の現在と未来を読み解く日刊メディア。</description>
+    <language>ja</language>
+    <item>
+      <title>Dev Pulse. 2026-12-25号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-25.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-25.html</guid>
+      <pubDate>Thu, 24 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Vite 8.5 の最初のベータを公開」「Rstest 1.0 を公開」を Frontend Trends で取り上げます。AI Coding Trends では、「Grok Build CLI v1.0.120」「TypeScript 7.1 のコンパイラ API を、AI が書いたコードの検証層にするチュートリアル」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-24号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-24.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-24.html</guid>
+      <pubDate>Wed, 23 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Prisma ORM 8 を公開」「Node.js 26.15.1」を Frontend Trends で取り上げます。AI Coding Trends では、「Boris Cherny」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-23号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-23.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-23.html</guid>
+      <pubDate>Tue, 22 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「React 公式」を Frontend Trends で取り上げます。AI Coding Trends では、「Next.js 公式が Opus 5.6 と Sonnet 5.6 を評価」「Cursor（Grok Build）などでフォルダを開くだけでコードが実行される脆弱性」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-22号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-22.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-22.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Svelte 5.62.0」「React コアチームの acdlite」を Frontend Trends で取り上げます。AI Coding Trends では、「Anthropic、Claude Opus 5.6 と Sonnet 5.6 を公開」「Addy Osmani」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-20号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-20.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-20.html</guid>
+      <pubDate>Sat, 19 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「GitHub Code Security」を Frontend Trends で取り上げます。AI Coding Trends では、「Addy Osmani」「Claude Code」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-19号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-19.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-19.html</guid>
+      <pubDate>Fri, 18 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Bun v1.5 リリース」を Frontend Trends で取り上げます。AI Coding Trends では、「Grok Build の Cloud Agents が Mac に対応」「Claude Code 公式」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-18号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-18.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-18.html</guid>
+      <pubDate>Thu, 17 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「TypeScript 7.1 リリース」「Next.js 17（2027年初め）で Turbopack に一本化、webpack対応を削除へ。16 LTSは2028年後半まで延長」を Frontend Trends で取り上げます。AI Coding Trends では、「Claude Code デスクトップ版」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-17号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-17.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-17.html</guid>
+      <pubDate>Wed, 16 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Next.js 12月セキュリティリリース」を Frontend Trends で取り上げます。AI Coding Trends では、「Vercel「Agent Plugins 1.1」」「Grok Build、Windows VMに対応」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-16号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-16.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-16.html</guid>
+      <pubDate>Tue, 15 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「AI SDK、providerOptions がデフォルトで型付けに」を Frontend Trends で取り上げます。AI Coding Trends では、「VS Code 年内最後のリリース」「GitHub Copilot アプリ、エージェントの変更をクラウド上のコンピューター操作で自動テスト」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-15号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-15.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-15.html</guid>
+      <pubDate>Mon, 14 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Next.js の公式 evals に GPT 6.3 Astra を追加」を Frontend Trends で取り上げます。AI Coding Trends では、「VS Code、デバッグセッションをチャットに添付してエージェントにバグを直させる機能」「Claude Code 2.1.347」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-14号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-14.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-14.html</guid>
+      <pubDate>Sun, 13 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Next.js の静的生成が最大28%高速化」「Svelte 5.61.0」を Frontend Trends で取り上げます。AI Coding Trends では、「「AI Hulud」」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-13号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-13.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-13.html</guid>
+      <pubDate>Sat, 12 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Convex の認証ライブラリ @convex-dev/auth にアカウント乗っ取りの脆弱性（GHSA-hmvv-g278-4x95）、修正版は 0.0.98」を Frontend Trends で取り上げます。AI Coding Trends では、「GitHub Copilot で GPT-6.3 Astra が一般提供に」「Claude Code 2.1.346」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-12号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-12.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-12.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Vite開発サーバーのRCE（CVE-2026-140097）」「AIにReactを書かせて useEffect が増えるなら、指示よりLintで禁止」を Frontend Trends で取り上げます。AI Coding Trends では、「OpenAI、GPT-6.3 Astra を公開」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-11号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-11.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-11.html</guid>
+      <pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Astro 7.5 リリース」「Next.js公式ブログ」を Frontend Trends で取り上げます。AI Coding Trends では、「Claude Duet が正式提供、Claude Code とも連携」を紹介します。</description>
+    </item>
+    <item>
+      <title>Dev Pulse. 2026-12-10号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-10.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-10.html</guid>
+      <pubDate>Wed, 09 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Next.js 16.5.1、実験的な proxy.go を追加（Goでrewrite/redirect/ヘッダー操作）」「Chrome「CSS Wrapped 2026」公開」を Frontend Trends で取り上げます。AI Coding Trends では、「GitHub Copilot Fusion」を紹介します。</description>
+    </item>
+  </channel>
+</rss>

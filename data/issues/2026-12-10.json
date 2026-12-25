@@ -1,0 +1,376 @@
+{
+  "issueDate": "2026-12-10",
+  "issueNumber": 1,
+  "publishedAt": "2026-12-10T07:30:00+09:00",
+  "period": "12/8 21:00〜12/10 10:30 JST ごろ（UTC 12/8 12:00〜）",
+  "summary": "今日は、「Next.js 16.5.1、実験的な proxy.go を追加（Goでrewrite/redirect/ヘッダー操作）」「Chrome「CSS Wrapped 2026」公開」を Frontend Trends で取り上げます。AI Coding Trends では、「GitHub Copilot Fusion」を紹介します。",
+  "status": "published",
+  "articles": [
+    {
+      "id": "2026-12-10-next-js-16-5-1-proxy-go-go-rewrite-redir-55fbc3d1",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Next.js 16.5.1、実験的な proxy.go を追加（Goでrewrite/redirect/ヘッダー操作）",
+      "summary": "Next.js 16.5.1 が、リライト・リダイレクト・ヘッダー変更をGoコードで実行できる experimental の proxy.go を追加。@rauchg は、従来は数年かけて構築したグローバルLB＋Goインレスを「proxy.go を足して git push するだけ」で持てると述べている。",
+      "tips": [
+        "試すなら検証ブランチで npm install next@latest → experimental.goRoutes を有効化。実験的機能なので本番導入は様子見。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/nextjs/status/2130703888374452568",
+          "author": "@nextjs",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/rauchg/status/2130711311772483687",
+          "author": "@rauchg",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-chrome-css-wrapped-2026-focusgroup-custo-a3acc201",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "Chrome「CSS Wrapped 2026」公開：focusgroup・customizable select・text-fit など33デモ",
+      "summary": "Chrome公式の年次CSS/HTML/UIまとめ。focusgroupやcustomizable selectなどネイティブUI、スクロール起動アニメーションと要素スコープのView Transitions、レスポンシブiframe・text-fit・balanced flex wrapping、さらにHTML-in-Canvasや順不同HTMLストリーミングのプレビューまで、33のインタラクティブデモとコピペ用スニペット付き。",
+      "tips": [
+        "UI実装の「JSで頑張っていた部分」の棚卸しに最適。採用前に各機能のブラウザ対応状況を確認すること。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ChromiumDev/status/2130313773005058117",
+          "author": "@ChromiumDev",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/agektmr/status/2130439510848884873",
+          "author": "@agektmr",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-react-native-0-89-swift-package-manager-719dcea0",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "React Native 0.89 リリース：新規プロジェクトでSwift Package Managerが既定に",
+      "summary": "React Native 0.89 は、新規プロジェクトの既定がSwift Package Managerに。Shared Animation Backendの有効化、structuredCloneの追加、DevToolsの新機能なども含まれる。",
+      "tips": [
+        "Web中心でもReact周辺の動向として把握。モバイル案件があるなら既存プロジェクトのiOSビルド周り（CocoaPods依存）の影響を事前に確認。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/reactnative/status/2130740878931378232",
+          "author": "@reactnative",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-remix-3-4-0-ssr-portal-serve-9bfdcbe0",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Remix 3.4.0：ルートマッチング／SSRの高速化、<Portal>、serve()ヘルパー",
+      "summary": "Remix 3.4.0 は大きなパフォーマンス改善（ルートマッチングとサーバーレンダリングの高速化）に加え、新しい <Portal> コンポーネントと serve() ヘルパーを追加。",
+      "tips": [
+        "Next.js以外のReact系フルスタック選択肢の動向確認用。リリースノート全文は投稿内リンクから。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/remix_run/status/2130325833692991579",
+          "author": "@remix_run",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-react2keys-next-js-400-cve-2025-55182-df8ea700",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "【注意喚起】React2Keysキャンペーン：未パッチのNext.js環境などを狙い、400組織が侵害（CVE-2025-55182）",
+      "summary": "React Server Components の脆弱性 CVE-2025-55182（React2Shell）を悪用し、AIツールで自動化された攻撃キャンペーン「React2Keys」の解説。証明書ログを監視して標的を特定し、400組織のホストから5万件超のクラウド認証情報・AIサービスのAPIキーなどが窃取されたとされる。",
+      "tips": [
+        "自分／クライアントのNext.js・RSC環境がパッチ済みか確認し、漏洩が疑われる場合は認証情報・トークンのローテーションとSSH鍵の点検を。※セキュリティニュース系アカウントの日本語要約（二次情報）。原典の確認を推奨。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/iototsecnews/status/2130825370912051415",
+          "author": "@iototsecnews",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-next-js-supabase-qiita-6671b417",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Next.js + Supabase 管理画面にファイル添付を付ける方法（Qiita記事）",
+      "summary": "非公開バケットと署名付きURL、RLS、日本語ファイル名の扱い、孤立ファイルの掃除までを、コピペで動く形で解説したQiita記事の紹介。",
+      "tips": [
+        "Next.js＋Supabaseの案件でそのまま流用しやすい題材。RLS設定と署名付きURLの有効期限設計は自案件に合わせて要確認。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/datarou_jp/status/2130493212032991588",
+          "author": "@datarou_jp",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-ai-html-css-add2644e",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "「AIで失敗しがちなHTMLコーディング」が有益：紫グラデ・絵文字乱発・古いCSSなど",
+      "summary": "ICS代表・池田泰延氏が公開した資料の紹介。紫グラデーションや絵文字の乱発といったデザインの癖から、古いCSSの書き方、JSでの無駄な自作処理まで、AI製サイトにありがちな問題を解説しているという。",
+      "tips": [
+        "AI生成のマークアップをレビューする際のチェックリストとして使える（元資料は投稿内リンク。紹介ポストのみ確認）。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/MacopeninSUTABA/status/2130308105112302039",
+          "author": "@MacopeninSUTABA",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "Web開発トレンド",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-github-copilot-fusion-terminal-bench-sci-8c92c6ff",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "GitHub Copilot Fusion：Terminal-Bench-Science 0.1で1位、VS Codeで他モデルと比較可能",
+      "summary": "GitHubは Copilot Fusion Max が Terminal-Bench-Science 0.1 で解決率78.1%の1位、GPT-6 Astra max を10ポイント上回りコストは74%減と投稿。VS Code公式も、Compare Models で他モデルと結果を並べて評価でき、Artificial Analysis の Coding Agent Index でも1位だと紹介。",
+      "tips": [
+        "VS Codeの Compare Models で自分の実タスクを他モデルと比較してみる。数値はベンダー側発表のベンチマークなので、自案件での検証前提で。日本語解説(@fsm_shimizu)ではStandard/High/Maxの3段階・全プラン提供・12/31まで有料プラン30%引きとされている（二次情報）。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/github/status/2130398686069035060",
+          "author": "@github",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/code/status/2130407068670599228",
+          "author": "@code",
+          "label": "関連",
+          "lang": ""
+        },
+        {
+          "url": "https://x.com/fsm_shimizu/status/2130558150935785813",
+          "author": "@fsm_shimizu",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": true,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-chrome-devtools-for-agents-mcp-bash-0-ee1d10e9",
+      "pillar": "ai-coding",
+      "subcategoryId": "mcp-harness",
+      "title": "Chrome DevTools for agents：MCPで直したバグはBashスクリプト化してトークン0で再実行",
+      "summary": "エージェントがChrome DevTools for agents（MCP）でバグを解決したら、そのCLIツールを呼ぶBashスクリプトを書かせる。数十ターンのエージェント実行の代わりに、ターミナルやCIで2秒・トークン0で再実行できる、というTips。",
+      "tips": [
+        "E2E/再現手順をエージェント任せにせず、一度解けたらスクリプトに落としてCIへ。UIの回帰チェックに流用しやすい。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ChromiumDev/status/2130742040979755284",
+          "author": "@ChromiumDev",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-anthropic-messages-api-claude-managed-ag-40298e7a",
+      "pillar": "ai-coding",
+      "subcategoryId": "mcp-harness",
+      "title": "Anthropic、Messages APIとClaude Managed Agentsで「非同期ツール」を提供開始",
+      "summary": "ツールの完了を待たずにClaudeが作業を続けられる。テストスイートやデータ取り込み、複雑な検索など数分かかる処理向け。Messages APIでは waitツールと status: \"running\" で長時間ツール呼び出しに後から結果を返せ、Managed Agentsでは async_tools を有効化する。",
+      "tips": [
+        "自作エージェント／MCPツールを組む人向け。Claude Code本体の機能というよりAPI側の話。待ち時間の長いツールがあるなら検討を。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+          "author": "@ClaudeDevs",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/ClaudeDevs/status/2130763924232679832",
+          "author": "@ClaudeDevs",
+          "label": "関連",
+          "lang": ""
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-anthropic-6-10-7-3-2-pr-a2a24825",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Anthropic：6〜10月でマージ量7倍・リバート率は3分の2減。「人間レビューが要るPR」の判断基準を公開",
+      "summary": "ClaudeDevs によると、6月から10月にかけてClaude Codeと各アプリでマージした変更が7倍になった一方、リバート率は3分の2低下。どのPRに人間のレビューを残すかの決め方と、1年分の実インシデント／リバートに対する検証方法を記事にまとめた。",
+      "tips": [
+        "AI生成コードのレビュー体制（どこを人が見るか）を設計する際の参考。小規模案件でもレビュー対象の線引き基準づくりに応用できる。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ClaudeDevs/status/2130803209757458886",
+          "author": "@ClaudeDevs",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-v0-cms-cms-markdown-77ced7a8",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "v0 CMS がベータ公開：プレビュー横のCMSタブでコンテンツ編集、保存はMarkdownとしてリポジトリにコミット",
+      "summary": "v0にCMSタブが登場。投稿・商品・記事をノーコードで編集でき、内容はMarkdownとして保存のたびにリポジトリへコミットされる。",
+      "tips": [
+        "Next.js製の小規模サイトでヘッドレスCMSを入れずに運用できるか、クライアント案件向けに検証する価値あり。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/v0/status/2130276389123428529",
+          "author": "@v0",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-vs-code-1-e10c40a5",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "VS Code最新版：複数フォルダ／リポジトリを1セッションで、スマホ・ブラウザから作業を引き継ぎ",
+      "summary": "VS Code公式によると、最新リリースでフォルダやリポジトリをまたいだ単一セッションでの作業、スマホやブラウザからの続き作業、バグ診断のためのランタイムコンテキストをエージェントに渡す機能が加わった。",
+      "tips": [
+        "フロント／バックが別リポジトリの案件でエージェントに横断作業させたい場合に有用。詳細は投稿内リンクのリリースノートで確認。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/code/status/2130736714905739273",
+          "author": "@code",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-chrome-devtools-agent-context-comments-a-5ec8ec10",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Chrome DevTools「agent context comments」で、ブラウザ上のコメントから直接AIに修正指示",
+      "summary": "DOMやネットワークにDevTools上で直接コメントし、返信・解決までブラウザ内で完結。ID参照で必要なCSSやペイロードだけMCP経由で取得し、Stylesペインでの編集がコメントのキューに溜まる。Claude Code・Cursor・Codexなどに接続可能と解説している。",
+      "tips": [
+        "UIの微調整は「Stylesで直接いじって一括送信」が速いとの運用例。投稿によれば Chrome 159以降と公式MCPプラグインが必要（要確認）。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/studio_yebisu/status/2130786341894148324",
+          "author": "@studio_yebisu",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-claude-code-import-codex-cli-gemini-cli--ddf5296e",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Codeの /import：Codex CLI・Gemini CLI・Cursorの設定を一括取り込み",
+      "summary": "/import で、他ツールの指示ファイル、MCPサーバー、コマンド、サブエージェント、スキルをClaude Codeに取り込める。--dry-run を付ければ何も書き込まず内容だけ確認できる。",
+      "tips": [
+        "Cursorからの取り込みには v2.1.265 以降が必要で、Bedrock等の環境では不可（投稿より）。まず --dry-run で確認。※個人アカウントによる解説で、公式の一次確認は未実施。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/tane_log/status/2130784566290125133",
+          "author": "@tane_log",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    },
+    {
+      "id": "2026-12-10-cli-codex-cli-0-175-0-claude-code-2-1-34-c09a3876",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "CLIエージェントを自動運用している人向け：Codex CLI 0.175.0でコマンド廃止、Claude Code 2.1.341でdefaultMode不具合修正",
+      "summary": "Codex CLI 0.175.0 で codex cloud / codex apply が廃止され codex exec --cloud に置き換わった（古いコマンドを自動化に入れていると止まる）。Claude Code 2.1.341 では \"defaultMode\": \"default\" でも auto mode で始まる不具合が修正された、と整理している。",
+      "tips": [
+        "自動化スクリプトを持つ人はアップデート前にコマンド置換を。defaultMode設定の人は確認待ちで止まらないか点検。※まとめ系アカウントの二次情報なので公式changelogで確認を。"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/ichigoro_15/status/2130784200085098577",
+          "author": "@ichigoro_15",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "originalSection": "AIコーディングツール",
+      "status": "published"
+    }
+  ]
+}
