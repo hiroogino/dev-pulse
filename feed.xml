@@ -6,6 +6,13 @@
     <description>フロントエンドとAIコーディング。2つの視点からWeb開発の現在と未来を読み解く日刊メディア。</description>
     <language>ja</language>
     <item>
+      <title>Dev Pulse. 2026-12-27号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-27.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-27.html</guid>
+      <pubDate>Sat, 26 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Redux チームのフルスタック React フレームワーク Waypoint」「CSS の initial-letter でドロップキャップを組む」を Frontend Trends で取り上げます。AI Coding Trends では、「偽の Agent Skills がランキングを汚染した件」「Guillermo Rauch が指摘する、AI で作ったソフトを本番で引き受ける難しさ」を紹介します。</description>
+    </item>
+    <item>
       <title>Dev Pulse. 2026-12-26号</title>
       <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-26.html</link>
       <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-26.html</guid>
