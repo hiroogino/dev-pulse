@@ -6,6 +6,13 @@
     <description>フロントエンドとAIコーディング。2つの視点からWeb開発の現在と未来を読み解く日刊メディア。</description>
     <language>ja</language>
     <item>
+      <title>Dev Pulse. 2026-12-28号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-28.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-28.html</guid>
+      <pubDate>Sun, 27 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日は、「Adam Argyle の Naked View Transitions」「型付き attr() が Baseline になった件」を Frontend Trends で取り上げます。AI Coding Trends では、「Claude Code の自動メモリ MEMORY.md が必ず従う指示ではなくなった件」「Claude Code と Codex で、skill と MCP のどちらを先に開くかが違った比較」を紹介します。</description>
+    </item>
+    <item>
       <title>Dev Pulse. 2026-12-27号</title>
       <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-27.html</link>
       <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-27.html</guid>
