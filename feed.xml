@@ -6,6 +6,13 @@
     <description>フロントエンドとAIコーディング。2つの視点からWeb開発の現在と未来を読み解く日刊メディア。</description>
     <language>ja</language>
     <item>
+      <title>Dev Pulse. 2026-12-29号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-29.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-29.html</guid>
+      <pubDate>Mon, 28 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日の Frontend Trends では、Firefox 159 の CSS `scroll()` 対応、React の `useEffect` で起きるスクロール処理の不具合、Tailwind CSS でクラス名を切り替える方法などを取り上げます。AI Coding Trends では、Codex Cloud の iPhone・iPad アプリのプレビュー、Claude Code のフックから文章を渡す方法、Stripe の MCP の認証変更を紹介します。</description>
+    </item>
+    <item>
       <title>Dev Pulse. 2026-12-28号</title>
       <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-28.html</link>
       <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-28.html</guid>
