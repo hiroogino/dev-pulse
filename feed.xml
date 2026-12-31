@@ -6,6 +6,13 @@
     <description>フロントエンドとAIコーディング。2つの視点からWeb開発の現在と未来を読み解く日刊メディア。</description>
     <language>ja</language>
     <item>
+      <title>Dev Pulse. 2027-01-01号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2027-01-01.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2027-01-01.html</guid>
+      <pubDate>Thu, 31 Dec 2026 22:30:00 +0000</pubDate>
+      <description>今日の Frontend Trends では、Parcel 3 でフルスタックのフレームワークを作る方法、Vue 3 向け Buefy のフォーム改善、Tailwind CSS v4 でダークモードを実装する方法などを取り上げます。AI Coding Trends では、AI エージェントが見逃したバグを検証方法の改善につなげる提案、Codex アプリのコード送信に関する不具合、コーディングエージェントごとの初期トークン数の比較を紹介します。</description>
+    </item>
+    <item>
       <title>Dev Pulse. 2026-12-31号</title>
       <link>https://hiroogino.github.io/dev-pulse/issues/2026-12-31.html</link>
       <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2026-12-31.html</guid>
