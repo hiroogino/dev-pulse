@@ -1,0 +1,506 @@
+{
+  "issueDate": "2027-01-02",
+  "issueNumber": 23,
+  "publishedAt": "2027-01-02T07:30:00+09:00",
+  "period": "1/1 07:23〜1/2 07:30 JST ごろ（UTC 12/31 22:23〜）",
+  "summary": "今日の Frontend Trends では、Preact 11 への移行時の変更、Speculation Rules API によるページの先読み、Markuplint に加わった textlint プラグインなどを取り上げます。AI Coding Trends では、Claude Code でモデルを切り替えたときのキャッシュ、AI エージェントの評価方法、Aider と Cline の変更履歴の違いを紹介します。",
+  "status": "published",
+  "articles": [
+    {
+      "id": "2027-01-02-preact-11-upgrade-compiler-signals-35096669",
+      "pillar": "frontend",
+      "subcategoryId": "react-next-vue",
+      "title": "Preact 11 はフックの引数を比較する方法を変更：React Compiler にも対応",
+      "summary": "Preact 11 では Hydration 2.0 と ref の自動転送が入り、その後に `preact/compat` が React Compiler に対応した。Signals 2.12 には試験的な `asyncComputed` も追加された。",
+      "tips": [
+        "Preact 10 から移行するときは、公式のアップグレードガイドでフックの引数の比較方法の変更を確認する",
+        "Signals の `asyncComputed` は試験的な機能として扱う"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/preactjs/status/2138937864935096669",
+          "author": "@preactjs",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/preactjs/status/2138938086151045504",
+          "author": "@preactjs",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://preactjs.com/blog/preact-11",
+          "author": "Preact：Preact 11",
+          "label": "補足",
+          "lang": "en"
+        }
+      ],
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-speculation-rules-prefetch-prerender-10626477",
+      "pillar": "frontend",
+      "subcategoryId": "web-standards-browser",
+      "title": "Speculation Rules API で次のページを先読みするときに除外すべきリンク",
+      "summary": "Speculation Rules API では、次に開かれそうなページの HTML を先に取得したり、ページ全体を事前に描画したりできる。Chrome、Edge、Opera は両方に対応し、Safari 27.3 は HTML の先読みだけに対応する。",
+      "tips": [
+        "`/logout` やカートへの追加など、データを変更するリンクは先読みの対象から外す",
+        "WordPress を含むサイトの設定を Chrome DevTools の Application にある Speculative loads で確認し、先読みから試す",
+        "ページを事前に描画する場合は、表示前にアクセス解析の処理が実行されないか確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/_junaidkhalid1/status/2138977095510626477",
+          "author": "@_junaidkhalid1",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-fetch-abort-signal-timeout-50062113",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "fetch に AbortSignal.timeout を指定してタイムアウトを設ける",
+      "summary": "`fetch` には標準でタイムアウトがなく、サーバーが応答しないと読み込み中の表示が続く。`signal` に `AbortSignal.timeout(3000)` を渡すと、3秒でエラーになり、別途タイマーを解除する必要もない。",
+      "tips": [
+        "タイムアウトを捕捉して、再試行できるボタンを表示する",
+        "エラー名は Chrome と Firefox では `TimeoutError`、Safari では `AbortError` になるため、両方を判定する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/sanyampunia/status/2139104842950062113",
+          "author": "@sanyampunia",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-temporal-plaindate-calendar-dates-94650189",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "日付だけを扱うなら Temporal.PlainDate を使い、タイムゾーンによる日付のずれを防ぐ",
+      "summary": "`new Date('2027-01-01')` は UTC の1月1日0時として扱われるため、ロサンゼルスの時刻で表示すると12月31日になる。`Temporal.PlainDate.from('2027-01-01')` は時刻とタイムゾーンを持たない日付を作る。",
+      "tips": [
+        "時刻を必要としない日付には `Temporal.PlainDate` を使い、特定の時点を表す値と分けて考える"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/hiro_ghap1/status/2138836360194650189",
+          "author": "@hiro_ghap1",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-css-sibling-index-staggered-animation-27339665",
+      "pillar": "frontend",
+      "subcategoryId": "html-css-js",
+      "title": "CSS の sibling-index() でアニメーションの開始時間をずらす箇所を探す",
+      "summary": "Firefox 154 で CSS の `sibling-index()` が追加された。@stolinski は、すべての項目が同時に表示されるリストやカードを AI エージェントに探させ、時間差をつける利点と欠点を調べる方法を紹介している。",
+      "tips": [
+        "エージェントには対象のコードと、時間差をつけるとよい箇所・避けたい箇所を報告させ、まだコードは変更しないよう指示する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/stolinski/status/2139089287027339665",
+          "author": "@stolinski",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/sibling-index",
+          "author": "MDN：sibling-index()",
+          "label": "補足",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-css-outline-offset-inset-03377672",
+      "pillar": "frontend",
+      "subcategoryId": "ui-ux-ds",
+      "title": "outline-offset: inset で選択中のカードの枠を内側に収める",
+      "summary": "`outline-offset: -2px` のまま枠を2pxから6pxに太くすると、枠がカードの外にはみ出す。`outline-offset: inset` は枠の太さに合わせて位置が変わり、枠の外側がカードの端にそろう。",
+      "tips": [
+        "フォーカス時や選択時に枠を太くするカードでは、`outline-offset: inset` を使う候補にする",
+        "この値は Safari 27.3 で追加された"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/hiro_ghap1/status/2138879141403377672",
+          "author": "@hiro_ghap1",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-markuplint-512-textlint-plugin-87066285",
+      "pillar": "frontend",
+      "subcategoryId": "dev-tools-libraries",
+      "title": "Markuplint v5.12.0 に JSX・Vue・Svelte・Astro の文章を調べる textlint プラグインが追加",
+      "summary": "Markuplint v5.12.0 に試験的な textlint プラグインが追加された。HTML、JSX、Vue、Svelte、Astro の文章を検査する際、単語の途中にタグがあっても単語を分割せず、`alt` と `aria-label` の内容も確認する。",
+      "tips": [
+        "検出した問題は元のソースの該当箇所に表示されるため、テンプレートのファイル上で修正する",
+        "プラグインは試験的な機能なので、導入後は検出結果を確認しながら使う"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/markuplint/status/2138972271587066285",
+          "author": "@markuplint",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/cloud10designs/status/2138974844515660194",
+          "author": "@cloud10designs",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://x.com/markuplint/status/2138972268315525206",
+          "author": "@markuplint",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://markuplint.dev/docs/related-tools/textlint-plugin-markup",
+          "author": "Markuplint：textlint プラグイン",
+          "label": "補足",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-tailwind-v4-design-token-contrast-linter-87344771",
+      "pillar": "frontend",
+      "subcategoryId": "ui-ux-ds",
+      "title": "React 19 と Tailwind v4 の UI キットがカラートークンのコントラストを自動検査",
+      "summary": "React 19、Tailwind v4、Base UI で作られた deckle-ui は、既存のデザインシステムを UI キットにし、トークンを自動検査する機能も備えている。たとえば、Vermilion の色を淡い背景のタグに使うと WCAG 2.1 の AA 基準を満たさないことを検出できる。",
+      "tips": [
+        "AI エージェントが見落とすコントラスト不足を、カラートークンの自動検査で見つける",
+        "このキットには、色覚の違いがある人にも区別しやすい色で7種類の状態を示す表示も含まれている。状態表示の色を見直す際の参考になる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/hyunjoongco/status/2139044690687344771",
+          "author": "@hyunjoongco",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://deckle-ui.pages.dev",
+          "author": "deckle-ui",
+          "label": "補足",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-svelte-564-derived-deep-by-76004414",
+      "pillar": "frontend",
+      "subcategoryId": "dev-tools-libraries",
+      "title": "Svelte 5.64.0 の $derived.deep.by で複数行の計算から派生値を作る",
+      "summary": "12月30日に公開された Svelte 5.64.0 では、`$derived.deep.by` を使い、複数行の関数から派生値を定義できるようになった。クライアント側では、計算結果のオブジェクトや配列の内部が変わったときにも反応する。",
+      "tips": [
+        "商品一覧の絞り込みや並べ替えを複数行で計算している場合は、5.64.0 に更新して `$derived.deep.by` への移行を検討する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/multilayer/status/2138844862976004414",
+          "author": "@multilayer",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.64.0",
+          "author": "sveltejs/svelte：svelte@5.64.0",
+          "label": "補足",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-astro-dev-server-vulnerability-755-30659342",
+      "pillar": "frontend",
+      "subcategoryId": "dev-tools-libraries",
+      "title": "Astro の開発サーバーの脆弱性：公開直後は自動点検に反映されなかった例",
+      "summary": "12月30日に公表された Astro の脆弱性は開発サーバーに限られ、7.5.4 で修正された。@SekainoWanchi は、公表直後の自動点検ではこの問題が警告一覧に載っていなかったと報告している。",
+      "tips": [
+        "自動点検の結果だけに頼らず、脆弱性の公表内容と開発環境で使っている Astro のバージョンを照合する",
+        "投稿者は8サイト・492ページで 7.5.5 への修正を行い、変更前後を比較した。公開中のサイトには影響しないため、自動点検を通過してから本番に出すと判断した"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/SekainoWanchi/status/2138817236630659342",
+          "author": "@SekainoWanchi",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-claude-code-model-switch-prompt-cache-16439428",
+      "pillar": "ai-coding",
+      "subcategoryId": "claude-cursor-codex",
+      "title": "Claude Code で途中にモデルを切り替えると会話のキャッシュが使われなくなる",
+      "summary": "Claude Code のキャッシュはモデルと速度ごとに分かれているため、`/model` や `/fast` で切り替えた直後は、会話履歴全体をキャッシュなしで読み直す。別のモデルを指定したスキルや、モデルの自動フォールバックでも同じことが起きる。",
+      "tips": [
+        "モデルと fast mode はセッションの開始時に決める",
+        "スキルで別のモデルを使うときは、`SKILL.md` の先頭に `context: fork` を指定し、独自のキャッシュを使うサブエージェントに任せる",
+        "途中の切り替えを防ぐには、切り替え先のモデル名を指定した `PreModelSwitch` フックを使う"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/aiinfo_x/status/2139118968816439428",
+          "author": "@aiinfo_x",
+          "label": "引用元",
+          "lang": "ja"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/prompt-caching",
+          "author": "Claude Code：Prompt caching",
+          "label": "補足",
+          "lang": "en"
+        }
+      ],
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-agent-eval-extra-work-33467681",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "AI エージェントが指示以外に行った変更を評価に含めるかは開発者が決める",
+      "summary": "@waldekm は SharePoint Framework の更新作業で、エージェントによる追加の変更には開発者が期待するものと不要なものが混在していたと述べている。エージェントの行動だけをもとに評価基準を書き換えると、その時々の動作に基準が引きずられる。",
+      "tips": [
+        "追加の変更ごとに開発者が必要とするものかを判断し、必要なら検査項目に加える",
+        "不要な変更なら、その原因になった指示を削除する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/waldekm/status/2139041483533467681",
+          "author": "@waldekm",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-dev-proxy-shared-config-agents-10418367",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Dev Proxy の設定をリポジトリに保存して次のエージェントにも引き継ぐ",
+      "summary": "API のモックをコミットしないと、次のエージェントが設定を作り直し、別の方法を選ぶことがある。Dev Proxy v4.2.0-beta.2 では、用意されたサンプルの設定をリポジトリに保存できる。",
+      "tips": [
+        "`devproxy config get github-rate-limiting --dir .devproxy` のようにサンプルの設定を取得し、リポジトリにコミットする",
+        "コマンドの実行後に表示される `AGENTS.md` 用の一文を追加し、次のエージェントが同じ設定を見つけられるようにする"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/waldekm/status/2139062000810418367",
+          "author": "@waldekm",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://github.com/dotnet/dev-proxy/releases/tag/v4.2.0-beta.2",
+          "author": "dotnet/dev-proxy：v4.2.0-beta.2",
+          "label": "補足",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-agent-eval-reproducible-issues-21637707",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-driven-dev",
+      "title": "AI エージェントが他社の製品を誤って使ったら再現できる形で報告する",
+      "summary": "@waldekm は、エージェントの誤操作を製品の担当チームが再現できるように、具体的な条件を付けて Issue を作るよう勧めている。Azure Cosmos DB Agent Kit では、このような報告が46件の改善につながった。",
+      "tips": [
+        "Issue の冒頭にはエージェントが何をしたかを書く",
+        "プロンプト、エージェントとモデル、検査内容、実行回数、失敗した内容を記載し、実行の記録も添える"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/waldekm/status/2138993655121637707",
+          "author": "@waldekm",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-agent-verification-independent-review-81637243",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-driven-dev",
+      "title": "AI が書いたコードは実際のテストと別のエージェントによるレビューで確認する",
+      "summary": "@flaviocopes は、AI にバグがないか尋ねる代わりに、型チェッカー、ビルド、テスト、実際のリクエストで確認するよう勧めている。@yomi_se_teiten も、並列開発では実装したエージェントと承認するエージェントを分けるべきだと述べている。",
+      "tips": [
+        "「ページの表示がおかしい」とだけ伝えず、型チェックやテストで出た具体的なエラーをエージェントに渡す",
+        "Claude Code や Codex に並行して開発させる場合は、実装担当とは別のエージェントにレビューを任せる"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/flaviocopes/status/2138997673881637243",
+          "author": "@flaviocopes",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/yomi_se_teiten/status/2138767713740935555",
+          "author": "@yomi_se_teiten",
+          "label": "引用元",
+          "lang": "ja"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-progress-md-across-sessions-51517840",
+      "pillar": "ai-coding",
+      "subcategoryId": "vibe-coding",
+      "title": "PROGRESS.md に変更内容と残りの作業を記録して次のセッションで再開する",
+      "summary": "@BoboLinNotes は、Claude Code や Codex が作業を終えるたびに、変更したこと、未完了のこと、次にすることを `PROGRESS.md` に書く方法を提案している。",
+      "tips": [
+        "`CLAUDE.md` または `AGENTS.md` に、コードを触る前に `PROGRESS.md` を読み、前回どこまで進んだかを1行で要約するよう書く"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/BoboLinNotes/status/2138983831151517840",
+          "author": "@BoboLinNotes",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-aider-cline-undo-history-71121581",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "Aider と Cline で変更を元に戻す仕組みの違い",
+      "summary": "Aider は変更のたびに通常の Git 履歴へコミットするため、各変更を確認したり元に戻したりできる。Cline は各段階のチェックポイントを別のリポジトリに保存し、作業中の Git 履歴には加えない。",
+      "tips": [
+        "Aider で作業したあとは、Git のコミットごとに差分を確認する",
+        "Git の履歴に作業途中の変更を残したくない場合は、チェックポイントを別のリポジトリに保存する Cline の方法が合う"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/bilalahmad_72/status/2139084493571121581",
+          "author": "@bilalahmad_72",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-grok-build-2033-image-preview-13081650",
+      "pillar": "ai-coding",
+      "subcategoryId": "ai-coding-agents",
+      "title": "Grok Build 2.0.33：ディスク上の画像を書き換えるとプレビューもすぐに更新",
+      "summary": "Grok Build TUI v2.0.33 では、ローカルの画像ファイルを書き換えるとプレビューが即座に再描画される。Windows で複数のコマンドや stdio の MCP サーバーを同時に動かしたときの応答も改善された。",
+      "tips": [
+        "Windows で複数の MCP サーバーを併用していて動作が重い場合は、更新後の動作を確認する",
+        "設定画面では、絞り込みによって非表示になった項目を操作できなくなった。目的の設定を表示してから変更する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/imrsinghh/status/2138846157313081650",
+          "author": "@imrsinghh",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://x.com/imrsinghh/status/2138857347724493177",
+          "author": "@imrsinghh",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-bombadil-property-based-ui-testing-84720450",
+      "pillar": "ai-coding",
+      "subcategoryId": "workflow-qa",
+      "title": "Bombadil がさまざまな操作を自動で試し、TypeScript で書いた条件を検査する",
+      "summary": "Bombadil は Web とターミナルの UI を対象にしたオープンソースのテストツール。DOM やターミナルから取り出した状態に対して、常に満たすべき条件や期限内に起きるべきことを TypeScript で定義できる。",
+      "tips": [
+        "合計値が負にならない、モーダルが最終的に閉じるといった条件を定義する",
+        "クリック、入力、フォーム送信を自動で行うため、破棄できるテスト環境で実行する",
+        "重要な操作は従来のテストでも確認する。v1.0 未満のため、更新時には互換性のない変更にも注意する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/FReza1984/status/2139123738184720450",
+          "author": "@FReza1984",
+          "label": "引用元",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "2027-01-02-cursor-agents-ruleforge-linter-44416364",
+      "pillar": "ai-coding",
+      "subcategoryId": "mcp-harness",
+      "title": "ruleforge が Cursor や Claude Code など複数のエージェント向け指示ファイルを検査",
+      "summary": "@mtlglabs は、`AGENTS.md`、`CLAUDE.md`、Cursor の `.cursor/rules/*.mdc`、`copilot-instructions.md`、`SKILL.md` を対象にした静的コンパイラー兼セキュリティリンター「ruleforge」を紹介した。ファイルの適用範囲を指定する glob の矛盾も検出する。",
+      "tips": [
+        "複数のエージェント向けに指示ファイルを分けているリポジトリでは、それぞれのファイルを検査し、適用範囲を指定する glob の矛盾がないか確認する"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/mtlglabs/status/2139071429144416364",
+          "author": "@mtlglabs",
+          "label": "引用元",
+          "lang": "en"
+        },
+        {
+          "url": "https://github.com/alexandrmotologa/ruleforge",
+          "author": "alexandrmotologa/ruleforge",
+          "label": "補足",
+          "lang": "en"
+        }
+      ],
+      "featured": false,
+      "status": "published"
+    }
+  ]
+}

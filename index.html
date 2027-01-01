@@ -66,7 +66,7 @@
             <li class="ods-header__item"><a class="ods-header__link" href="./about.html"><span class="ods-header__link-label">このサイトについて</span></a></li>
           </ul>
         </nav>
-        <a class="ods-button ods-button--primary ods-header__action" href="./issues/2027-01-01.html">最新号を読む</a>
+        <a class="ods-button ods-button--primary ods-header__action" href="./issues/2027-01-02.html">最新号を読む</a>
       </div>
       <button class="ods-header__menu-button" type="button" aria-expanded="false" aria-controls="ods-header-menu-media" aria-label="メニューを開く">
         <span class="ods-header__bars" aria-hidden="true">
@@ -86,7 +86,7 @@
           <h1 class="ods-hero__title"><span class="ods-hero__brace" aria-hidden="true">{</span>Dev Pulse.<span class="ods-hero__brace" aria-hidden="true">}</span></h1>
           <p class="ods-hero__lead">フロントエンドとAIコーディング。2つの視点からWeb開発の現在と未来を読み解く日刊メディア。</p>
           <p class="site-hero-tagline">技術の進化と、開発の変化を追う。</p>
-          <p class="site-hero-issue"><time datetime="2027-01-01">2027-01-01</time></p>
+          <p class="site-hero-issue"><time datetime="2027-01-02">2027-01-02</time></p>
         </div>
         <div class="site-hero-illustration">
           <img src="./assets/hero-illustration.svg" alt="" aria-hidden="true" width="400" height="280" decoding="async">
@@ -98,7 +98,7 @@
       <div class="site-container">
         <section class="weekly-summary" aria-labelledby="today-heading">
           <h2 class="ods-heading ods-heading--2" id="today-heading">今日の注目トレンド</h2>
-          <p class="weekly-summary__text">今日の Frontend Trends では、Parcel 3 でフルスタックのフレームワークを作る方法、Vue 3 向け Buefy のフォーム改善、Tailwind CSS v4 でダークモードを実装する方法などを取り上げます。AI Coding Trends では、AI エージェントが見逃したバグを検証方法の改善につなげる提案、Codex アプリのコード送信に関する不具合、コーディングエージェントごとの初期トークン数の比較を紹介します。</p>
+          <p class="weekly-summary__text">今日の Frontend Trends では、Preact 11 への移行時の変更、Speculation Rules API によるページの先読み、Markuplint に加わった textlint プラグインなどを取り上げます。AI Coding Trends では、Claude Code でモデルを切り替えたときのキャッシュ、AI エージェントの評価方法、Aider と Cline の変更履歴の違いを紹介します。</p>
         </section>
 
         <section class="trend-tabs" aria-label="トレンド">
@@ -110,102 +110,113 @@
             <p class="pillar-section__desc">フロントエンド技術の進化を、「何を使って開発するか」という視点で紹介します。</p>
             <ul class="pillar-grid">
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-parcel-3-full-stack-frameworks-66906264">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-preact-11-upgrade-compiler-signals-35096669">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-parcel-3-full-stack-frameworks-66906264" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-preact-11-upgrade-compiler-signals-35096669" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-parcel-3-full-stack-frameworks-66906264">Parcel 3 でフルスタックのフレームワークを作る：サーバーとクライアントを一つのモジュールグラフにまとめる</a></h3>
-                <p class="site-article-card__summary">Parcel の開発者 @devongovett は、Parcel 3 がサーバーとクライアントを一つのモジュールグラフで扱い、React や Solid、Svelte など任意の描画ライブラリの上にフレームワークを作れると紹介した。React Router や SvelteKit などの試作では、公式の Vite プラグインに比べてコード量が3分の1から7分の1になったという。</p>
-                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=dev-tools-libraries">開発ツール・ライブラリ</a></p>
-              </article>
-            </li>
-            <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-buefy-350-form-accessibility-68435024">
-                <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-buefy-350-form-accessibility-68435024" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-                </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-buefy-350-form-accessibility-68435024">Buefy 3.5.0 が Vue 3 のフォームでラベルと説明文を入力欄に関連付ける</a></h3>
-                <p class="site-article-card__summary">Vue 3 向け UI ライブラリ Buefy 3.5.0 では、ラベルをクリックすると入力欄にフォーカスが移るか、選択画面が開くようになった。入力欄には補足メッセージが `aria-describedby` で関連付けられ、テンプレート内のコンポーネントに渡した props も確認できる。</p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-preact-11-upgrade-compiler-signals-35096669">Preact 11 はフックの引数を比較する方法を変更：React Compiler にも対応</a></h3>
+                <p class="site-article-card__summary">Preact 11 では Hydration 2.0 と ref の自動転送が入り、その後に `preact/compat` が React Compiler に対応した。Signals 2.12 には試験的な `asyncComputed` も追加された。</p>
                 <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=react-next-vue">React・Next.js・Vue</a></p>
               </article>
             </li>
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-trellis-duplicate-type-checking-17522657">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-speculation-rules-prefetch-prerender-10626477">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-trellis-duplicate-type-checking-17522657" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-speculation-rules-prefetch-prerender-10626477" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-trellis-duplicate-type-checking-17522657">Trellis が CI で最大4回繰り返していた TypeScript の型チェックを見直す</a></h3>
-                <p class="site-article-card__summary">@JayCooperBell によると、Trellis の CI では一部の TypeScript ファイルを最大4回型チェックしていた。Oxlint を使って重複した処理を減らした方法と、ローカルの型チェックを tsgo、続いて tsrs で速くした方法をまとめている。</p>
-                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=typescript">TypeScript</a></p>
-              </article>
-            </li>
-            <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-tailwind-v4-semantic-dark-mode-73501114">
-                <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-tailwind-v4-semantic-dark-mode-73501114" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-                </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-tailwind-v4-semantic-dark-mode-73501114">Tailwind CSS v4 のダークモードを dark: クラスなしで切り替える</a></h3>
-                <p class="site-article-card__summary">@asjaddev は、Tailwind CSS v4 で色を用途別のトークンに分け、コンポーネントにダークモード用のクラスを書かずに表示を切り替える方法を紹介した。`data-theme` 属性を変えると、用途別トークンが参照する色が変わり、各コンポーネントにも反映される。</p>
-                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=ui-ux-ds">UI/UX・デザインシステム</a></p>
-              </article>
-            </li>
-            <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-css-scope-scroll-container-styles-23496172">
-                <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-css-scope-scroll-container-styles-23496172" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-                </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-css-scope-scroll-container-styles-23496172">CSS だけで実装できるスクロール連動アニメーションとスタイルの適用範囲</a></h3>
-                <p class="site-article-card__summary">@claviska は、CSS のスクロール連動アニメーション、`@scope`、コンテナのスタイルクエリーを紹介した。スクロールに合わせてアニメーションを動かす処理は、頻繁に呼ばれるスクロールイベントの監視を使わずに実装できる。</p>
-                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=html-css-js">HTML・CSS・JavaScript</a></p>
-              </article>
-            </li>
-            <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-astro-starbind-typed-elements-29278685">
-                <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-astro-starbind-typed-elements-29278685" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-                </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-astro-starbind-typed-elements-29278685">starbind が Astro のテンプレートから型付きの要素参照を生成する</a></h3>
-                <p class="site-article-card__summary">@D_R_1009 は、Astro のテンプレートに書いた `id` から、`&lt;script&gt;` で使う要素の参照を生成するツール starbind を共有した。要素の削除や型の変更、`id` の重複を、実行前のチェックやビルドで見つけられる。</p>
-                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=dev-tools-libraries">開発ツール・ライブラリ</a></p>
-              </article>
-            </li>
-            <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-kitesurf-browser-comparison-85501654">
-                <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-kitesurf-browser-comparison-85501654" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-                </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-kitesurf-browser-comparison-85501654">Cloudflare の Kitesurf はメモリ使用量が少ない一方、ページの表示や対応機能に違いがある</a></h3>
-                <p class="site-article-card__summary">Cloudflare Workers 上で動く AI エージェント向けブラウザー Kitesurf について、通常の Chromium との違いを調べた投稿が相次いだ。@moio_studio は Cloudflare の計測を基に、メモリと CPU の使用量は少ないものの、処理にかかる時間は1.7〜1.8倍長いと紹介している。</p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-speculation-rules-prefetch-prerender-10626477">Speculation Rules API で次のページを先読みするときに除外すべきリンク</a></h3>
+                <p class="site-article-card__summary">Speculation Rules API では、次に開かれそうなページの HTML を先に取得したり、ページ全体を事前に描画したりできる。Chrome、Edge、Opera は両方に対応し、Safari 27.3 は HTML の先読みだけに対応する。</p>
                 <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=web-standards-browser">Web標準・ブラウザ動向</a></p>
               </article>
             </li>
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-playwright-wsl-docker-webkit-50983857">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-fetch-abort-signal-timeout-50062113">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-playwright-wsl-docker-webkit-50983857" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-fetch-abort-signal-timeout-50062113" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-playwright-wsl-docker-webkit-50983857">Playwright の E2E テストを WSL と Docker で実行して見つかった問題</a></h3>
-                <p class="site-article-card__summary">@hossuii は、WSL と Docker で Playwright の E2E テストを実行したときに起きた問題を Qiita にまとめた。Linux の WebKit をヘッドレスで動かすとクリップボードに書き込めず、コピー機能のテストが終わらなかったという。</p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-fetch-abort-signal-timeout-50062113">fetch に AbortSignal.timeout を指定してタイムアウトを設ける</a></h3>
+                <p class="site-article-card__summary">`fetch` には標準でタイムアウトがなく、サーバーが応答しないと読み込み中の表示が続く。`signal` に `AbortSignal.timeout(3000)` を渡すと、3秒でエラーになり、別途タイマーを解除する必要もない。</p>
+                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=html-css-js">HTML・CSS・JavaScript</a></p>
+              </article>
+            </li>
+            <li>
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-temporal-plaindate-calendar-dates-94650189">
+                <div class="site-article-card__head">
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-temporal-plaindate-calendar-dates-94650189" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                </div>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-temporal-plaindate-calendar-dates-94650189">日付だけを扱うなら Temporal.PlainDate を使い、タイムゾーンによる日付のずれを防ぐ</a></h3>
+                <p class="site-article-card__summary">`new Date(&#39;2027-01-01&#39;)` は UTC の1月1日0時として扱われるため、ロサンゼルスの時刻で表示すると12月31日になる。`Temporal.PlainDate.from(&#39;2027-01-01&#39;)` は時刻とタイムゾーンを持たない日付を作る。</p>
+                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=html-css-js">HTML・CSS・JavaScript</a></p>
+              </article>
+            </li>
+            <li>
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-css-sibling-index-staggered-animation-27339665">
+                <div class="site-article-card__head">
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-css-sibling-index-staggered-animation-27339665" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                </div>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-css-sibling-index-staggered-animation-27339665">CSS の sibling-index() でアニメーションの開始時間をずらす箇所を探す</a></h3>
+                <p class="site-article-card__summary">Firefox 154 で CSS の `sibling-index()` が追加された。@stolinski は、すべての項目が同時に表示されるリストやカードを AI エージェントに探させ、時間差をつける利点と欠点を調べる方法を紹介している。</p>
+                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=html-css-js">HTML・CSS・JavaScript</a></p>
+              </article>
+            </li>
+            <li>
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-css-outline-offset-inset-03377672">
+                <div class="site-article-card__head">
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-css-outline-offset-inset-03377672" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                </div>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-css-outline-offset-inset-03377672">outline-offset: inset で選択中のカードの枠を内側に収める</a></h3>
+                <p class="site-article-card__summary">`outline-offset: -2px` のまま枠を2pxから6pxに太くすると、枠がカードの外にはみ出す。`outline-offset: inset` は枠の太さに合わせて位置が変わり、枠の外側がカードの端にそろう。</p>
+                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=ui-ux-ds">UI/UX・デザインシステム</a></p>
+              </article>
+            </li>
+            <li>
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-markuplint-512-textlint-plugin-87066285">
+                <div class="site-article-card__head">
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-markuplint-512-textlint-plugin-87066285" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                </div>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-markuplint-512-textlint-plugin-87066285">Markuplint v5.12.0 に JSX・Vue・Svelte・Astro の文章を調べる textlint プラグインが追加</a></h3>
+                <p class="site-article-card__summary">Markuplint v5.12.0 に試験的な textlint プラグインが追加された。HTML、JSX、Vue、Svelte、Astro の文章を検査する際、単語の途中にタグがあっても単語を分割せず、`alt` と `aria-label` の内容も確認する。</p>
                 <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=dev-tools-libraries">開発ツール・ライブラリ</a></p>
               </article>
             </li>
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-shared-design-system-base-ui-22258010">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-tailwind-v4-design-token-contrast-linter-87344771">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-shared-design-system-base-ui-22258010" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-tailwind-v4-design-token-contrast-linter-87344771" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-shared-design-system-base-ui-22258010">複数の製品で使うデザインシステムを独立したパッケージにする</a></h3>
-                <p class="site-article-card__summary">@sumakdev は、shadcn をやめ、Base UI と独自コンポーネントでデザインシステムを作った経緯を投稿した。コンポーネントがリポジトリ内にあるため誰でも変更でき、UI が壊れることがあった。現在はパッケージとして導入し、ローカルの MCP でコーディングエージェントにも使い方を伝えている。</p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-tailwind-v4-design-token-contrast-linter-87344771">React 19 と Tailwind v4 の UI キットがカラートークンのコントラストを自動検査</a></h3>
+                <p class="site-article-card__summary">React 19、Tailwind v4、Base UI で作られた deckle-ui は、既存のデザインシステムを UI キットにし、トークンを自動検査する機能も備えている。たとえば、Vermilion の色を淡い背景のタグに使うと WCAG 2.1 の AA 基準を満たさないことを検出できる。</p>
                 <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=ui-ux-ds">UI/UX・デザインシステム</a></p>
+              </article>
+            </li>
+            <li>
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-svelte-564-derived-deep-by-76004414">
+                <div class="site-article-card__head">
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-svelte-564-derived-deep-by-76004414" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                </div>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-svelte-564-derived-deep-by-76004414">Svelte 5.64.0 の $derived.deep.by で複数行の計算から派生値を作る</a></h3>
+                <p class="site-article-card__summary">12月30日に公開された Svelte 5.64.0 では、`$derived.deep.by` を使い、複数行の関数から派生値を定義できるようになった。クライアント側では、計算結果のオブジェクトや配列の内部が変わったときにも反応する。</p>
+                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=dev-tools-libraries">開発ツール・ライブラリ</a></p>
+              </article>
+            </li>
+            <li>
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-astro-dev-server-vulnerability-755-30659342">
+                <div class="site-article-card__head">
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-astro-dev-server-vulnerability-755-30659342" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                </div>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-astro-dev-server-vulnerability-755-30659342">Astro の開発サーバーの脆弱性：公開直後は自動点検に反映されなかった例</a></h3>
+                <p class="site-article-card__summary">12月30日に公表された Astro の脆弱性は開発サーバーに限られ、7.5.4 で修正された。@SekainoWanchi は、公表直後の自動点検ではこの問題が警告一覧に載っていなかったと報告している。</p>
+                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=frontend">Frontend Trends</a><a class="site-category-tag" href="./articles.html?category=dev-tools-libraries">開発ツール・ライブラリ</a></p>
               </article>
             </li>
             </ul>
@@ -214,123 +225,112 @@
             <p class="pillar-section__desc">開発手法の進化を、「どのように開発するか」という視点で追います。</p>
             <ul class="pillar-grid">
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-agent-verification-after-missed-bugs-26774900">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-claude-code-model-switch-prompt-cache-16439428">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-agent-verification-after-missed-bugs-26774900" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-claude-code-model-switch-prompt-cache-16439428" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-agent-verification-after-missed-bugs-26774900">AI エージェントが見逃したバグは、検証の手順を改善する材料にする</a></h3>
-                <p class="site-article-card__summary">@addyosmani は、レビューでバグを見つけたらエージェントに修正させ、なぜ自身のテストで検出できなかったのかも尋ねるよう勧めた。原因が分かったら、プロパティテストやリントルール、検証用スキルの手順に追加し、同じ問題を防げるようにする。</p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-claude-code-model-switch-prompt-cache-16439428">Claude Code で途中にモデルを切り替えると会話のキャッシュが使われなくなる</a></h3>
+                <p class="site-article-card__summary">Claude Code のキャッシュはモデルと速度ごとに分かれているため、`/model` や `/fast` で切り替えた直後は、会話履歴全体をキャッシュなしで読み直す。別のモデルを指定したスキルや、モデルの自動フォールバックでも同じことが起きる。</p>
+                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+              </article>
+            </li>
+            <li>
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-agent-eval-extra-work-33467681">
+                <div class="site-article-card__head">
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-agent-eval-extra-work-33467681" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                </div>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-agent-eval-extra-work-33467681">AI エージェントが指示以外に行った変更を評価に含めるかは開発者が決める</a></h3>
+                <p class="site-article-card__summary">@waldekm は SharePoint Framework の更新作業で、エージェントによる追加の変更には開発者が期待するものと不要なものが混在していたと述べている。エージェントの行動だけをもとに評価基準を書き換えると、その時々の動作に基準が引きずられる。</p>
                 <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=workflow-qa">開発ワークフロー・QA</a></p>
               </article>
             </li>
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-codex-git-diff-analytics-bug-70336332">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-dev-proxy-shared-config-agents-10418367">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-codex-git-diff-analytics-bug-70336332" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-dev-proxy-shared-config-agents-10418367" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-codex-git-diff-analytics-bug-70336332">Codex アプリが分析設定をオフにしていてもローカルのコード変更を送信していた不具合</a></h3>
-                <p class="site-article-card__summary">OpenAI の @thsottiaux は、Codex アプリに6月の更新で入った不具合により、分析データの収集をオフにしていても、ターン終了後にローカルのコード変更をサーバーへ送信していたと説明した。この機能は無効化され、サーバー側でも該当イベントを破棄するよう変更されたという。</p>
-                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-dev-proxy-shared-config-agents-10418367">Dev Proxy の設定をリポジトリに保存して次のエージェントにも引き継ぐ</a></h3>
+                <p class="site-article-card__summary">API のモックをコミットしないと、次のエージェントが設定を作り直し、別の方法を選ぶことがある。Dev Proxy v4.2.0-beta.2 では、用意されたサンプルの設定をリポジトリに保存できる。</p>
+                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=workflow-qa">開発ワークフロー・QA</a></p>
               </article>
             </li>
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-coding-agent-initial-context-comparison-06445705">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-agent-eval-reproducible-issues-21637707">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-coding-agent-initial-context-comparison-06445705" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-agent-eval-reproducible-issues-21637707" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-coding-agent-initial-context-comparison-06445705">コーディングエージェント4種の初期トークン数を比較：MCP のツール定義を送るタイミングが異なる</a></h3>
-                <p class="site-article-card__summary">@mamad_dev は空のプロジェクトで、OpenCode、Codex、Gemini CLI、Claude Code に「hi」と入力し、最初に送られる内容を比較した。25個のツールを持つ Playwright MCP サーバーを追加すると、Gemini CLI は5,554トークン、OpenCode は4,081トークン増えた一方、Claude Code は248トークン、Codex は16トークンの増加だった。</p>
-                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=mcp-harness">MCP・ハーネスエンジニアリング</a></p>
-              </article>
-            </li>
-            <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-claude-code-hook-onfailure-block-44099317">
-                <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-claude-code-hook-onfailure-block-44099317" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-                </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-claude-code-hook-onfailure-block-44099317">Claude Code の hook でデプロイを止めるなら onFailure に block を指定する</a></h3>
-                <p class="site-article-card__summary">@yomi_se_teiten は、Claude Code の hook で本番デプロイを止める場合、`onFailure: &quot;block&quot;` を設定するよう紹介した。Qiita の検証では、この指定がないと hook のファイルが見つからないときに、本番環境を想定したコマンドが実行された。</p>
-                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
-              </article>
-            </li>
-            <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-codex-review-business-rules-77595064">
-                <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-codex-review-business-rules-77595064" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-                </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-codex-review-business-rules-77595064">Codex にレビューを頼むときは業務上のルールも渡す</a></h3>
-                <p class="site-article-card__summary">@ko1_agmsg が小さな機能に2つのバグを仕込んで Codex にレビューさせたところ、計算の誤りは4回中4回見つかったが、送料のルールの誤りは4回とも見逃された。ルールを3行で説明すると、両方のバグを4回中4回検出した。</p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-agent-eval-reproducible-issues-21637707">AI エージェントが他社の製品を誤って使ったら再現できる形で報告する</a></h3>
+                <p class="site-article-card__summary">@waldekm は、エージェントの誤操作を製品の担当チームが再現できるように、具体的な条件を付けて Issue を作るよう勧めている。Azure Cosmos DB Agent Kit では、このような報告が46件の改善につながった。</p>
                 <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=ai-driven-dev">AI駆動開発</a></p>
               </article>
             </li>
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-agent-nextjs-performance-loop-67761089">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-agent-verification-independent-review-81637243">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-agent-nextjs-performance-loop-67761089" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-agent-verification-independent-review-81637243" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-agent-nextjs-performance-loop-67761089">Next.js アプリの性能改善を AI エージェントに任せる：計測と修正を繰り返す</a></h3>
-                <p class="site-article-card__summary">@aryanranderiya は、AI エージェントに Next.js アプリの性能を計測させ、修正と再計測を繰り返させたと投稿した。チャット画面を開く時間が11.9秒から2.6秒になり、React Compiler の利用、画面外にある要素の遅延読み込み、まとめてエクスポートするファイルからのインポートの削減などを行ったという。</p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-agent-verification-independent-review-81637243">AI が書いたコードは実際のテストと別のエージェントによるレビューで確認する</a></h3>
+                <p class="site-article-card__summary">@flaviocopes は、AI にバグがないか尋ねる代わりに、型チェッカー、ビルド、テスト、実際のリクエストで確認するよう勧めている。@yomi_se_teiten も、並列開発では実装したエージェントと承認するエージェントを分けるべきだと述べている。</p>
                 <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=ai-driven-dev">AI駆動開発</a></p>
               </article>
             </li>
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-cursor-official-plugins-repo-62780221">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-progress-md-across-sessions-51517840">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-cursor-official-plugins-repo-62780221" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-progress-md-across-sessions-51517840" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-cursor-official-plugins-repo-62780221">Cursor の公式プラグイン集から、複数のエージェントでレビューする仕組みを学ぶ</a></h3>
-                <p class="site-article-card__summary">Cursor の公開リポジトリ `cursor/plugins` には、公式プラグインの仕様と実際に使えるプラグインがまとめられている。@YilmazcimUyar は、並列のサブエージェントでブランチをレビューする `thermos` や、セッションの記録から `AGENTS.md` を更新する `continual-learning` などを紹介した。</p>
-                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=claude-cursor-codex">Claude Code・Cursor・Codex</a></p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-progress-md-across-sessions-51517840">PROGRESS.md に変更内容と残りの作業を記録して次のセッションで再開する</a></h3>
+                <p class="site-article-card__summary">@BoboLinNotes は、Claude Code や Codex が作業を終えるたびに、変更したこと、未完了のこと、次にすることを `PROGRESS.md` に書く方法を提案している。</p>
+                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=vibe-coding">バイブコーディング</a></p>
               </article>
             </li>
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-grok-build-2032-preview-settings-16180624">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-aider-cline-undo-history-71121581">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-grok-build-2032-preview-settings-16180624" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-aider-cline-undo-history-71121581" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-grok-build-2032-preview-settings-16180624">Grok Build 2.0.32：チャット内の画像をプレビュー表示し、Alpine と NixOS でも起動できる</a></h3>
-                <p class="site-article-card__summary">Grok Build 2.0.32 では、Kitty、Ghostty、WezTerm などでチャット内の画像を表示し、クリックして開けるようになった。思考内容の表示はデフォルトで非表示になり、glibc が2.28より古い Linux ディストリビューションでもセッションを開始できる。</p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-aider-cline-undo-history-71121581">Aider と Cline で変更を元に戻す仕組みの違い</a></h3>
+                <p class="site-article-card__summary">Aider は変更のたびに通常の Git 履歴へコミットするため、各変更を確認したり元に戻したりできる。Cline は各段階のチェックポイントを別のリポジトリに保存し、作業中の Git 履歴には加えない。</p>
                 <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=ai-coding-agents">AIコーディングエージェント</a></p>
               </article>
             </li>
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-aider-copilot-duplicate-items-61984504">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-grok-build-2033-image-preview-13081650">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-aider-copilot-duplicate-items-61984504" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-grok-build-2033-image-preview-13081650" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-aider-copilot-duplicate-items-61984504">Copilot と Aider に同じ名前の項目を区別するバグ修正を頼んだ比較</a></h3>
-                <p class="site-article-card__summary">@mochiradar777 は、同じ名前の「牛乳」が2件ある買い物リストで、指定した1件だけを完了できるよう、無料の AI にバグ修正を頼んだ。メモリ16GBの Windows での検証では、8項目について Copilot Free は8/8、Aider と Ollama の組み合わせは5/8となり、Continue と Ollama では修正が反映されなかった。</p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-grok-build-2033-image-preview-13081650">Grok Build 2.0.33：ディスク上の画像を書き換えるとプレビューもすぐに更新</a></h3>
+                <p class="site-article-card__summary">Grok Build TUI v2.0.33 では、ローカルの画像ファイルを書き換えるとプレビューが即座に再描画される。Windows で複数のコマンドや stdio の MCP サーバーを同時に動かしたときの応答も改善された。</p>
                 <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=ai-coding-agents">AIコーディングエージェント</a></p>
               </article>
             </li>
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-windsurf-devin-desktop-install-path-14740472">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-bombadil-property-based-ui-testing-84720450">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-windsurf-devin-desktop-install-path-14740472" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-bombadil-property-based-ui-testing-84720450" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-windsurf-devin-desktop-install-path-14740472">Windsurf から Devin Desktop への名称変更：エディターを検出するスクリプトを見直す</a></h3>
-                <p class="site-article-card__summary">@shivaahq のインストールスクリプトは `~/.windsurf` を探してエディターを検出していた。Windsurf は現在 Devin Desktop となり、新規インストールでは `~/.devin` が使われるため、新しいアプリしかない環境では検出されないおそれがあるという。</p>
-                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=ai-coding-agents">AIコーディングエージェント</a></p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-bombadil-property-based-ui-testing-84720450">Bombadil がさまざまな操作を自動で試し、TypeScript で書いた条件を検査する</a></h3>
+                <p class="site-article-card__summary">Bombadil は Web とターミナルの UI を対象にしたオープンソースのテストツール。DOM やターミナルから取り出した状態に対して、常に満たすべき条件や期限内に起きるべきことを TypeScript で定義できる。</p>
+                <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=workflow-qa">開発ワークフロー・QA</a></p>
               </article>
             </li>
             <li>
-              <article class="ods-card site-article-card" data-article-id="2027-01-01-skill-md-hidden-html-comments-90617412">
+              <article class="ods-card site-article-card" data-article-id="2027-01-02-cursor-agents-ruleforge-linter-44416364">
                 <div class="site-article-card__head">
-                  <p class="site-article-card__meta"><time datetime="2027-01-01">2027-01-01</time> ・ 2027-01-01号</p>
-                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-01-skill-md-hidden-html-comments-90617412" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  <p class="site-article-card__meta"><time datetime="2027-01-02">2027-01-02</time> ・ 2027-01-02号</p>
+                  <button class="site-bookmark-toggle" type="button" data-bookmark-toggle="2027-01-02-cursor-agents-ruleforge-linter-44416364" aria-pressed="false" aria-label="お気に入りに追加" title="お気に入りに追加"><svg class="site-bookmark-toggle__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="site-bookmark-toggle__heart" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
                 </div>
-                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-01.html#article-2027-01-01-skill-md-hidden-html-comments-90617412">外部の SKILL.md を導入する前に HTML コメントも含めて原文を確認する</a></h3>
-                <p class="site-article-card__summary">@yomi_se_teiten は、インターネットで配布されている `SKILL.md` を導入する前に、HTML コメントを確認するよう勧めた。整形して表示した画面では HTML コメントが見えないため、AI への指示が隠されていることがある。</p>
+                <h3 class="ods-heading ods-heading--3"><a class="ods-link" href="./issues/2027-01-02.html#article-2027-01-02-cursor-agents-ruleforge-linter-44416364">ruleforge が Cursor や Claude Code など複数のエージェント向け指示ファイルを検査</a></h3>
+                <p class="site-article-card__summary">@mtlglabs は、`AGENTS.md`、`CLAUDE.md`、Cursor の `.cursor/rules/*.mdc`、`copilot-instructions.md`、`SKILL.md` を対象にした静的コンパイラー兼セキュリティリンター「ruleforge」を紹介した。ファイルの適用範囲を指定する glob の矛盾も検出する。</p>
                 <p class="site-category-tags"><a class="site-category-tag" href="./articles.html?category=ai-coding">AI Coding Trends</a><a class="site-category-tag" href="./articles.html?category=mcp-harness">MCP・ハーネスエンジニアリング</a></p>
               </article>
             </li>
@@ -338,7 +338,7 @@
           </div>
         </section>
         <div class="site-section__actions">
-          <a class="ods-button ods-button--primary" href="./issues/2027-01-01.html">この号のページを開く</a>
+          <a class="ods-button ods-button--primary" href="./issues/2027-01-02.html">この号のページを開く</a>
         </div>
       </div>
     </div>
@@ -350,6 +350,16 @@
           <p><a class="ods-link" href="./archive.html">バックナンバー一覧を見る</a></p>
         </div>
         <ul class="ods-list ods-list--date">
+          <li class="ods-list__date-item">
+            <time class="ods-list__date" datetime="2027-01-02">2027-01-02</time>
+            <div class="archive-item__main">
+              <div class="archive-item__head">
+                <a class="ods-link archive-item__issue" href="./issues/2027-01-02.html">2027-01-02号</a>
+                <span class="archive-item__count">20件</span>
+              </div>
+              <p class="archive-item__sections">Frontend Trends ／ AI Coding Trends</p>
+            </div>
+          </li>
           <li class="ods-list__date-item">
             <time class="ods-list__date" datetime="2027-01-01">2027-01-01</time>
             <div class="archive-item__main">
@@ -406,16 +416,6 @@
               <div class="archive-item__head">
                 <a class="ods-link archive-item__issue" href="./issues/2026-12-27.html">2026-12-27号</a>
                 <span class="archive-item__count">20件</span>
-              </div>
-              <p class="archive-item__sections">Frontend Trends ／ AI Coding Trends</p>
-            </div>
-          </li>
-          <li class="ods-list__date-item">
-            <time class="ods-list__date" datetime="2026-12-26">2026-12-26</time>
-            <div class="archive-item__main">
-              <div class="archive-item__head">
-                <a class="ods-link archive-item__issue" href="./issues/2026-12-26.html">2026-12-26号</a>
-                <span class="archive-item__count">16件</span>
               </div>
               <p class="archive-item__sections">Frontend Trends ／ AI Coding Trends</p>
             </div>

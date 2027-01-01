@@ -6,6 +6,13 @@
     <description>フロントエンドとAIコーディング。2つの視点からWeb開発の現在と未来を読み解く日刊メディア。</description>
     <language>ja</language>
     <item>
+      <title>Dev Pulse. 2027-01-02号</title>
+      <link>https://hiroogino.github.io/dev-pulse/issues/2027-01-02.html</link>
+      <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2027-01-02.html</guid>
+      <pubDate>Fri, 01 Jan 2027 22:30:00 +0000</pubDate>
+      <description>今日の Frontend Trends では、Preact 11 への移行時の変更、Speculation Rules API によるページの先読み、Markuplint に加わった textlint プラグインなどを取り上げます。AI Coding Trends では、Claude Code でモデルを切り替えたときのキャッシュ、AI エージェントの評価方法、Aider と Cline の変更履歴の違いを紹介します。</description>
+    </item>
+    <item>
       <title>Dev Pulse. 2027-01-01号</title>
       <link>https://hiroogino.github.io/dev-pulse/issues/2027-01-01.html</link>
       <guid isPermaLink="true">https://hiroogino.github.io/dev-pulse/issues/2027-01-01.html</guid>
